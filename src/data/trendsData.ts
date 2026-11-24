@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "concerts",
-    "titleZh": "concerts",
-    "traffic": "200+",
-    "started": "Mon, 23 Nov 2026 00:40:00 -0800",
-    "summary": "相关新闻主要集中在：Tulare County Sheriff's Office releases new details after 9 people shot at private concert。",
-    "explanation": "Google Trends 显示“concerts”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Tulare County Sheriff's Office releases new details after 9 people shot at private concert。这些报道来自 ABC30 Fresno 等媒体，因此带动了集中搜索。",
+    "title": "focker in law reviews",
+    "titleZh": "focker in law reviews",
+    "traffic": "5000+",
+    "started": "Tue, 24 Nov 2026 02:40:00 -0800",
+    "summary": "相关新闻主要集中在：Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'。",
+    "explanation": "Google Trends 显示“focker in law reviews”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'。这些报道来自 AP News 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Tulare County Sheriff's Office releases new details after 9 people shot at private concert",
-        "url": "https://abc30.com/post/multiple-people-shot-during-party-strathmore-deputies-say/20065547/",
-        "source": "ABC30 Fresno"
+        "title": "Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'",
+        "url": "https://apnews.com/article/focker-inlaw-movie-review-ariana-grande-f81f0f866ec1ab50f1896996dd04cbf0",
+        "source": "AP News"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "claudia sheinbaum",
-    "titleZh": "claudia sheinbaum",
-    "traffic": "200+",
-    "started": "Mon, 23 Nov 2026 00:30:00 -0800",
-    "summary": "相关新闻主要集中在：Sheinbaum aprovecha su viaje a China para practicar Chi Kung。",
-    "explanation": "Google Trends 显示“claudia sheinbaum”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sheinbaum aprovecha su viaje a China para practicar Chi Kung。这些报道来自 Proceso 等媒体，因此带动了集中搜索。",
+    "title": "insmed",
+    "titleZh": "insmed",
+    "traffic": "100+",
+    "started": "Tue, 24 Nov 2026 02:30:00 -0800",
+    "summary": "相关新闻主要集中在：Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up。",
+    "explanation": "Google Trends 显示“insmed”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up。这些报道来自 FirstWord Pharma 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Sheinbaum aprovecha su viaje a China para practicar Chi Kung",
-        "url": "https://www.proceso.com.mx/nacional/2026/11/22/aprovecha-sheinbaum-su-viaje-a-china-para-practicar-chi-kung-384175.html",
-        "source": "Proceso"
+        "title": "Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up",
+        "url": "https://firstwordpharma.com/story/8487457",
+        "source": "FirstWord Pharma"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "car accident lawyer",
-    "titleZh": "car accident lawyer",
+    "title": "pakistan a vs nepal",
+    "titleZh": "pakistan a vs nepal",
     "traffic": "200+",
-    "started": "Mon, 23 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：Lawyer Seeks Parliamentary Review of 2018 NABU Crash Case。",
-    "explanation": "Google Trends 显示“car accident lawyer”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Lawyer Seeks Parliamentary Review of 2018 NABU Crash Case。这些报道来自 Limapagi 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
+    "summary": "相关新闻主要集中在：Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament。",
+    "explanation": "Google Trends 显示“pakistan a vs nepal”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament。这些报道来自 Ratopati 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Lawyer Seeks Parliamentary Review of 2018 NABU Crash Case",
-        "url": "https://www.limapagi.id/en/lawyer-challenges-nabu-crash-investigation",
-        "source": "Limapagi"
+        "title": "Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament",
+        "url": "https://english.ratopati.com/story/88036/asia-cup-rising-stars-nepal-playing-against-pakistan-a-today",
+        "source": "Ratopati"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "jonathan blow",
-    "titleZh": "jonathan blow",
-    "traffic": "100+",
-    "started": "Mon, 23 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：How to Complete the Tenebrae Lux Minigame Puzzle in GTA 6。",
-    "explanation": "Google Trends 显示“jonathan blow”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：How to Complete the Tenebrae Lux Minigame Puzzle in GTA 6。这些报道来自 Insider Gaming 等媒体，因此带动了集中搜索。",
+    "title": "frente frío",
+    "titleZh": "frente frío",
+    "traffic": "200+",
+    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
+    "summary": "相关新闻主要集中在：Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo。",
+    "explanation": "Google Trends 显示“frente frío”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo。这些报道来自 Ambito 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "How to Complete the Tenebrae Lux Minigame Puzzle in GTA 6",
-        "url": "https://insider-gaming.com/tenebrae-lux-gta-6/",
-        "source": "Insider Gaming"
+        "title": "Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo",
+        "url": "https://www.ambito.com/mexico/informacion-general/tormenta-negra-llega-7-estados-mexico-hoy-martes-24-noviembre-2026-que-entidades-habra-lluvias-intensas-granizo-n6348350",
+        "source": "Ambito"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "vicki gta 6 voice actor",
-    "titleZh": "vicki gta 6 voice actor",
-    "traffic": "200+",
-    "started": "Mon, 23 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：Bye Mandy, GTA 6 players have moved onto being infatuated with goth girl Vicki。",
-    "explanation": "Google Trends 显示“vicki gta 6 voice actor”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Bye Mandy, GTA 6 players have moved onto being infatuated with goth girl Vicki。这些报道来自 GAMINGbible 等媒体，因此带动了集中搜索。",
+    "title": "prince harry",
+    "titleZh": "prince harry",
+    "traffic": "1000+",
+    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
+    "summary": "相关新闻主要集中在：William’s ruthless plan for Harry, his kids。",
+    "explanation": "Google Trends 显示“prince harry”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：William’s ruthless plan for Harry, his kids。这些报道来自 News.com.au 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Bye Mandy, GTA 6 players have moved onto being infatuated with goth girl Vicki",
-        "url": "https://www.gamingbible.com/news/gta-6-vicki-fans-obsessed-774161-20261122",
-        "source": "GAMINGbible"
+        "title": "William’s ruthless plan for Harry, his kids",
+        "url": "https://www.news.com.au/entertainment/celebrity-life/royals/explosive-royal-claim-prince-williams-reported-plan-to-strip-harry-archie-lilibet-of-titles/news-story/e4b93d979c7461d8c791def52804f936",
+        "source": "News.com.au"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "boss",
-    "titleZh": "boss",
-    "traffic": "100+",
-    "started": "Mon, 23 Nov 2026 00:10:00 -0800",
-    "summary": "相关新闻主要集中在：‘It's a lack of respect’ – Ferrari boss Fred Vasseur calls latest Hamilton-Leclerc clash in Las Vegas ‘unacceptable’。",
-    "explanation": "Google Trends 显示“boss”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘It's a lack of respect’ – Ferrari boss Fred Vasseur calls latest Hamilton-Leclerc clash in Las Vegas ‘unacceptable’。这些报道来自 Formula 1 等媒体，因此带动了集中搜索。",
+    "title": "black friday sale deals",
+    "titleZh": "black friday sale deals",
+    "traffic": "2000+",
+    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
+    "summary": "相关新闻主要集中在：Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time。",
+    "explanation": "Google Trends 显示“black friday sale deals”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time。这些报道来自 ELLE 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "‘It's a lack of respect’ – Ferrari boss Fred Vasseur calls latest Hamilton-Leclerc clash in Las Vegas ‘unacceptable’",
-        "url": "https://www.formula1.com/en/latest/article/its-a-lack-of-respect-vasseur-calls-latest-hamilton-leclerc-clash-in-las-vegas-unacceptable.5NGehhmEEtLqzDKxm7bi4z",
-        "source": "Formula 1"
+        "title": "Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time",
+        "url": "https://www.elle.com/fashion/shopping/a74470681/black-friday-fashion-sales-2026/",
+        "source": "ELLE"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "sam houser",
-    "titleZh": "sam houser",
+    "title": "atlanta braves",
+    "titleZh": "atlanta braves",
     "traffic": "200+",
-    "started": "Sun, 22 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Find Serenity in Grand Theft Auto VI. (Or Just Embrace the Chaos.)。",
-    "explanation": "Google Trends 显示“sam houser”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Find Serenity in Grand Theft Auto VI. (Or Just Embrace the Chaos.)。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
+    "summary": "相关新闻主要集中在：2026 Braves Review: José Azócar’s Strong Showing in 11 Games。",
+    "explanation": "Google Trends 显示“atlanta braves”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：2026 Braves Review: José Azócar’s Strong Showing in 11 Games。这些报道来自 BVM Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Find Serenity in Grand Theft Auto VI. (Or Just Embrace the Chaos.)",
-        "url": "https://www.nytimes.com/2026/11/21/arts/grand-theft-auto-vi-notebook-chaos-serenity.html",
-        "source": "The New York Times"
+        "title": "2026 Braves Review: José Azócar’s Strong Showing in 11 Games",
+        "url": "https://bvmsports.com/2026/11/23/2026-braves-review-jose-azocars-strong-showing-in-11-games/",
+        "source": "BVM Sports"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "king charles",
-    "titleZh": "king charles",
-    "traffic": "200+",
-    "started": "Sun, 22 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：King tells Idris Elba how proud he is of him in film celebrating King’s Trust。",
-    "explanation": "Google Trends 显示“king charles”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：King tells Idris Elba how proud he is of him in film celebrating King’s Trust。这些报道来自 The Independent 等媒体，因此带动了集中搜索。",
+    "title": "volcano",
+    "titleZh": "volcano",
+    "traffic": "100+",
+    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
+    "summary": "相关新闻主要集中在：Kīlauea eruption: lava fountains 650 feet high in Hawaii。",
+    "explanation": "Google Trends 显示“volcano”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Kīlauea eruption: lava fountains 650 feet high in Hawaii。这些报道来自 The Weather Channel 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "King tells Idris Elba how proud he is of him in film celebrating King’s Trust",
-        "url": "https://www.independent.co.uk/news/uk/home-news/idris-elba-trust-charles-the-king-b3089641.html",
-        "source": "The Independent"
+        "title": "Kīlauea eruption: lava fountains 650 feet high in Hawaii",
+        "url": "https://weather.com/2026/11/23/science/nature/video/kilauea-volcano-lava-fountaining-57th-eruption-hawaii",
+        "source": "The Weather Channel"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "stranger things",
-    "titleZh": "stranger things",
-    "traffic": "500+",
-    "started": "Sun, 22 Nov 2026 23:40:00 -0800",
-    "summary": "相关新闻主要集中在：Licensable picture: Nov 21, 2026; Tuscaloosa, AL, USA; Calista Craig, an actress who is in the cast of Stranger Things, dances with the Alabama。",
-    "explanation": "Google Trends 显示“stranger things”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Licensable picture: Nov 21, 2026; Tuscaloosa, AL, USA; Calista Craig, an actress who is in the cast of Stranger Things, dances with the Alabama。这些报道来自 Reuters Connect 等媒体，因此带动了集中搜索。",
+    "title": "小豆",
+    "titleZh": "小豆",
+    "traffic": "100+",
+    "started": "Tue, 24 Nov 2026 01:50:00 -0800",
+    "summary": "相关新闻主要集中在：豆包“小豆”月费500元 你愿意买单吗？。",
+    "explanation": "Google Trends 显示“小豆”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：豆包“小豆”月费500元 你愿意买单吗？。这些报道来自 Sohu 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Licensable picture: Nov 21, 2026; Tuscaloosa, AL, USA; Calista Craig, an actress who is in the cast of Stranger Things, dances with the Alabama",
-        "url": "https://www.reutersconnect.com/item/nov-21-2026-tuscaloosa-al-usa-calista-craig-an-actress-who-is-in-the-cast-of-stranger-things-dances-with-the-alabama/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVVTQVRPREFZMzA0MTY1MjM",
-        "source": "Reuters Connect"
+        "title": "豆包“小豆”月费500元 你愿意买单吗？",
+        "url": "https://m.sohu.com/a/1105801096_115831?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "source": "Sohu"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "swimming",
-    "titleZh": "swimming",
-    "traffic": "200+",
-    "started": "Sun, 22 Nov 2026 23:40:00 -0800",
-    "summary": "相关新闻主要集中在：Briton swims length of strait of Hormuz to highlight environmental cost of war。",
-    "explanation": "Google Trends 显示“swimming”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Briton swims length of strait of Hormuz to highlight environmental cost of war。这些报道来自 The Guardian 等媒体，因此带动了集中搜索。",
+    "title": "mirror",
+    "titleZh": "mirror",
+    "traffic": "100+",
+    "started": "Tue, 24 Nov 2026 01:50:00 -0800",
+    "summary": "相关新闻主要集中在：UK heatwaves led to record high of more than 5,000 heat-related deaths in England。",
+    "explanation": "Google Trends 显示“mirror”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：UK heatwaves led to record high of more than 5,000 heat-related deaths in England。这些报道来自 The Independent 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Briton swims length of strait of Hormuz to highlight environmental cost of war",
-        "url": "https://www.theguardian.com/world/2026/nov/22/briton-lewis-pugh-swims-strait-of-hormuz-environment-war",
-        "source": "The Guardian"
+        "title": "UK heatwaves led to record high of more than 5,000 heat-related deaths in England",
+        "url": "https://www.the-independent.com/news/uk/home-news/heatwave-deaths-uk-2026-ukhsa-b3090480.html",
+        "source": "The Independent"
       }
     ]
   }
