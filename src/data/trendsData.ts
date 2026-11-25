@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "focker in law reviews",
-    "titleZh": "focker in law reviews",
-    "traffic": "5000+",
-    "started": "Tue, 24 Nov 2026 02:40:00 -0800",
-    "summary": "相关新闻主要集中在：Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'。",
-    "explanation": "Google Trends 显示“focker in law reviews”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'。这些报道来自 AP News 等媒体，因此带动了集中搜索。",
+    "title": "wow forever patch notes",
+    "titleZh": "wow forever patch notes",
+    "traffic": "100+",
+    "started": "Wed, 25 Nov 2026 01:20:00 -0800",
+    "summary": "相关新闻主要集中在：November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever。",
+    "explanation": "Google Trends 显示“wow forever patch notes”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever。这些报道来自 Maxroll 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Movie Review: Ariana Grande gives a moribund franchise a pair of shock paddles in 'Focker In-Law'",
-        "url": "https://apnews.com/article/focker-inlaw-movie-review-ariana-grande-f81f0f866ec1ab50f1896996dd04cbf0",
-        "source": "AP News"
+        "title": "November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever",
+        "url": "https://maxroll.gg/wow-forever/news/wow-forever-november-23-hotfix-fixes-class-and-world-buff-issues",
+        "source": "Maxroll"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "insmed",
-    "titleZh": "insmed",
-    "traffic": "100+",
-    "started": "Tue, 24 Nov 2026 02:30:00 -0800",
-    "summary": "相关新闻主要集中在：Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up。",
-    "explanation": "Google Trends 显示“insmed”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up。这些报道来自 FirstWord Pharma 等媒体，因此带动了集中搜索。",
+    "title": "bob seger & the silver bullet band",
+    "titleZh": "bob seger & the silver bullet band",
+    "traffic": "200+",
+    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
+    "summary": "相关新闻主要集中在：Rock music icon dies at 78: ‘He was one of the best ever’。",
+    "explanation": "Google Trends 显示“bob seger & the silver bullet band”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Rock music icon dies at 78: ‘He was one of the best ever’。这些报道来自 PennLive.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Sanofi to buy Insmed for $41B as efforts to navigate Dupixent patent cliff ramp up",
-        "url": "https://firstwordpharma.com/story/8487457",
-        "source": "FirstWord Pharma"
+        "title": "Rock music icon dies at 78: ‘He was one of the best ever’",
+        "url": "https://www.pennlive.com/entertainment/2026/11/rock-music-icon-dies-at-78-he-was-one-of-the-best-ever.html",
+        "source": "PennLive.com"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "pakistan a vs nepal",
-    "titleZh": "pakistan a vs nepal",
+    "title": "eastern florida floods",
+    "titleZh": "eastern florida floods",
     "traffic": "200+",
-    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
-    "summary": "相关新闻主要集中在：Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament。",
-    "explanation": "Google Trends 显示“pakistan a vs nepal”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament。这些报道来自 Ratopati 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
+    "summary": "相关新闻主要集中在：Floods strand hundreds in Central Florida over weekend following heavy rains。",
+    "explanation": "Google Trends 显示“eastern florida floods”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Floods strand hundreds in Central Florida over weekend following heavy rains。这些报道来自 Central Florida Public Media 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Nepal to Play Pakistan 'A' in Asia Cup Rising Stars Cricket Tournament",
-        "url": "https://english.ratopati.com/story/88036/asia-cup-rising-stars-nepal-playing-against-pakistan-a-today",
-        "source": "Ratopati"
+        "title": "Floods strand hundreds in Central Florida over weekend following heavy rains",
+        "url": "https://www.cfpublic.org/housing-homelessness/2026-11-22/central-florida-floods-weekend",
+        "source": "Central Florida Public Media"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "frente frío",
-    "titleZh": "frente frío",
-    "traffic": "200+",
-    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
-    "summary": "相关新闻主要集中在：Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo。",
-    "explanation": "Google Trends 显示“frente frío”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo。这些报道来自 Ambito 等媒体，因此带动了集中搜索。",
+    "title": "how many endings in gta 6",
+    "titleZh": "how many endings in gta 6",
+    "traffic": "100+",
+    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
+    "summary": "相关新闻主要集中在：All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale。",
+    "explanation": "Google Trends 显示“how many endings in gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale。这些报道来自 escorenews.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Tormenta Negra llega a 7 estados de México hoy, martes 24 de noviembre 2026: en qué entidades habrá lluvias intensas con granizo",
-        "url": "https://www.ambito.com/mexico/informacion-general/tormenta-negra-llega-7-estados-mexico-hoy-martes-24-noviembre-2026-que-entidades-habra-lluvias-intensas-granizo-n6348350",
-        "source": "Ambito"
+        "title": "All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale",
+        "url": "https://escorenews.com/en/article/82855-all-endings-of-gta-6-best-good-bad-dark-breakup-and-secret-endings-how-to-unlock-every-finale",
+        "source": "escorenews.com"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "prince harry",
-    "titleZh": "prince harry",
-    "traffic": "1000+",
-    "started": "Tue, 24 Nov 2026 02:10:00 -0800",
-    "summary": "相关新闻主要集中在：William’s ruthless plan for Harry, his kids。",
-    "explanation": "Google Trends 显示“prince harry”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：William’s ruthless plan for Harry, his kids。这些报道来自 News.com.au 等媒体，因此带动了集中搜索。",
+    "title": "best",
+    "titleZh": "best",
+    "traffic": "5000+",
+    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
+    "summary": "相关新闻主要集中在：The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget。",
+    "explanation": "Google Trends 显示“best”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget。这些报道来自 Mashable 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "William’s ruthless plan for Harry, his kids",
-        "url": "https://www.news.com.au/entertainment/celebrity-life/royals/explosive-royal-claim-prince-williams-reported-plan-to-strip-harry-archie-lilibet-of-titles/news-story/e4b93d979c7461d8c791def52804f936",
-        "source": "News.com.au"
+        "title": "The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget",
+        "url": "https://mashable.com/tech/best-black-friday-tech-deals-2026-apple-dji-amazon-samsung",
+        "source": "Mashable"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "black friday sale deals",
-    "titleZh": "black friday sale deals",
-    "traffic": "2000+",
-    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
-    "summary": "相关新闻主要集中在：Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time。",
-    "explanation": "Google Trends 显示“black friday sale deals”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time。这些报道来自 ELLE 等媒体，因此带动了集中搜索。",
+    "title": "criminal profile gta 6",
+    "titleZh": "criminal profile gta 6",
+    "traffic": "100+",
+    "started": "Wed, 25 Nov 2026 00:40:00 -0800",
+    "summary": "相关新闻主要集中在：Clearing Up False Info About The ‘GTA 6’ Criminal Profile System。",
+    "explanation": "Google Trends 显示“criminal profile gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Clearing Up False Info About The ‘GTA 6’ Criminal Profile System。这些报道来自 Forbes 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Black Friday Fashion Sales Are Here—These 20 Sites Are Worth Your Time",
-        "url": "https://www.elle.com/fashion/shopping/a74470681/black-friday-fashion-sales-2026/",
-        "source": "ELLE"
+        "title": "Clearing Up False Info About The ‘GTA 6’ Criminal Profile System",
+        "url": "https://www.forbes.com/sites/paultassi/2026/11/23/clearing-up-false-info-about-the-gta-6-criminal-profile-system/",
+        "source": "Forbes"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "atlanta braves",
-    "titleZh": "atlanta braves",
+    "title": "google play",
+    "titleZh": "google play",
     "traffic": "200+",
-    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
-    "summary": "相关新闻主要集中在：2026 Braves Review: José Azócar’s Strong Showing in 11 Games。",
-    "explanation": "Google Trends 显示“atlanta braves”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：2026 Braves Review: José Azócar’s Strong Showing in 11 Games。这些报道来自 BVM Sports 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 25 Nov 2026 00:30:00 -0800",
+    "summary": "相关新闻主要集中在：South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden。",
+    "explanation": "Google Trends 显示“google play”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden。这些报道来自 파이낸셜뉴스 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "2026 Braves Review: José Azócar’s Strong Showing in 11 Games",
-        "url": "https://bvmsports.com/2026/11/23/2026-braves-review-jose-azocars-strong-showing-in-11-games/",
-        "source": "BVM Sports"
+        "title": "South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden",
+        "url": "https://en.fnnews.com/news/202611251008378414",
+        "source": "파이낸셜뉴스"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "volcano",
-    "titleZh": "volcano",
-    "traffic": "100+",
-    "started": "Tue, 24 Nov 2026 02:00:00 -0800",
-    "summary": "相关新闻主要集中在：Kīlauea eruption: lava fountains 650 feet high in Hawaii。",
-    "explanation": "Google Trends 显示“volcano”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Kīlauea eruption: lava fountains 650 feet high in Hawaii。这些报道来自 The Weather Channel 等媒体，因此带动了集中搜索。",
+    "title": "the mosquito bowl",
+    "titleZh": "the mosquito bowl",
+    "traffic": "200+",
+    "started": "Wed, 25 Nov 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'。",
+    "explanation": "Google Trends 显示“the mosquito bowl”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'。这些报道来自 Fox News 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Kīlauea eruption: lava fountains 650 feet high in Hawaii",
-        "url": "https://weather.com/2026/11/23/science/nature/video/kilauea-volcano-lava-fountaining-57th-eruption-hawaii",
-        "source": "The Weather Channel"
+        "title": "'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'",
+        "url": "https://www.foxnews.com/video/6408799114112",
+        "source": "Fox News"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "小豆",
-    "titleZh": "小豆",
-    "traffic": "100+",
-    "started": "Tue, 24 Nov 2026 01:50:00 -0800",
-    "summary": "相关新闻主要集中在：豆包“小豆”月费500元 你愿意买单吗？。",
-    "explanation": "Google Trends 显示“小豆”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：豆包“小豆”月费500元 你愿意买单吗？。这些报道来自 Sohu 等媒体，因此带动了集中搜索。",
+    "title": "hltv",
+    "titleZh": "hltv",
+    "traffic": "200+",
+    "started": "Wed, 25 Nov 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD。",
+    "explanation": "Google Trends 显示“hltv”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD。这些报道来自 Mynewsdesk 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "豆包“小豆”月费500元 你愿意买单吗？",
-        "url": "https://m.sohu.com/a/1105801096_115831?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
-        "source": "Sohu"
+        "title": "JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD",
+        "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/jason-lake-to-receive-first-ever-hltv-lifetime-achievement-award-3483766",
+        "source": "Mynewsdesk"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "mirror",
-    "titleZh": "mirror",
+    "title": "how many kitty litter labs are there",
+    "titleZh": "how many kitty litter labs are there",
     "traffic": "100+",
-    "started": "Tue, 24 Nov 2026 01:50:00 -0800",
-    "summary": "相关新闻主要集中在：UK heatwaves led to record high of more than 5,000 heat-related deaths in England。",
-    "explanation": "Google Trends 显示“mirror”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：UK heatwaves led to record high of more than 5,000 heat-related deaths in England。这些报道来自 The Independent 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 25 Nov 2026 00:10:00 -0800",
+    "summary": "相关新闻主要集中在：GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations。",
+    "explanation": "Google Trends 显示“how many kitty litter labs are there”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "UK heatwaves led to record high of more than 5,000 heat-related deaths in England",
-        "url": "https://www.the-independent.com/news/uk/home-news/heatwave-deaths-uk-2026-ukhsa-b3090480.html",
-        "source": "The Independent"
+        "title": "GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations",
+        "url": "https://demokratis.co.id/en/gta6-kitty-litter-lab-locations",
+        "source": "Demokratis.co.id"
       }
     ]
   }
