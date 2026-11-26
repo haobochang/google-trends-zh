@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "wow forever patch notes",
-    "titleZh": "wow forever patch notes",
-    "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 01:20:00 -0800",
-    "summary": "相关新闻主要集中在：November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever。",
-    "explanation": "Google Trends 显示“wow forever patch notes”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever。这些报道来自 Maxroll 等媒体，因此带动了集中搜索。",
+    "title": "3",
+    "titleZh": "3",
+    "traffic": "1000+",
+    "started": "Thu, 26 Nov 2026 01:00:00 -0800",
+    "summary": "相关新闻主要集中在：Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic。",
+    "explanation": "Google Trends 显示“3”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "November 23 Hotfix Fixes Class and World Buff Issues for World of Warcraft: Forever",
-        "url": "https://maxroll.gg/wow-forever/news/wow-forever-november-23-hotfix-fixes-class-and-world-buff-issues",
-        "source": "Maxroll"
+        "title": "Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic",
+        "url": "https://www.nytimes.com/athletic/7730655/2026/11/25/foster-griffin-signs-guardians-mlb-offseason/",
+        "source": "The New York Times"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "bob seger & the silver bullet band",
-    "titleZh": "bob seger & the silver bullet band",
+    "title": "the legend of zelda wind waker",
+    "titleZh": "the legend of zelda wind waker",
     "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：Rock music icon dies at 78: ‘He was one of the best ever’。",
-    "explanation": "Google Trends 显示“bob seger & the silver bullet band”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Rock music icon dies at 78: ‘He was one of the best ever’。这些报道来自 PennLive.com 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 26 Nov 2026 00:50:00 -0800",
+    "summary": "相关新闻主要集中在：Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves。",
+    "explanation": "Google Trends 显示“the legend of zelda wind waker”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves。这些报道来自 OpenCritic 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Rock music icon dies at 78: ‘He was one of the best ever’",
-        "url": "https://www.pennlive.com/entertainment/2026/11/rock-music-icon-dies-at-78-he-was-one-of-the-best-ever.html",
-        "source": "PennLive.com"
+        "title": "Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves",
+        "url": "https://opencritic.com/news/40302/legend-of-zelda-wind-waker-is-finally-getting-the-remaster-it-deserves",
+        "source": "OpenCritic"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "eastern florida floods",
-    "titleZh": "eastern florida floods",
-    "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：Floods strand hundreds in Central Florida over weekend following heavy rains。",
-    "explanation": "Google Trends 显示“eastern florida floods”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Floods strand hundreds in Central Florida over weekend following heavy rains。这些报道来自 Central Florida Public Media 等媒体，因此带动了集中搜索。",
+    "title": "georgia basketball",
+    "titleZh": "georgia basketball",
+    "traffic": "100+",
+    "started": "Thu, 26 Nov 2026 00:50:00 -0800",
+    "summary": "相关新闻主要集中在：UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops。",
+    "explanation": "Google Trends 显示“georgia basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops。这些报道来自 Cincinnati Enquirer 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Floods strand hundreds in Central Florida over weekend following heavy rains",
-        "url": "https://www.cfpublic.org/housing-homelessness/2026-11-22/central-florida-floods-weekend",
-        "source": "Central Florida Public Media"
+        "title": "UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops",
+        "url": "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/11/24/cincinnati-bearcats-face-georgia-boston-college-espn-events-games/92918908007/",
+        "source": "Cincinnati Enquirer"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "how many endings in gta 6",
-    "titleZh": "how many endings in gta 6",
-    "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale。",
-    "explanation": "Google Trends 显示“how many endings in gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale。这些报道来自 escorenews.com 等媒体，因此带动了集中搜索。",
+    "title": "dominion power outage",
+    "titleZh": "dominion power outage",
+    "traffic": "200+",
+    "started": "Thu, 26 Nov 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads。",
+    "explanation": "Google Trends 显示“dominion power outage”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads。这些报道来自 The Virginian-Pilot 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "All endings of GTA 6: Best, good, bad, dark, breakup and secret endings, how to unlock every finale",
-        "url": "https://escorenews.com/en/article/82855-all-endings-of-gta-6-best-good-bad-dark-breakup-and-secret-endings-how-to-unlock-every-finale",
-        "source": "escorenews.com"
+        "title": "Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads",
+        "url": "https://www.pilotonline.com/2026/11/25/thanksgiving-storm-could-bring-heavy-rain-flooding-to-hampton-roads/",
+        "source": "The Virginian-Pilot"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "best",
-    "titleZh": "best",
-    "traffic": "5000+",
-    "started": "Wed, 25 Nov 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget。",
-    "explanation": "Google Trends 显示“best”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget。这些报道来自 Mashable 等媒体，因此带动了集中搜索。",
+    "title": "dennys",
+    "titleZh": "dennys",
+    "traffic": "500+",
+    "started": "Thu, 26 Nov 2026 00:10:00 -0800",
+    "summary": "相关新闻主要集中在：Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'。",
+    "explanation": "Google Trends 显示“dennys”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'。这些报道来自 New York Post 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "The 37 best Black Friday tech deals actually worth buying, chosen by a tech editor on a budget",
-        "url": "https://mashable.com/tech/best-black-friday-tech-deals-2026-apple-dji-amazon-samsung",
-        "source": "Mashable"
+        "title": "Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'",
+        "url": "https://nypost.com/2026/11/26/us-news/dennys-faces-heat-over-gushy-tribute-to-nvidia-ceo-jensen-huang-just-put-the-pancakes-on-bro/",
+        "source": "New York Post"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "criminal profile gta 6",
-    "titleZh": "criminal profile gta 6",
+    "title": "st louis basketball",
+    "titleZh": "st louis basketball",
     "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 00:40:00 -0800",
-    "summary": "相关新闻主要集中在：Clearing Up False Info About The ‘GTA 6’ Criminal Profile System。",
-    "explanation": "Google Trends 显示“criminal profile gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Clearing Up False Info About The ‘GTA 6’ Criminal Profile System。这些报道来自 Forbes 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 26 Nov 2026 00:00:00 -0800",
+    "summary": "相关新闻主要集中在：Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026。",
+    "explanation": "Google Trends 显示“st louis basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026。这些报道来自 Sportsgambler 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Clearing Up False Info About The ‘GTA 6’ Criminal Profile System",
-        "url": "https://www.forbes.com/sites/paultassi/2026/11/23/clearing-up-false-info-about-the-gta-6-criminal-profile-system/",
-        "source": "Forbes"
+        "title": "Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026",
+        "url": "https://www.sportsgambler.com/betting-tips/basketball/stanford-cardinal-vs-saint-louis-billikens-prediction-odds-2026-11-25/",
+        "source": "Sportsgambler"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "google play",
-    "titleZh": "google play",
-    "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 00:30:00 -0800",
-    "summary": "相关新闻主要集中在：South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden。",
-    "explanation": "Google Trends 显示“google play”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden。这些报道来自 파이낸셜뉴스 等媒体，因此带动了集中搜索。",
+    "title": "in n out",
+    "titleZh": "in n out",
+    "traffic": "2000+",
+    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
+    "summary": "相关新闻主要集中在：Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime。",
+    "explanation": "Google Trends 显示“in n out”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime。这些报道来自 People.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "South Korea’s App Market Skews Toward Google and Apple... 70% of Developers Say Fees Are a Major Burden",
-        "url": "https://en.fnnews.com/news/202611251008378414",
-        "source": "파이낸셜뉴스"
+        "title": "Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime",
+        "url": "https://people.com/woman-allegedly-yelled-racial-slurs-at-mother-and-daughter-in-l-a-in-n-out-burger-complaint-12277337",
+        "source": "People.com"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "the mosquito bowl",
-    "titleZh": "the mosquito bowl",
-    "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'。",
-    "explanation": "Google Trends 显示“the mosquito bowl”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'。这些报道来自 Fox News 等媒体，因此带动了集中搜索。",
+    "title": "sam neill",
+    "titleZh": "sam neill",
+    "traffic": "100+",
+    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
+    "summary": "相关新闻主要集中在：Dario Russo embraces the Australian and the absurd with ‘The Fox’。",
+    "explanation": "Google Trends 显示“sam neill”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dario Russo embraces the Australian and the absurd with ‘The Fox’。这些报道来自 IF Magazine 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "'Friday Night Lights' author Buzz Bissinger says 'The Mosquito Bowl' cast nailed it 'to a T'",
-        "url": "https://www.foxnews.com/video/6408799114112",
-        "source": "Fox News"
+        "title": "Dario Russo embraces the Australian and the absurd with ‘The Fox’",
+        "url": "https://if.com.au/dario-russo-embraces-the-australian-and-the-absurd-with-the-fox/",
+        "source": "IF Magazine"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "hltv",
-    "titleZh": "hltv",
-    "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD。",
-    "explanation": "Google Trends 显示“hltv”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD。这些报道来自 Mynewsdesk 等媒体，因此带动了集中搜索。",
+    "title": "gta 6 chapter 2 mission list",
+    "titleZh": "gta 6 chapter 2 mission list",
+    "traffic": "100+",
+    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
+    "summary": "相关新闻主要集中在：The 'Slow Cinema' of Grand Theft Auto VI。",
+    "explanation": "Google Trends 显示“gta 6 chapter 2 mission list”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The 'Slow Cinema' of Grand Theft Auto VI。这些报道来自 Little White Lies 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "JASON LAKE TO RECEIVE FIRST EVER HLTV LIFETIME ACHIEVEMENT AWARD",
-        "url": "https://www.mynewsdesk.com/uk/swipe-right/pressreleases/jason-lake-to-receive-first-ever-hltv-lifetime-achievement-award-3483766",
-        "source": "Mynewsdesk"
+        "title": "The 'Slow Cinema' of Grand Theft Auto VI",
+        "url": "https://www.lwlies.com/cut-scenes/the-slow-cinema-of-grand-theft-auto-vi",
+        "source": "Little White Lies"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "how many kitty litter labs are there",
-    "titleZh": "how many kitty litter labs are there",
-    "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 00:10:00 -0800",
-    "summary": "相关新闻主要集中在：GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations。",
-    "explanation": "Google Trends 显示“how many kitty litter labs are there”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
+    "title": "criminal profile gta 6",
+    "titleZh": "criminal profile gta 6",
+    "traffic": "200+",
+    "started": "Wed, 25 Nov 2026 23:10:00 -0800",
+    "summary": "相关新闻主要集中在：GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long。",
+    "explanation": "Google Trends 显示“criminal profile gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "GTA 6 Walkthroughs Reveal Kitty Litter Lab Locations",
-        "url": "https://demokratis.co.id/en/gta6-kitty-litter-lab-locations",
-        "source": "Demokratis.co.id"
+        "title": "GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long",
+        "url": "https://www.yahoo.com/entertainment/articles/gta-6-rewards-empathy-because-200144196.html",
+        "source": "Yahoo"
       }
     ]
   }
