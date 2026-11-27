@@ -3,170 +3,170 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "3",
-    "titleZh": "3",
-    "traffic": "1000+",
-    "started": "Thu, 26 Nov 2026 01:00:00 -0800",
-    "summary": "相关新闻主要集中在：Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic。",
-    "explanation": "Google Trends 显示“3”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
+    "title": "is the stock market open today",
+    "titleZh": "is the stock market open today",
+    "traffic": "5000+",
+    "started": "Fri, 27 Nov 2026 01:10:00 -0800",
+    "summary": "相关新闻主要集中在：Is the stock market open on Black Friday 2026?。",
+    "explanation": "Google Trends 显示“is the stock market open today”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Is the stock market open on Black Friday 2026?。这些报道来自 NJ.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Foster Griffin returns to Cleveland on 3-year deal with Guardians: Sources - The Athletic",
-        "url": "https://www.nytimes.com/athletic/7730655/2026/11/25/foster-griffin-signs-guardians-mlb-offseason/",
-        "source": "The New York Times"
+        "title": "Is the stock market open on Black Friday 2026?",
+        "url": "https://www.nj.com/news/2026/11/is-the-stock-market-open-on-black-friday-2026.html",
+        "source": "NJ.com"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "the legend of zelda wind waker",
-    "titleZh": "the legend of zelda wind waker",
-    "traffic": "200+",
-    "started": "Thu, 26 Nov 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves。",
-    "explanation": "Google Trends 显示“the legend of zelda wind waker”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves。这些报道来自 OpenCritic 等媒体，因此带动了集中搜索。",
+    "title": "what time does old navy open on black friday",
+    "titleZh": "what time does old navy open on black friday",
+    "traffic": "100+",
+    "started": "Fri, 27 Nov 2026 00:50:00 -0800",
+    "summary": "相关新闻主要集中在：Shop Old Navy’s Black Friday Deals on Cozy Sweaters, Boots and More From $3。",
+    "explanation": "Google Trends 显示“what time does old navy open on black friday”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Shop Old Navy’s Black Friday Deals on Cozy Sweaters, Boots and More From $3。这些报道来自 TODAY.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Legend Of Zelda: Wind Waker Is Finally Getting The Remaster It Deserves",
-        "url": "https://opencritic.com/news/40302/legend-of-zelda-wind-waker-is-finally-getting-the-remaster-it-deserves",
-        "source": "OpenCritic"
+        "title": "Shop Old Navy’s Black Friday Deals on Cozy Sweaters, Boots and More From $3",
+        "url": "https://www.today.com/shop/old-navy-black-friday-2026-sale-rcna610928",
+        "source": "TODAY.com"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "georgia basketball",
-    "titleZh": "georgia basketball",
-    "traffic": "100+",
-    "started": "Thu, 26 Nov 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops。",
-    "explanation": "Google Trends 显示“georgia basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops。这些报道来自 Cincinnati Enquirer 等媒体，因此带动了集中搜索。",
+    "title": "russian ukraine war",
+    "titleZh": "russian ukraine war",
+    "traffic": "200+",
+    "started": "Fri, 27 Nov 2026 00:40:00 -0800",
+    "summary": "相关新闻主要集中在：Trump urges Putin to stop 'military aggression' as he meets with NATO。",
+    "explanation": "Google Trends 显示“russian ukraine war”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Trump urges Putin to stop 'military aggression' as he meets with NATO。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "UC Bearcats face Georgia, Boston College in Thanksgiving holiday hoops",
-        "url": "https://www.cincinnati.com/story/sports/college/university-of-cincinnati/2026/11/24/cincinnati-bearcats-face-georgia-boston-college-espn-events-games/92918908007/",
-        "source": "Cincinnati Enquirer"
+        "title": "Trump urges Putin to stop 'military aggression' as he meets with NATO",
+        "url": "https://www.usatoday.com/story/news/politics/2026/11/26/trump-urges-putin-to-stop-military-aggression/92970086007/",
+        "source": "USA Today"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "dominion power outage",
-    "titleZh": "dominion power outage",
+    "title": "shead",
+    "titleZh": "shead",
     "traffic": "200+",
-    "started": "Thu, 26 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads。",
-    "explanation": "Google Trends 显示“dominion power outage”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads。这些报道来自 The Virginian-Pilot 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 27 Nov 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：Raptors' Davion Mitchell trade looks awful as he emerges as the point guard they need。",
+    "explanation": "Google Trends 显示“shead”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Raptors' Davion Mitchell trade looks awful as he emerges as the point guard they need。这些报道来自 Raptors Rapture 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Damaging winds, heavy rain and flooding expected ahead of Thanksgiving storm in Hampton Roads",
-        "url": "https://www.pilotonline.com/2026/11/25/thanksgiving-storm-could-bring-heavy-rain-flooding-to-hampton-roads/",
-        "source": "The Virginian-Pilot"
+        "title": "Raptors' Davion Mitchell trade looks awful as he emerges as the point guard they need",
+        "url": "https://raptorsrapture.com/raptors-davion-mitchell-trade-looks-awful-as-he-emerges-as-the-point-guard-they-need",
+        "source": "Raptors Rapture"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "dennys",
-    "titleZh": "dennys",
-    "traffic": "500+",
-    "started": "Thu, 26 Nov 2026 00:10:00 -0800",
-    "summary": "相关新闻主要集中在：Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'。",
-    "explanation": "Google Trends 显示“dennys”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'。这些报道来自 New York Post 等媒体，因此带动了集中搜索。",
+    "title": "mirror",
+    "titleZh": "mirror",
+    "traffic": "100+",
+    "started": "Fri, 27 Nov 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：English regulator won't shy away from action against Man City, says Kogan。",
+    "explanation": "Google Trends 显示“mirror”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：English regulator won't shy away from action against Man City, says Kogan。这些报道来自 Reuters 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Denny’s faces heat over gushy tribute to Nvidia CEO Jensen Huang: 'Just put the pancakes on bro'",
-        "url": "https://nypost.com/2026/11/26/us-news/dennys-faces-heat-over-gushy-tribute-to-nvidia-ceo-jensen-huang-just-put-the-pancakes-on-bro/",
-        "source": "New York Post"
+        "title": "English regulator won't shy away from action against Man City, says Kogan",
+        "url": "https://www.reuters.com/sports/soccer/english-regulator-wont-shy-away-action-against-man-city-says-kogan-2026-11-25/",
+        "source": "Reuters"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "st louis basketball",
-    "titleZh": "st louis basketball",
-    "traffic": "100+",
-    "started": "Thu, 26 Nov 2026 00:00:00 -0800",
-    "summary": "相关新闻主要集中在：Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026。",
-    "explanation": "Google Trends 显示“st louis basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026。这些报道来自 Sportsgambler 等媒体，因此带动了集中搜索。",
+    "title": "aus vs eng",
+    "titleZh": "aus vs eng",
+    "traffic": "2000+",
+    "started": "Thu, 26 Nov 2026 23:50:00 -0800",
+    "summary": "相关新闻主要集中在：The England opening batting pair made in Wales。",
+    "explanation": "Google Trends 显示“aus vs eng”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The England opening batting pair made in Wales。这些报道来自 BBC 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Stanford vs Saint Louis Prediction, Picks & Odds | 25 Nov 2026",
-        "url": "https://www.sportsgambler.com/betting-tips/basketball/stanford-cardinal-vs-saint-louis-billikens-prediction-odds-2026-11-25/",
-        "source": "Sportsgambler"
+        "title": "The England opening batting pair made in Wales",
+        "url": "https://www.bbc.com/sport/cricket/articles/cw1mdzn9dzpzo",
+        "source": "BBC"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "in n out",
-    "titleZh": "in n out",
-    "traffic": "2000+",
-    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime。",
-    "explanation": "Google Trends 显示“in n out”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime。这些报道来自 People.com 等媒体，因此带动了集中搜索。",
+    "title": "gta6 pc port",
+    "titleZh": "gta6 pc port",
+    "traffic": "1000+",
+    "started": "Thu, 26 Nov 2026 23:30:00 -0800",
+    "summary": "相关新闻主要集中在：Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown。",
+    "explanation": "Google Trends 显示“gta6 pc port”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown。这些报道来自 Decrypt 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Woman Allegedly Yelled Anti-Asian Slurs at Mom, Daughter at In-N-Out Burger, Now Being Investigated as Hate Crime",
-        "url": "https://people.com/woman-allegedly-yelled-racial-slurs-at-mother-and-daughter-in-l-a-in-n-out-burger-complaint-12277337",
-        "source": "People.com"
+        "title": "Vibecoded GTA 6 PC Ports Are Now Rendering In-Game Graphics Despite Take-Two Crackdown",
+        "url": "https://decrypt.co/384061/vibecoded-gta-6-pc-ports-are-now-rendering-in-game-graphics-despite-take-two-crackdown",
+        "source": "Decrypt"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "sam neill",
-    "titleZh": "sam neill",
-    "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Dario Russo embraces the Australian and the absurd with ‘The Fox’。",
-    "explanation": "Google Trends 显示“sam neill”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dario Russo embraces the Australian and the absurd with ‘The Fox’。这些报道来自 IF Magazine 等媒体，因此带动了集中搜索。",
+    "title": "white",
+    "titleZh": "white",
+    "traffic": "1000+",
+    "started": "Thu, 26 Nov 2026 23:10:00 -0800",
+    "summary": "相关新闻主要集中在：Trump hosts Frankel, county officials at Mar-a-Lago on Thanksgiving。",
+    "explanation": "Google Trends 显示“white”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Trump hosts Frankel, county officials at Mar-a-Lago on Thanksgiving。这些报道来自 The Palm Beach Post 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Dario Russo embraces the Australian and the absurd with ‘The Fox’",
-        "url": "https://if.com.au/dario-russo-embraces-the-australian-and-the-absurd-with-the-fox/",
-        "source": "IF Magazine"
+        "title": "Trump hosts Frankel, county officials at Mar-a-Lago on Thanksgiving",
+        "url": "https://www.palmbeachpost.com/story/news/trump/2026/11/26/trump-hosts-lois-frankel-county-officials-at-mar-a-lago-on-thanksgiving/92974284007/",
+        "source": "The Palm Beach Post"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "gta 6 chapter 2 mission list",
-    "titleZh": "gta 6 chapter 2 mission list",
-    "traffic": "100+",
-    "started": "Wed, 25 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：The 'Slow Cinema' of Grand Theft Auto VI。",
-    "explanation": "Google Trends 显示“gta 6 chapter 2 mission list”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The 'Slow Cinema' of Grand Theft Auto VI。这些报道来自 Little White Lies 等媒体，因此带动了集中搜索。",
+    "title": "daycare",
+    "titleZh": "daycare",
+    "traffic": "200+",
+    "started": "Thu, 26 Nov 2026 23:10:00 -0800",
+    "summary": "相关新闻主要集中在：Former Pompano Beach Daycare Worker Arrested on Child Molestation Charges。",
+    "explanation": "Google Trends 显示“daycare”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Former Pompano Beach Daycare Worker Arrested on Child Molestation Charges。这些报道来自 TAPinto 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "The 'Slow Cinema' of Grand Theft Auto VI",
-        "url": "https://www.lwlies.com/cut-scenes/the-slow-cinema-of-grand-theft-auto-vi",
-        "source": "Little White Lies"
+        "title": "Former Pompano Beach Daycare Worker Arrested on Child Molestation Charges",
+        "url": "https://www.tapinto.net/towns/pompano-beach/sections/police-and-fire/articles/former-pompano-beach-daycare-worker-arrested-on-child-molestation-charges",
+        "source": "TAPinto"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "criminal profile gta 6",
-    "titleZh": "criminal profile gta 6",
-    "traffic": "200+",
-    "started": "Wed, 25 Nov 2026 23:10:00 -0800",
-    "summary": "相关新闻主要集中在：GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long。",
-    "explanation": "Google Trends 显示“criminal profile gta 6”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "seth meyers",
+    "titleZh": "seth meyers",
+    "traffic": "1000+",
+    "started": "Thu, 26 Nov 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Rabbi Schonbuch to Newsmax: Nvidia CEO Faces Long Road to Rebuilding Trust。",
+    "explanation": "Google Trends 显示“seth meyers”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Rabbi Schonbuch to Newsmax: Nvidia CEO Faces Long Road to Rebuilding Trust。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "GTA 6 rewards empathy because being a \"demigod stomping through the world\" is only fun for so long",
-        "url": "https://www.yahoo.com/entertainment/articles/gta-6-rewards-empathy-because-200144196.html",
+        "title": "Rabbi Schonbuch to Newsmax: Nvidia CEO Faces Long Road to Rebuilding Trust",
+        "url": "https://www.yahoo.com/news/us/articles/rabbi-schonbuch-newsmax-nvidia-ceo-160549558.html",
         "source": "Yahoo"
       }
     ]
