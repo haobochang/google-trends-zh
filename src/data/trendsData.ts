@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "david potts dupre",
-    "titleZh": "david potts dupre",
-    "traffic": "100+",
-    "started": "Mon, 30 Nov 2026 01:20:00 -0800",
-    "summary": "相关新闻主要集中在：Takoma Park Police Confirm Missing Man Is Found Safe。",
-    "explanation": "Google Trends 显示“david potts dupre”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Takoma Park Police Confirm Missing Man Is Found Safe。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
+    "title": "michael caine death",
+    "titleZh": "michael caine death",
+    "traffic": "10000+",
+    "started": "Tue, 1 Dec 2026 08:50:00 -0800",
+    "summary": "相关新闻主要集中在：Schauspieler Michael Caine im Alter von 93 Jahren gestorben。",
+    "explanation": "Google Trends 显示“michael caine death”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Schauspieler Michael Caine im Alter von 93 Jahren gestorben。这些报道来自 FOCUS online 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Takoma Park Police Confirm Missing Man Is Found Safe",
-        "url": "https://cwibc.co.id/en/takoma-park-missing-man-found-safe",
-        "source": "cwibc.co.id"
+        "title": "Schauspieler Michael Caine im Alter von 93 Jahren gestorben",
+        "url": "https://www.focus.de/kultur/schauspieler-michael-caine-im-alter-von-93-jahren-gestorben_208bd6ec-e0af-4453-aaff-c5bca094547b.html",
+        "source": "FOCUS online"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "blood donation",
-    "titleZh": "blood donation",
-    "traffic": "200+",
-    "started": "Mon, 30 Nov 2026 01:00:00 -0800",
-    "summary": "相关新闻主要集中在：Donor 'wanted to help' after Manchester Arena bomb。",
-    "explanation": "Google Trends 显示“blood donation”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Donor 'wanted to help' after Manchester Arena bomb。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "clarence thomas",
+    "titleZh": "clarence thomas",
+    "traffic": "1000+",
+    "started": "Tue, 1 Dec 2026 08:50:00 -0800",
+    "summary": "相关新闻主要集中在：Opinion | The Supreme Court might cross more than Trump at the border。",
+    "explanation": "Google Trends 显示“clarence thomas”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Opinion | The Supreme Court might cross more than Trump at the border。这些报道来自 The Washington Post 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Donor 'wanted to help' after Manchester Arena bomb",
-        "url": "https://www.yahoo.com/news/world/articles/donor-wanted-help-manchester-arena-063241802.html",
-        "source": "Yahoo"
+        "title": "Opinion | The Supreme Court might cross more than Trump at the border",
+        "url": "https://www.washingtonpost.com/opinions/2026/11/23/supreme-court-bucked-trump-tariffs-asylum-ban-case-will-be-harder/",
+        "source": "The Washington Post"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "stylist",
-    "titleZh": "stylist",
-    "traffic": "200+",
-    "started": "Mon, 30 Nov 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：Julianne Hough Defends Her Looks from ‘Dancing With the Stars’ Season 35。",
-    "explanation": "Google Trends 显示“stylist”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Julianne Hough Defends Her Looks from ‘Dancing With the Stars’ Season 35。这些报道来自 Cosmopolitan 等媒体，因此带动了集中搜索。",
+    "title": "michelle yeoh",
+    "titleZh": "michelle yeoh",
+    "traffic": "500+",
+    "started": "Tue, 1 Dec 2026 08:40:00 -0800",
+    "summary": "相关新闻主要集中在：Michelle Yeoh brings Blade Runner 2099 to Manila ahead of Prime Video premiere。",
+    "explanation": "Google Trends 显示“michelle yeoh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Michelle Yeoh brings Blade Runner 2099 to Manila ahead of Prime Video premiere。这些报道来自 GadgetMatch 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Julianne Hough Defends Her Looks from ‘Dancing With the Stars’ Season 35",
-        "url": "https://www.cosmopolitan.com/entertainment/celebs/a74549213/julianne-hough-defends-dwts-style/",
-        "source": "Cosmopolitan"
+        "title": "Michelle Yeoh brings Blade Runner 2099 to Manila ahead of Prime Video premiere",
+        "url": "https://www.gadgetmatch.com/michelle-yeoh-brings-blade-runner-2099-to-manila-ahead-of-prime-video-premiere/",
+        "source": "GadgetMatch"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "housing development",
-    "titleZh": "housing development",
-    "traffic": "200+",
-    "started": "Mon, 30 Nov 2026 00:30:00 -0800",
-    "summary": "相关新闻主要集中在：Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones。",
-    "explanation": "Google Trends 显示“housing development”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones。这些报道来自 Block Club Chicago 等媒体，因此带动了集中搜索。",
+    "title": "brendan sorsby",
+    "titleZh": "brendan sorsby",
+    "traffic": "500+",
+    "started": "Tue, 1 Dec 2026 08:40:00 -0800",
+    "summary": "相关新闻主要集中在：Brendan Sorbsy has accepted an invitation to the Senior Bowl。",
+    "explanation": "Google Trends 显示“brendan sorsby”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Brendan Sorbsy has accepted an invitation to the Senior Bowl。这些报道来自 NBC Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Lincoln Park Neighbors Worry Proposed 7-Story Site Could Overshadow Greystones",
-        "url": "https://blockclubchicago.org/2026/11/19/neighbors-worry-proposed-7-story-building-could-overshadow-greystones/",
-        "source": "Block Club Chicago"
+        "title": "Brendan Sorbsy has accepted an invitation to the Senior Bowl",
+        "url": "https://www.nbcsports.com/nfl/profootballtalk/rumor-mill/news/brendan-sorbsy-has-accepted-an-invitation-to-the-senior-bowl",
+        "source": "NBC Sports"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "housing authority",
-    "titleZh": "housing authority",
+    "title": "the view",
+    "titleZh": "the view",
     "traffic": "500+",
-    "started": "Mon, 30 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：Valley homeless alliance expands partnership with housing authority。",
-    "explanation": "Google Trends 显示“housing authority”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Valley homeless alliance expands partnership with housing authority。这些报道来自 Polk County Itemizer-Observer 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 1 Dec 2026 08:40:00 -0800",
+    "summary": "相关新闻主要集中在：‘The View’ star joins Aaron Rodgers critics, says he ‘could have killed’ teammates’ by breathing ‘COVID droplets’ on them。",
+    "explanation": "Google Trends 显示“the view”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘The View’ star joins Aaron Rodgers critics, says he ‘could have killed’ teammates’ by breathing ‘COVID droplets’ on them。这些报道来自 Yahoo Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Valley homeless alliance expands partnership with housing authority",
-        "url": "https://www.polkio.com/news/valley-homeless-alliance-expands-partnership-with-housing-authority/article_b5161889-a0c9-4ac6-8a54-adf30e548e13.html",
-        "source": "Polk County Itemizer-Observer"
+        "title": "‘The View’ star joins Aaron Rodgers critics, says he ‘could have killed’ teammates’ by breathing ‘COVID droplets’ on them",
+        "url": "https://sports.yahoo.com/nfl/articles/view-star-joins-aaron-rodgers-231340443.html",
+        "source": "Yahoo Sports"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "49ers seahawks game gabby williams",
-    "titleZh": "49ers seahawks game gabby williams",
-    "traffic": "200+",
-    "started": "Mon, 30 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：‘Living The Dream’: USD Grad Gets A Taste Of Title Success With WNBA Champs。",
-    "explanation": "Google Trends 显示“49ers seahawks game gabby williams”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘Living The Dream’: USD Grad Gets A Taste Of Title Success With WNBA Champs。这些报道来自 plaintalk.net 等媒体，因此带动了集中搜索。",
+    "title": "vfb stuttgart vs dynamo",
+    "titleZh": "vfb stuttgart vs dynamo",
+    "traffic": "1000+",
+    "started": "Tue, 1 Dec 2026 08:30:00 -0800",
+    "summary": "相关新闻主要集中在：Achtelfinale: Doppelschlag in der Anfangsphase – Kiel schockt Köln。",
+    "explanation": "Google Trends 显示“vfb stuttgart vs dynamo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Achtelfinale: Doppelschlag in der Anfangsphase – Kiel schockt Köln。这些报道来自 WELT 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "‘Living The Dream’: USD Grad Gets A Taste Of Title Success With WNBA Champs",
-        "url": "https://www.plaintalk.net/local_news/article_b7daa73a-7775-4fef-8fb8-139b26abe21c.html",
-        "source": "plaintalk.net"
+        "title": "Achtelfinale: Doppelschlag in der Anfangsphase – Kiel schockt Köln",
+        "url": "https://www.welt.de/sport/fussball/dfb-pokal/article6b0ee46fdc1375407706e064/achtelfinale-doppelschlag-in-der-anfangsphase-kiel-schockt-koeln.html",
+        "source": "WELT"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "mohsen rezaei",
-    "titleZh": "mohsen rezaei",
-    "traffic": "200+",
-    "started": "Mon, 30 Nov 2026 00:20:00 -0800",
-    "summary": "相关新闻主要集中在：Iran issues new threats as war stalemate drags on。",
-    "explanation": "Google Trends 显示“mohsen rezaei”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Iran issues new threats as war stalemate drags on。这些报道来自 WCYB 等媒体，因此带动了集中搜索。",
+    "title": "holstein kiel vs köln",
+    "titleZh": "holstein kiel vs köln",
+    "traffic": "500+",
+    "started": "Tue, 1 Dec 2026 08:30:00 -0800",
+    "summary": "相关新闻主要集中在：''Das ist kein Bonusspiel'' - Kniat mit breiter Brust vor Köln。",
+    "explanation": "Google Trends 显示“holstein kiel vs köln”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：''Das ist kein Bonusspiel'' - Kniat mit breiter Brust vor Köln。这些报道来自 Sky.de 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Iran issues new threats as war stalemate drags on",
-        "url": "https://wcyb.com/newsletter-daily/iran-issues-new-threats-as-war-stalemate-drags-on",
-        "source": "WCYB"
+        "title": "''Das ist kein Bonusspiel'' - Kniat mit breiter Brust vor Köln",
+        "url": "https://sport.sky.de/fussball/artikel/das-ist-kein-bonusspiel-kniat-mit-breiter-brust-vor-koeln/13618736/34236",
+        "source": "Sky.de"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "bank",
-    "titleZh": "bank",
-    "traffic": "2000+",
-    "started": "Sun, 29 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Carmel mayor says bank failure unlikely to 'meaningfully affect' city projects。",
-    "explanation": "Google Trends 显示“bank”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Carmel mayor says bank failure unlikely to 'meaningfully affect' city projects。这些报道来自 IndyStar 等媒体，因此带动了集中搜索。",
+    "title": "haiti",
+    "titleZh": "haiti",
+    "traffic": "500+",
+    "started": "Tue, 1 Dec 2026 08:30:00 -0800",
+    "summary": "相关新闻主要集中在：Bukele wins fans but few results a month into El Salvador's deployment to Haiti。",
+    "explanation": "Google Trends 显示“haiti”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Bukele wins fans but few results a month into El Salvador's deployment to Haiti。这些报道来自 Reuters 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Carmel mayor says bank failure unlikely to 'meaningfully affect' city projects",
-        "url": "https://www.indystar.com/story/news/politics/2026/11/28/carmel-mayor-says-bank-failure-unlikely-to-meaningfully-affect-city-projects/92995269007/",
-        "source": "IndyStar"
+        "title": "Bukele wins fans but few results a month into El Salvador's deployment to Haiti",
+        "url": "https://www.reuters.com/world/americas/bukele-wins-fans-few-results-month-into-el-salvadors-deployment-haiti-2026-11-28/",
+        "source": "Reuters"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "vanessa williams",
-    "titleZh": "vanessa williams",
-    "traffic": "200+",
-    "started": "Sun, 29 Nov 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Vanessa Williams Shares How Predators Exploited Her Ambitions in Early Music Career。",
-    "explanation": "Google Trends 显示“vanessa williams”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Vanessa Williams Shares How Predators Exploited Her Ambitions in Early Music Career。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "megyn kelly",
+    "titleZh": "megyn kelly",
+    "traffic": "500+",
+    "started": "Tue, 1 Dec 2026 08:30:00 -0800",
+    "summary": "相关新闻主要集中在：Megyn Kelly Makes Asinine Comment About Her Booty During Bizarre Anti-Jennifer Lopez Rant。",
+    "explanation": "Google Trends 显示“megyn kelly”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Megyn Kelly Makes Asinine Comment About Her Booty During Bizarre Anti-Jennifer Lopez Rant。这些报道来自 Yahoo News New Zealand 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Vanessa Williams Shares How Predators Exploited Her Ambitions in Early Music Career",
-        "url": "https://www.yahoo.com/entertainment/celebrity/interviews/articles/vanessa-williams-shares-predators-exploited-012431789.html",
-        "source": "Yahoo"
+        "title": "Megyn Kelly Makes Asinine Comment About Her Booty During Bizarre Anti-Jennifer Lopez Rant",
+        "url": "https://nz.news.yahoo.com/megyn-kelly-makes-asinine-her-014528944.html",
+        "source": "Yahoo News New Zealand"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "allison saul boulder city",
-    "titleZh": "allison saul boulder city",
+    "title": "ukraine vs england",
+    "titleZh": "ukraine vs england",
     "traffic": "1000+",
-    "started": "Sun, 29 Nov 2026 23:40:00 -0800",
-    "summary": "相关新闻主要集中在：Missing woman found dead in Arizona in suspected homicide, Boulder City police say。",
-    "explanation": "Google Trends 显示“allison saul boulder city”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Missing woman found dead in Arizona in suspected homicide, Boulder City police say。这些报道来自 Las Vegas Review-Journal 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 1 Dec 2026 08:20:00 -0800",
+    "summary": "相关新闻主要集中在：A World Cup walkover? Five big questions before England’s playoff against Ukraine。",
+    "explanation": "Google Trends 显示“ukraine vs england”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：A World Cup walkover? Five big questions before England’s playoff against Ukraine。这些报道来自 The Guardian 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Missing woman found dead in Arizona in suspected homicide, Boulder City police say",
-        "url": "https://www.reviewjournal.com/crime/homicides/officer-involved-shooting-reported-in-boulder-city-police-say-3920291/",
-        "source": "Las Vegas Review-Journal"
+        "title": "A World Cup walkover? Five big questions before England’s playoff against Ukraine",
+        "url": "https://www.theguardian.com/football/2026/nov/30/england-women-world-cup-playoff-ukraine-qualifiers-sarina-wiegman-lionesses",
+        "source": "The Guardian"
       }
     ]
   }
