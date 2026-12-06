@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "denver weather snow forecast",
-    "titleZh": "denver weather snow forecast",
-    "traffic": "1000+",
-    "started": "Sat, 5 Dec 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm。",
-    "explanation": "Google Trends 显示“denver weather snow forecast”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm。这些报道来自 KDVR 等媒体，因此带动了集中搜索。",
+    "title": "the body tv series netflix",
+    "titleZh": "the body tv series netflix",
+    "traffic": "100+",
+    "started": "Sun, 6 Dec 2026 00:40:00 -0800",
+    "summary": "相关新闻主要集中在：‘The Body’ Renewed For Season 2 At Netflix。",
+    "explanation": "Google Trends 显示“the body tv series netflix”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘The Body’ Renewed For Season 2 At Netflix。这些报道来自 Deadline 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Denver weather: Pinpoint Weather Alert Days for another weekend snowstorm",
-        "url": "https://kdvr.com/weather/weather-forecast/denver-weather-pinpoint-weather-alert-days-for-another-weekend-snowstorm/",
-        "source": "KDVR"
+        "title": "‘The Body’ Renewed For Season 2 At Netflix",
+        "url": "https://deadline.com/2026/12/the-body-renewed-season-2-netflix-1237237970/",
+        "source": "Deadline"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "beach hazards statement",
-    "titleZh": "beach hazards statement",
+    "title": "pluto",
+    "titleZh": "pluto",
     "traffic": "200+",
-    "started": "Sat, 5 Dec 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：San Diego Weather Forecast Sunny Weekend Dangerous Surf。",
-    "explanation": "Google Trends 显示“beach hazards statement”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：San Diego Weather Forecast Sunny Weekend Dangerous Surf。这些报道来自 Hoodline 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:40:00 -0800",
+    "summary": "相关新闻主要集中在：FAST Channels and the Global TV Marketplace。",
+    "explanation": "Google Trends 显示“pluto”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：FAST Channels and the Global TV Marketplace。这些报道来自 VideoAge International 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "San Diego Weather Forecast Sunny Weekend Dangerous Surf",
-        "url": "https://hoodline.com/2026/12/sun-returns-to-san-diego-as-rough-surf-turns-beaches-risky/",
-        "source": "Hoodline"
+        "title": "FAST Channels and the Global TV Marketplace",
+        "url": "https://www.videoageinternational.net/2026/12/03/watercooler/fast-channels-and-the-global-tv-marketplace/",
+        "source": "VideoAge International"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "jaden smith",
-    "titleZh": "jaden smith",
-    "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：Will Smith, Jada Pinkett Smith Make Rare Red Carpet Appearance to Support Son Jaden Smith。",
-    "explanation": "Google Trends 显示“jaden smith”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Will Smith, Jada Pinkett Smith Make Rare Red Carpet Appearance to Support Son Jaden Smith。这些报道来自 E! News 等媒体，因此带动了集中搜索。",
+    "title": "孟庆丰",
+    "titleZh": "孟庆丰",
+    "traffic": "200+",
+    "started": "Sun, 6 Dec 2026 00:30:00 -0800",
+    "summary": "相关新闻主要集中在：公安部原副部长孟庆丰，退休6年后被查；曾带队调查2015年“股灾”。",
+    "explanation": "Google Trends 显示“孟庆丰”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：公安部原副部长孟庆丰，退休6年后被查；曾带队调查2015年“股灾”。这些报道来自 Sohu 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Will Smith, Jada Pinkett Smith Make Rare Red Carpet Appearance to Support Son Jaden Smith",
-        "url": "https://www.eonline.com/news/1438577/will-smith-jada-pinkett-smith-step-out-for-jaden-smith-fashion-award",
-        "source": "E! News"
+        "title": "公安部原副部长孟庆丰，退休6年后被查；曾带队调查2015年“股灾”",
+        "url": "https://m.sohu.com/a/1111091013_121347613?scm=10001.325_13-325_13.0.0-0-0-0-0.5_1334",
+        "source": "Sohu"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "miles teller",
-    "titleZh": "miles teller",
+    "title": "cruise",
+    "titleZh": "cruise",
     "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:50:00 -0800",
-    "summary": "相关新闻主要集中在：Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’。",
-    "explanation": "Google Trends 显示“miles teller”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’。这些报道来自 Ynetnews 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:30:00 -0800",
+    "summary": "相关新闻主要集中在：A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers。",
+    "explanation": "Google Trends 显示“cruise”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers。这些报道来自 People.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Everyone is talking about Adam Driver, but Scarlett Johansson is the heart of ‘Paper Tiger’",
-        "url": "https://www.ynetnews.com/culture/article/ski5czcyxg",
-        "source": "Ynetnews"
+        "title": "A Georgia Firefighter Vanished from His Eight-Story Cruise Ship Balcony. Now His Wife Is Demanding Answers",
+        "url": "https://people.com/wife-demands-answers-after-georgia-firefighter-goes-overboard-on-thanksgiving-cruise-12325470",
+        "source": "People.com"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "meghan markle",
-    "titleZh": "meghan markle",
-    "traffic": "200+",
-    "started": "Sat, 5 Dec 2026 00:40:00 -0800",
-    "summary": "相关新闻主要集中在：Meghan’s Exciting New Pinot Noir Joins the As Ever Wine Collection。",
-    "explanation": "Google Trends 显示“meghan markle”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Meghan’s Exciting New Pinot Noir Joins the As Ever Wine Collection。这些报道来自 What Meghan Wore 等媒体，因此带动了集中搜索。",
+    "title": "black panther",
+    "titleZh": "black panther",
+    "traffic": "100+",
+    "started": "Sun, 6 Dec 2026 00:20:00 -0800",
+    "summary": "相关新闻主要集中在：Killmonger Reshaped Wakanda More Than Thanos Changed the MCU。",
+    "explanation": "Google Trends 显示“black panther”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Killmonger Reshaped Wakanda More Than Thanos Changed the MCU。这些报道来自 bsinews.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Meghan’s Exciting New Pinot Noir Joins the As Ever Wine Collection",
-        "url": "https://whatmeghanwore.net/meghans-exciting-new-pinot-noir-joins-the-as-ever-wine-collection/",
-        "source": "What Meghan Wore"
+        "title": "Killmonger Reshaped Wakanda More Than Thanos Changed the MCU",
+        "url": "https://bsinews.id/en/killmonger-reshapes-wakanda-ideology",
+        "source": "bsinews.id"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "today wordle hints",
-    "titleZh": "today wordle hints",
+    "title": "lions vs falcons",
+    "titleZh": "lions vs falcons",
     "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:40:00 -0800",
-    "summary": "相关新闻主要集中在：Wordle hint today: Clues for December 5 2026 NYT puzzle #1995。",
-    "explanation": "Google Trends 显示“today wordle hints”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Wordle hint today: Clues for December 5 2026 NYT puzzle #1995。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:10:00 -0800",
+    "summary": "相关新闻主要集中在：Bijan Robinson, Jahmyr Gibbs share the stage on Sunday—Who will steal the show?。",
+    "explanation": "Google Trends 显示“lions vs falcons”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Bijan Robinson, Jahmyr Gibbs share the stage on Sunday—Who will steal the show?。这些报道来自 Atlanta Falcons 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Wordle hint today: Clues for December 5 2026 NYT puzzle #1995",
-        "url": "https://ftw.usatoday.com/story/tech/gaming/2026/12/05/wordle-hint-today-clues-december-5-2026/93085414007/",
-        "source": "USA Today"
+        "title": "Bijan Robinson, Jahmyr Gibbs share the stage on Sunday—Who will steal the show?",
+        "url": "https://www.atlantafalcons.com/news/bijan-robinson-jahmyr-gibbs-falcons-lions-nfl-running-backs",
+        "source": "Atlanta Falcons"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "matthew mayich",
-    "titleZh": "matthew mayich",
+    "title": "millennials",
+    "titleZh": "millennials",
     "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:30:00 -0800",
-    "summary": "相关新闻主要集中在：Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured。",
-    "explanation": "Google Trends 显示“matthew mayich”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured。这些报道来自 ABC15 Arizona 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:10:00 -0800",
+    "summary": "相关新闻主要集中在：Millennials Praise Gen Z Work Habits and Social Values。",
+    "explanation": "Google Trends 显示“millennials”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Millennials Praise Gen Z Work Habits and Social Values。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Family of ASU hockey player Matthew Mayich seeks $44.5M over team workout which left him brain-injured",
-        "url": "https://www.abc15.com/news/local-news/family-of-asu-hockey-player-matthew-mayich-seeks-44-5m-over-team-workout-which-left-him-brain-injured",
-        "source": "ABC15 Arizona"
+        "title": "Millennials Praise Gen Z Work Habits and Social Values",
+        "url": "https://demokratis.co.id/en/millennials-praise-genz-values",
+        "source": "Demokratis.co.id"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "modestino rodrigues",
-    "titleZh": "modestino rodrigues",
+    "title": "jensen ackles",
+    "titleZh": "jensen ackles",
     "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:30:00 -0800",
-    "summary": "相关新闻主要集中在：Modestino Rodrigues rebate francês antes da estreia no UFC: “Sábado é mais um dia para mostrar que o UFC é o meu lugar”。",
-    "explanation": "Google Trends 显示“modestino rodrigues”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Modestino Rodrigues rebate francês antes da estreia no UFC: “Sábado é mais um dia para mostrar que o UFC é o meu lugar”。这些报道来自 A Crítica 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:00:00 -0800",
+    "summary": "相关新闻主要集中在：‘Vought Rising’ trailer reveals Fredrick Vought casting, premiere date。",
+    "explanation": "Google Trends 显示“jensen ackles”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘Vought Rising’ trailer reveals Fredrick Vought casting, premiere date。这些报道来自 Entertainment Weekly 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Modestino Rodrigues rebate francês antes da estreia no UFC: “Sábado é mais um dia para mostrar que o UFC é o meu lugar”",
-        "url": "https://www.acritica.com/esportes/modestino-rodrigues-rebate-frances-antes-da-estreia-no-ufc-sabado-e-mais-um-dia-para-mostrar-que-o-ufc-e-o-meu-lugar/",
-        "source": "A Crítica"
+        "title": "‘Vought Rising’ trailer reveals Fredrick Vought casting, premiere date",
+        "url": "https://ew.com/vought-rising-trailer-frederick-vought-casting-premiere-date-12289699",
+        "source": "Entertainment Weekly"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "attack on titan 3",
-    "titleZh": "attack on titan 3",
+    "title": "sebastian stan",
+    "titleZh": "sebastian stan",
     "traffic": "100+",
-    "started": "Sat, 5 Dec 2026 00:00:00 -0800",
-    "summary": "相关新闻主要集中在：Attack on Titan 3 - Official ‘Explorations Within the Walls’ Gameplay。",
-    "explanation": "Google Trends 显示“attack on titan 3”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Attack on Titan 3 - Official ‘Explorations Within the Walls’ Gameplay。这些报道来自 IGN Pakistan 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 6 Dec 2026 00:00:00 -0800",
+    "summary": "相关新闻主要集中在：Sebastian Stan Tests Prosthetics for The Batman Part 2 with Mike Marino。",
+    "explanation": "Google Trends 显示“sebastian stan”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sebastian Stan Tests Prosthetics for The Batman Part 2 with Mike Marino。这些报道来自 A 90s Kid 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Attack on Titan 3 - Official ‘Explorations Within the Walls’ Gameplay",
-        "url": "https://pk.ign.com/attack-on-titan-3/264856/attack-on-titan-3-official-explorations-within-the-walls-gameplay",
-        "source": "IGN Pakistan"
+        "title": "Sebastian Stan Tests Prosthetics for The Batman Part 2 with Mike Marino",
+        "url": "https://www.a90skid.com/sebastian-stan-tests-prosthetics-for-the-batman-part-2-with-mike-marino/",
+        "source": "A 90s Kid"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "panchayat season 5",
-    "titleZh": "panchayat season 5",
+    "title": "jennifer aniston",
+    "titleZh": "jennifer aniston",
     "traffic": "200+",
-    "started": "Fri, 4 Dec 2026 23:50:00 -0800",
-    "summary": "相关新闻主要集中在：Panchayat: Why the diaspora loves India’s small-town stories。",
-    "explanation": "Google Trends 显示“panchayat season 5”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Panchayat: Why the diaspora loves India’s small-town stories。这些报道来自 Indian Link 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 5 Dec 2026 23:40:00 -0800",
+    "summary": "相关新闻主要集中在：'The Morning Show' gets release date for 5th, final season。",
+    "explanation": "Google Trends 显示“jennifer aniston”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'The Morning Show' gets release date for 5th, final season。这些报道来自 ABC News - Breaking News, Latest News and Videos 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Panchayat: Why the diaspora loves India’s small-town stories",
-        "url": "https://www.indianlink.com.au/panchayat-why-the-diaspora-loves-indias-small-town-stories/",
-        "source": "Indian Link"
+        "title": "'The Morning Show' gets release date for 5th, final season",
+        "url": "https://abcnews.com/GMA/Culture/morning-show-gets-release-date-5th-final-season/story?id=138640415",
+        "source": "ABC News - Breaking News, Latest News and Videos"
       }
     ]
   }
