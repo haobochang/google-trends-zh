@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "prince harry, duke of sussex",
-    "titleZh": "prince harry, duke of sussex",
-    "traffic": "100+",
-    "started": "Mon, 7 Dec 2026 01:30:00 -0800",
-    "summary": "相关新闻主要集中在：Prince Harry And Meghan Won’t Get HRH Titles Back Despite Secret King Charles Meeting: ‘Not Letting Him Back In’。",
-    "explanation": "Google Trends 显示“prince harry, duke of sussex”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Prince Harry And Meghan Won’t Get HRH Titles Back Despite Secret King Charles Meeting: ‘Not Letting Him Back In’。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "new york yankees",
+    "titleZh": "new york yankees",
+    "traffic": "200+",
+    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
+    "summary": "相关新闻主要集中在：Yankees Emerge as Potential Landing Spot for $120 Million Star。",
+    "explanation": "Google Trends 显示“new york yankees”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Yankees Emerge as Potential Landing Spot for $120 Million Star。这些报道来自 Heavy.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Prince Harry And Meghan Won’t Get HRH Titles Back Despite Secret King Charles Meeting: ‘Not Letting Him Back In’",
-        "url": "https://www.yahoo.com/entertainment/celebrity/royals/articles/prince-harry-meghan-won-t-180000542.html",
-        "source": "Yahoo"
+        "title": "Yankees Emerge as Potential Landing Spot for $120 Million Star",
+        "url": "https://heavy.com/sports/mlb/new-york-yankees/landing-spot-120-million-star-free-agent/",
+        "source": "Heavy.com"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "megan fox",
-    "titleZh": "megan fox",
-    "traffic": "200+",
-    "started": "Mon, 7 Dec 2026 01:30:00 -0800",
-    "summary": "相关新闻主要集中在：Dakota Johnson and Machine Gun Kelly take the next step in their unexpected romance。",
-    "explanation": "Google Trends 显示“megan fox”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dakota Johnson and Machine Gun Kelly take the next step in their unexpected romance。这些报道来自 HOLA 等媒体，因此带动了集中搜索。",
+    "title": "indiana fever",
+    "titleZh": "indiana fever",
+    "traffic": "100+",
+    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
+    "summary": "相关新闻主要集中在：Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game。",
+    "explanation": "Google Trends 显示“indiana fever”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game。这些报道来自 NewsBreak: Local News & Alerts 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Dakota Johnson and Machine Gun Kelly take the next step in their unexpected romance",
-        "url": "https://www.hola.com/us/celebrities/20261202938715/dakota-johnson-machine-gun-kelly-take-next-step-relationship/",
-        "source": "HOLA"
+        "title": "Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game",
+        "url": "https://www.newsbreak.com/essentially-sports-363861119/5054041426640-cameras-catch-caitlin-clark-sharing-an-offseason-moment-with-her-mom-and-lexie-hull-at-noblesville-boom-game",
+        "source": "NewsBreak: Local News & Alerts"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "harrison ford",
-    "titleZh": "harrison ford",
+    "title": "wnba",
+    "titleZh": "wnba",
     "traffic": "100+",
-    "started": "Mon, 7 Dec 2026 01:30:00 -0800",
-    "summary": "相关新闻主要集中在：Harrison Ford makes rare comment about wife of 16 years Calista Flockhart。",
-    "explanation": "Google Trends 显示“harrison ford”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Harrison Ford makes rare comment about wife of 16 years Calista Flockhart。这些报道来自 Entertainment Weekly 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
+    "summary": "相关新闻主要集中在：Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement。",
+    "explanation": "Google Trends 显示“wnba”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Harrison Ford makes rare comment about wife of 16 years Calista Flockhart",
-        "url": "https://ew.com/harrison-ford-makes-rare-comment-about-wife-calista-flockhart-12338230",
-        "source": "Entertainment Weekly"
+        "title": "Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement",
+        "url": "https://www.yahoo.com/entertainment/celebrity/articles/congratulations-pour-aliyah-boston-napheesa-012343135.html",
+        "source": "Yahoo"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "ryan cornelius",
-    "titleZh": "ryan cornelius",
+    "title": "orcl stock",
+    "titleZh": "orcl stock",
     "traffic": "500+",
-    "started": "Mon, 7 Dec 2026 01:20:00 -0800",
-    "summary": "相关新闻主要集中在：Two British men freed after 18 years in Dubai prison。",
-    "explanation": "Google Trends 显示“ryan cornelius”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Two British men freed after 18 years in Dubai prison。这些报道来自 Sky News 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
+    "summary": "相关新闻主要集中在：Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.。",
+    "explanation": "Google Trends 显示“orcl stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.。这些报道来自 Barchart.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Two British men freed after 18 years in Dubai prison",
-        "url": "https://news.sky.com/story/british-man-freed-after-18-years-in-dubai-prison-13620643",
-        "source": "Sky News"
+        "title": "Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.",
+        "url": "https://www.barchart.com/story/news/9173421/larry-ellisons-stock-pledges-are-spooking-oracle-investors-what-it-means-for-orcl-stock",
+        "source": "Barchart.com"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "al pacino",
-    "titleZh": "al pacino",
+    "title": "kratom",
+    "titleZh": "kratom",
     "traffic": "100+",
-    "started": "Mon, 7 Dec 2026 01:20:00 -0800",
-    "summary": "相关新闻主要集中在：2003 Meryl Streep-Al Pacino Epic, Which Won 11 Emmys, Named No. 1 'Best TV Miniseries Ever' 23 Years Later。",
-    "explanation": "Google Trends 显示“al pacino”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：2003 Meryl Streep-Al Pacino Epic, Which Won 11 Emmys, Named No. 1 'Best TV Miniseries Ever' 23 Years Later。这些报道来自 Parade Magazine 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 8 Dec 2026 03:20:00 -0800",
+    "summary": "相关新闻主要集中在：DEA targets concentrated kratom products in emergency order. What it means for Virginia。",
+    "explanation": "Google Trends 显示“kratom”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：DEA targets concentrated kratom products in emergency order. What it means for Virginia。这些报道来自 WVIR 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "2003 Meryl Streep-Al Pacino Epic, Which Won 11 Emmys, Named No. 1 'Best TV Miniseries Ever' 23 Years Later",
-        "url": "https://parade.com/tv/2003-meryl-streep-al-pacino-epic-which-won-11-emmys-named-no-1-best-tv-miniseries-ever-23-years-later",
-        "source": "Parade Magazine"
+        "title": "DEA targets concentrated kratom products in emergency order. What it means for Virginia",
+        "url": "https://www.29news.com/2026/12/07/dea-targets-concentrated-kratom-products-emergency-order-what-it-means-virginia/",
+        "source": "WVIR"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "severe thunderstorm warning",
-    "titleZh": "severe thunderstorm warning",
-    "traffic": "2000+",
-    "started": "Mon, 7 Dec 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：Severe weather risk in metro Atlanta Sunday afternoon with tornadoes possible。",
-    "explanation": "Google Trends 显示“severe thunderstorm warning”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Severe weather risk in metro Atlanta Sunday afternoon with tornadoes possible。这些报道来自 WSB-TV 等媒体，因此带动了集中搜索。",
+    "title": "pittsburgh steelers football",
+    "titleZh": "pittsburgh steelers football",
+    "traffic": "1000+",
+    "started": "Tue, 8 Dec 2026 03:20:00 -0800",
+    "summary": "相关新闻主要集中在：NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit。",
+    "explanation": "Google Trends 显示“pittsburgh steelers football”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit。这些报道来自 Sky Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Severe weather risk in metro Atlanta Sunday afternoon with tornadoes possible",
-        "url": "https://www.wsbtv.com/news/local/severe-weather-risk-metro-atlanta-sunday-afternoon-with-tornadoes-possible/GLRE3G25RNC2PDWWHN6SDRZICU/",
-        "source": "WSB-TV"
+        "title": "NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit",
+        "url": "https://www.skysports.com/nfl/news/13621033/nfl-pittsburgh-steelers-beat-houston-texans-for-back-to-back-wins-following-aaron-rodgers-exit",
+        "source": "Sky Sports"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "evercold benchmark",
-    "titleZh": "evercold benchmark",
-    "traffic": "100+",
-    "started": "Mon, 7 Dec 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：FINAL FANTASY XIV updates: Beastmaster goes live, Zephyr unveiled, and Evercold gets a 2027 release date。",
-    "explanation": "Google Trends 显示“evercold benchmark”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：FINAL FANTASY XIV updates: Beastmaster goes live, Zephyr unveiled, and Evercold gets a 2027 release date。这些报道来自 techAU 等媒体，因此带动了集中搜索。",
+    "title": "troy aikman cowboys dak prescott comments",
+    "titleZh": "troy aikman cowboys dak prescott comments",
+    "traffic": "10000+",
+    "started": "Tue, 8 Dec 2026 03:10:00 -0800",
+    "summary": "相关新闻主要集中在：What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout。",
+    "explanation": "Google Trends 显示“troy aikman cowboys dak prescott comments”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout。这些报道来自 Dallas News 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "FINAL FANTASY XIV updates: Beastmaster goes live, Zephyr unveiled, and Evercold gets a 2027 release date",
-        "url": "https://techau.com.au/final-fantasy-xiv-updates-zephyr/",
-        "source": "techAU"
+        "title": "What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout",
+        "url": "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-troy-aikman-dak-prescott-seahawks-22570084.php",
+        "source": "Dallas News"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "covid symptoms 2026",
-    "titleZh": "covid symptoms 2026",
+    "title": "perijove covid variant",
+    "titleZh": "perijove covid variant",
     "traffic": "1000+",
-    "started": "Mon, 7 Dec 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：New coronavirus variant gaining ground in U.S. and Canada。",
-    "explanation": "Google Trends 显示“covid symptoms 2026”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：New coronavirus variant gaining ground in U.S. and Canada。这些报道来自 The Washington Post 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
+    "summary": "相关新闻主要集中在：Global health officials eye spread of new COVID variant。",
+    "explanation": "Google Trends 显示“perijove covid variant”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Global health officials eye spread of new COVID variant。这些报道来自 CIDRAP 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "New coronavirus variant gaining ground in U.S. and Canada",
-        "url": "https://www.washingtonpost.com/health/2026/12/04/new-coronavirus-variant-gaining-ground-us-canada/",
-        "source": "The Washington Post"
+        "title": "Global health officials eye spread of new COVID variant",
+        "url": "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant",
+        "source": "CIDRAP"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "ajax",
-    "titleZh": "ajax",
-    "traffic": "200+",
-    "started": "Mon, 7 Dec 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：VI Live: FC Utrecht raakt niet in paniek na nederlaag bij Ajax。",
-    "explanation": "Google Trends 显示“ajax”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：VI Live: FC Utrecht raakt niet in paniek na nederlaag bij Ajax。这些报道来自 Voetbal International 等媒体，因此带动了集中搜索。",
+    "title": "las vegas raiders",
+    "titleZh": "las vegas raiders",
+    "traffic": "500+",
+    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
+    "summary": "相关新闻主要集中在：Brock Bowers Reunites With Raiders After Las Vegas Dinner。",
+    "explanation": "Google Trends 显示“las vegas raiders”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Brock Bowers Reunites With Raiders After Las Vegas Dinner。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "VI Live: FC Utrecht raakt niet in paniek na nederlaag bij Ajax",
-        "url": "https://www.vi.nl/nieuws/vi-live-ajax-tegen-fc-utrecht-in-de-eredivisie",
-        "source": "Voetbal International"
+        "title": "Brock Bowers Reunites With Raiders After Las Vegas Dinner",
+        "url": "https://cwibc.co.id/en/brock-bowers-raiders-injury-return",
+        "source": "cwibc.co.id"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "baltimore weather",
-    "titleZh": "baltimore weather",
-    "traffic": "200+",
-    "started": "Mon, 7 Dec 2026 01:10:00 -0800",
-    "summary": "相关新闻主要集中在：Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s。",
-    "explanation": "Google Trends 显示“baltimore weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s。这些报道来自 The Baltimore Banner 等媒体，因此带动了集中搜索。",
+    "title": "week 14 fantasy rankings",
+    "titleZh": "week 14 fantasy rankings",
+    "traffic": "100+",
+    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
+    "summary": "相关新闻主要集中在：2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets。",
+    "explanation": "Google Trends 显示“week 14 fantasy rankings”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets。这些报道来自 NFL.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Maryland faces heavy rain, possible thunderstorms before temps plunge into the 20s",
-        "url": "https://www.thebanner.com/community/climate-environment/weather/maryland-rain-forecast-possible-thunderstorms-temps-plunge-GISLVXOHKBBVXOVGTM3CTMEF2Q/",
-        "source": "The Baltimore Banner"
+        "title": "2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets",
+        "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
+        "source": "NFL.com"
       }
     ]
   }
