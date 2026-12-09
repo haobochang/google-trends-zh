@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "new york yankees",
-    "titleZh": "new york yankees",
+    "title": "rahm emanuel",
+    "titleZh": "rahm emanuel",
     "traffic": "200+",
-    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
-    "summary": "相关新闻主要集中在：Yankees Emerge as Potential Landing Spot for $120 Million Star。",
-    "explanation": "Google Trends 显示“new york yankees”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Yankees Emerge as Potential Landing Spot for $120 Million Star。这些报道来自 Heavy.com 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 9 Dec 2026 04:30:00 -0800",
+    "summary": "相关新闻主要集中在：Rahm Emanuel announces book on bipartisan presidential friendships ahead of possible 2028 bid。",
+    "explanation": "Google Trends 显示“rahm emanuel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Rahm Emanuel announces book on bipartisan presidential friendships ahead of possible 2028 bid。这些报道来自 Jewish Insider 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Yankees Emerge as Potential Landing Spot for $120 Million Star",
-        "url": "https://heavy.com/sports/mlb/new-york-yankees/landing-spot-120-million-star-free-agent/",
-        "source": "Heavy.com"
+        "title": "Rahm Emanuel announces book on bipartisan presidential friendships ahead of possible 2028 bid",
+        "url": "https://jewishinsider.com/2026/12/rahm-emanuel-book-bipartisan-presidential-friendships-2028-bid/",
+        "source": "Jewish Insider"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "indiana fever",
-    "titleZh": "indiana fever",
+    "title": "javits frimpong",
+    "titleZh": "javits frimpong",
     "traffic": "100+",
-    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
-    "summary": "相关新闻主要集中在：Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game。",
-    "explanation": "Google Trends 显示“indiana fever”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game。这些报道来自 NewsBreak: Local News & Alerts 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 9 Dec 2026 04:30:00 -0800",
+    "summary": "相关新闻主要集中在：#TSRUpdatez: The NYPD announced that in addition to their initial arrest, detectives also arrested another unidentified 17-year-old male and 18-year-old #JordanRyer making 3 teen arrests in connection with the fatal shooting of 15-year-old #JavitsFrimpong。",
+    "explanation": "Google Trends 显示“javits frimpong”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：#TSRUpdatez: The NYPD announced that in addition to their initial arrest, detectives also arrested another unidentified 17-year-old male and 18-year-old #JordanRyer making 3 teen arrests in connection with the fatal shooting of 15-year-old #JavitsFrimpong。这些报道来自 Instagram 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Cameras Catch Caitlin Clark Sharing an Offseason Moment With Her Mom and Lexie Hull at Noblesville Boom Game",
-        "url": "https://www.newsbreak.com/essentially-sports-363861119/5054041426640-cameras-catch-caitlin-clark-sharing-an-offseason-moment-with-her-mom-and-lexie-hull-at-noblesville-boom-game",
-        "source": "NewsBreak: Local News & Alerts"
+        "title": "#TSRUpdatez: The NYPD announced that in addition to their initial arrest, detectives also arrested another unidentified 17-year-old male and 18-year-old #JordanRyer making 3 teen arrests in connection with the fatal shooting of 15-year-old #JavitsFrimpong",
+        "url": "https://www.instagram.com/p/DgardOLmA84/",
+        "source": "Instagram"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "wnba",
-    "titleZh": "wnba",
+    "title": "bangladesh",
+    "titleZh": "bangladesh",
     "traffic": "100+",
-    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
-    "summary": "相关新闻主要集中在：Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement。",
-    "explanation": "Google Trends 显示“wnba”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 9 Dec 2026 04:30:00 -0800",
+    "summary": "相关新闻主要集中在：Bangladesh and India face a Ganges dilemma as water treaty nears expiry。",
+    "explanation": "Google Trends 显示“bangladesh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Bangladesh and India face a Ganges dilemma as water treaty nears expiry。这些报道来自 Al Jazeera 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Congratulations Pour In From Aliyah Boston, Napheesa Collier & Others After Breanna Stewart Makes Big Personal Announcement",
-        "url": "https://www.yahoo.com/entertainment/celebrity/articles/congratulations-pour-aliyah-boston-napheesa-012343135.html",
-        "source": "Yahoo"
+        "title": "Bangladesh and India face a Ganges dilemma as water treaty nears expiry",
+        "url": "https://www.aljazeera.com/news/2026/12/8/bangladesh-and-india-face-a-ganges-dilemma-as-water-treaty-nears-expiry",
+        "source": "Al Jazeera"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "orcl stock",
-    "titleZh": "orcl stock",
-    "traffic": "500+",
-    "started": "Tue, 8 Dec 2026 03:30:00 -0800",
-    "summary": "相关新闻主要集中在：Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.。",
-    "explanation": "Google Trends 显示“orcl stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.。这些报道来自 Barchart.com 等媒体，因此带动了集中搜索。",
+    "title": "taye diggs",
+    "titleZh": "taye diggs",
+    "traffic": "100+",
+    "started": "Wed, 9 Dec 2026 04:30:00 -0800",
+    "summary": "相关新闻主要集中在：Casting News: The Chosen Crowns Taye Diggs, Clueless Star Returning For Sequel Series, And More。",
+    "explanation": "Google Trends 显示“taye diggs”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Casting News: The Chosen Crowns Taye Diggs, Clueless Star Returning For Sequel Series, And More。这些报道来自 IMDb 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Larry Ellison’s Stock Pledges Are Spooking Oracle Investors. What It Means for ORCL Stock.",
-        "url": "https://www.barchart.com/story/news/9173421/larry-ellisons-stock-pledges-are-spooking-oracle-investors-what-it-means-for-orcl-stock",
-        "source": "Barchart.com"
+        "title": "Casting News: The Chosen Crowns Taye Diggs, Clueless Star Returning For Sequel Series, And More",
+        "url": "https://www.imdb.com/news/ni66105168/",
+        "source": "IMDb"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "kratom",
-    "titleZh": "kratom",
+    "title": "mindhunter",
+    "titleZh": "mindhunter",
     "traffic": "100+",
-    "started": "Tue, 8 Dec 2026 03:20:00 -0800",
-    "summary": "相关新闻主要集中在：DEA targets concentrated kratom products in emergency order. What it means for Virginia。",
-    "explanation": "Google Trends 显示“kratom”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：DEA targets concentrated kratom products in emergency order. What it means for Virginia。这些报道来自 WVIR 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 9 Dec 2026 04:30:00 -0800",
+    "summary": "相关新闻主要集中在：'Mindhunter' and 'Hannibal' Are Good, but the Best 3-Part Substitute Thriller Is Leaving Netflix Soon。",
+    "explanation": "Google Trends 显示“mindhunter”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Mindhunter' and 'Hannibal' Are Good, but the Best 3-Part Substitute Thriller Is Leaving Netflix Soon。这些报道来自 MovieWeb 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "DEA targets concentrated kratom products in emergency order. What it means for Virginia",
-        "url": "https://www.29news.com/2026/12/07/dea-targets-concentrated-kratom-products-emergency-order-what-it-means-virginia/",
-        "source": "WVIR"
+        "title": "'Mindhunter' and 'Hannibal' Are Good, but the Best 3-Part Substitute Thriller Is Leaving Netflix Soon",
+        "url": "https://movieweb.com/the-following-leave-stream-netflix-january-2027/",
+        "source": "MovieWeb"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "pittsburgh steelers football",
-    "titleZh": "pittsburgh steelers football",
-    "traffic": "1000+",
-    "started": "Tue, 8 Dec 2026 03:20:00 -0800",
-    "summary": "相关新闻主要集中在：NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit。",
-    "explanation": "Google Trends 显示“pittsburgh steelers football”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit。这些报道来自 Sky Sports 等媒体，因此带动了集中搜索。",
+    "title": "interest rates",
+    "titleZh": "interest rates",
+    "traffic": "100+",
+    "started": "Wed, 9 Dec 2026 04:10:00 -0800",
+    "summary": "相关新闻主要集中在：Trump aide emailed Fed’s board urging lower rates。",
+    "explanation": "Google Trends 显示“interest rates”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Trump aide emailed Fed’s board urging lower rates。这些报道来自 CNN 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "NFL: Pittsburgh Steelers beat Houston Texans for back-to-back wins following Aaron Rodgers exit",
-        "url": "https://www.skysports.com/nfl/news/13621033/nfl-pittsburgh-steelers-beat-houston-texans-for-back-to-back-wins-following-aaron-rodgers-exit",
-        "source": "Sky Sports"
+        "title": "Trump aide emailed Fed’s board urging lower rates",
+        "url": "https://www.cnn.com/2026/12/08/economy/trump-email-fed-board-rate-cut",
+        "source": "CNN"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "troy aikman cowboys dak prescott comments",
-    "titleZh": "troy aikman cowboys dak prescott comments",
-    "traffic": "10000+",
-    "started": "Tue, 8 Dec 2026 03:10:00 -0800",
-    "summary": "相关新闻主要集中在：What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout。",
-    "explanation": "Google Trends 显示“troy aikman cowboys dak prescott comments”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout。这些报道来自 Dallas News 等媒体，因此带动了集中搜索。",
+    "title": "kevin kregel",
+    "titleZh": "kevin kregel",
+    "traffic": "100+",
+    "started": "Wed, 9 Dec 2026 04:00:00 -0800",
+    "summary": "相关新闻主要集中在：Kevin Kregel, NASA Astronaut Who Commanded Space Shuttles Columbia and Endeavour, Dies at 70。",
+    "explanation": "Google Trends 显示“kevin kregel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Kevin Kregel, NASA Astronaut Who Commanded Space Shuttles Columbia and Endeavour, Dies at 70。这些报道来自 That Eric Alper 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "What Troy Aikman said about Cowboys, Dak Prescott after 'Monday Night Football' blowout",
-        "url": "https://www.dallasnews.com/sports/cowboys/article/dallas-cowboys-troy-aikman-dak-prescott-seahawks-22570084.php",
-        "source": "Dallas News"
+        "title": "Kevin Kregel, NASA Astronaut Who Commanded Space Shuttles Columbia and Endeavour, Dies at 70",
+        "url": "https://www.thatericalper.com/2026/12/08/kevin-kregel-nasa-astronaut-who-commanded-space-shuttles-columbia-and-endeavour-dies-at-70/",
+        "source": "That Eric Alper"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "perijove covid variant",
-    "titleZh": "perijove covid variant",
-    "traffic": "1000+",
-    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
-    "summary": "相关新闻主要集中在：Global health officials eye spread of new COVID variant。",
-    "explanation": "Google Trends 显示“perijove covid variant”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Global health officials eye spread of new COVID variant。这些报道来自 CIDRAP 等媒体，因此带动了集中搜索。",
+    "title": "teacher",
+    "titleZh": "teacher",
+    "traffic": "100+",
+    "started": "Wed, 9 Dec 2026 04:00:00 -0800",
+    "summary": "相关新闻主要集中在：Brodhead boys basketball coach arrested over alleged relationship with student。",
+    "explanation": "Google Trends 显示“teacher”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Brodhead boys basketball coach arrested over alleged relationship with student。这些报道来自 Channel 3000 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Global health officials eye spread of new COVID variant",
-        "url": "https://www.cidrap.umn.edu/covid-19/global-health-officials-eye-spread-new-covid-variant",
-        "source": "CIDRAP"
+        "title": "Brodhead boys basketball coach arrested over alleged relationship with student",
+        "url": "https://www.channel3000.com/news/brodhead-boys-basketball-coach-arrested-over-alleged-relationship-with-student/article_5ac79fed-f4f7-45d4-9727-996ce85ff758.html",
+        "source": "Channel 3000"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "las vegas raiders",
-    "titleZh": "las vegas raiders",
-    "traffic": "500+",
-    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
-    "summary": "相关新闻主要集中在：Brock Bowers Reunites With Raiders After Las Vegas Dinner。",
-    "explanation": "Google Trends 显示“las vegas raiders”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Brock Bowers Reunites With Raiders After Las Vegas Dinner。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
+    "title": "mortgage rates today",
+    "titleZh": "mortgage rates today",
+    "traffic": "100+",
+    "started": "Wed, 9 Dec 2026 04:00:00 -0800",
+    "summary": "相关新闻主要集中在：Current refi mortgage rates report for Dec. 7, 2026。",
+    "explanation": "Google Trends 显示“mortgage rates today”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Current refi mortgage rates report for Dec. 7, 2026。这些报道来自 Fortune 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Brock Bowers Reunites With Raiders After Las Vegas Dinner",
-        "url": "https://cwibc.co.id/en/brock-bowers-raiders-injury-return",
-        "source": "cwibc.co.id"
+        "title": "Current refi mortgage rates report for Dec. 7, 2026",
+        "url": "https://fortune.com/article/current-refi-mortgage-rates-12-07-2026/",
+        "source": "Fortune"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "week 14 fantasy rankings",
-    "titleZh": "week 14 fantasy rankings",
+    "title": "uncle nearest whiskey",
+    "titleZh": "uncle nearest whiskey",
     "traffic": "100+",
-    "started": "Tue, 8 Dec 2026 03:00:00 -0800",
-    "summary": "相关新闻主要集中在：2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets。",
-    "explanation": "Google Trends 显示“week 14 fantasy rankings”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets。这些报道来自 NFL.com 等媒体，因此带动了集中搜索。",
+    "started": "Wed, 9 Dec 2026 04:00:00 -0800",
+    "summary": "相关新闻主要集中在：Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case。",
+    "explanation": "Google Trends 显示“uncle nearest whiskey”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case。这些报道来自 Forbes 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "2026 NFL fantasy football waiver wire, Week 14: WR Pat Bryant, QB Shedeur Sanders among top targets",
-        "url": "https://www.nfl.com/news/2026-nfl-fantasy-football-waiver-wire-week-14-wr-pat-bryant-qb-shedeur-sanders-among-top-targets",
-        "source": "NFL.com"
+        "title": "Fawn Weaver Indicted in $250 Million Uncle Nearest Fraud Case",
+        "url": "https://www.forbes.com/sites/maryroeloffs/2026/12/07/fawn-weavers-fraud-arrest-caps-stunning-downfall-of-uncle-nearest-whiskey-empire/",
+        "source": "Forbes"
       }
     ]
   }
