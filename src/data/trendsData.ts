@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "james lankford",
-    "titleZh": "james lankford",
-    "traffic": "500+",
-    "started": "Fri, 11 Dec 2026 08:00:00 -0800",
-    "summary": "相关新闻主要集中在：A GOP Senator Has a Bomb Decorated as a Christmas Tree in His Senate Office。",
-    "explanation": "Google Trends 显示“james lankford”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：A GOP Senator Has a Bomb Decorated as a Christmas Tree in His Senate Office。这些报道来自 Truthout 等媒体，因此带动了集中搜索。",
+    "title": "al-nassr vs al-shabab",
+    "titleZh": "al-nassr vs al-shabab",
+    "traffic": "2000+",
+    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
+    "summary": "相关新闻主要集中在：With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr。",
+    "explanation": "Google Trends 显示“al-nassr vs al-shabab”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr。这些报道来自 OneFootball 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "A GOP Senator Has a Bomb Decorated as a Christmas Tree in His Senate Office",
-        "url": "https://truthout.org/articles/a-gop-senator-has-a-bomb-decorated-as-a-christmas-tree-in-his-senate-office/",
-        "source": "Truthout"
+        "title": "With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr",
+        "url": "https://onefootball.com/en/news/with-carrasco-and-co-firing-al-shabab-pose-entirely-different-threat-for-champs-al-nassr-43946259",
+        "source": "OneFootball"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "brian kelly",
-    "titleZh": "brian kelly",
+    "title": "psg vs paris fc",
+    "titleZh": "psg vs paris fc",
     "traffic": "200+",
-    "started": "Fri, 11 Dec 2026 08:00:00 -0800",
-    "summary": "相关新闻主要集中在：WMU, EMU are shopping for football coaches. Here are some candidates。",
-    "explanation": "Google Trends 显示“brian kelly”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：WMU, EMU are shopping for football coaches. Here are some candidates。这些报道来自 The Detroit News 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
+    "summary": "相关新闻主要集中在：🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)。",
+    "explanation": "Google Trends 显示“psg vs paris fc”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)。这些报道来自 Les Titis du PSG 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "WMU, EMU are shopping for football coaches. Here are some candidates",
-        "url": "https://www.detroitnews.com/story/sports/college/more-colleges/2026/12/05/western-michigan-broncos-emu-eagles-looking-for-new-head-football-coaches-here-are-candidates/93105558007/",
-        "source": "The Detroit News"
+        "title": "🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)",
+        "url": "https://www.lestitisdupsg.fr/a-la-une/%F0%9F%8E%99%EF%B8%8F14j-l1-pfc-le-psg-trapp-daccord-avec-kebbal-ligue-1/",
+        "source": "Les Titis du PSG"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "keira knightley",
-    "titleZh": "keira knightley",
+    "title": "eyüpspor vs galatasaray",
+    "titleZh": "eyüpspor vs galatasaray",
     "traffic": "200+",
-    "started": "Fri, 11 Dec 2026 07:50:00 -0800",
-    "summary": "相关新闻主要集中在：Sundance releases list of films for inaugural year in Boulder。",
-    "explanation": "Google Trends 显示“keira knightley”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sundance releases list of films for inaugural year in Boulder。这些报道来自 Colorado Public Radio 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
+    "summary": "相关新闻主要集中在：Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates。",
+    "explanation": "Google Trends 显示“eyüpspor vs galatasaray”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates。这些报道来自 VAVEL.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Sundance releases list of films for inaugural year in Boulder",
-        "url": "https://www.cpr.org/2026/12/09/sundance-2027-film-list-released/",
-        "source": "Colorado Public Radio"
+        "title": "Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates",
+        "url": "https://www.vavel.com/en/football/2026/12/12/1283397-eyupspor-vs-galatasaray-live-latest-score-goals-and-turkish-super-lig-updates.html",
+        "source": "VAVEL.com"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "smuggling",
-    "titleZh": "smuggling",
-    "traffic": "500+",
-    "started": "Fri, 11 Dec 2026 07:40:00 -0800",
-    "summary": "相关新闻主要集中在：Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail。",
-    "explanation": "Google Trends 显示“smuggling”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail。这些报道来自 New York Post 等媒体，因此带动了集中搜索。",
+    "title": "ucf basketball",
+    "titleZh": "ucf basketball",
+    "traffic": "200+",
+    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
+    "summary": "相关新闻主要集中在：How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know。",
+    "explanation": "Google Trends 显示“ucf basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know。这些报道来自 Yahoo Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Luigi Mangione in solitary confinement after allegedly smuggling USB drive inside notorious Brooklyn jail",
-        "url": "https://nypost.com/2026/12/10/us-news/luigi-mangione-in-solitary-confinement-after-allegedly-smuggling-usb-drive-inside-notorious-brooklyn-jail/",
-        "source": "New York Post"
+        "title": "How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know",
+        "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-ucf-mens-hoops-vs-110003732.html",
+        "source": "Yahoo Sports"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "ticket master",
-    "titleZh": "ticket master",
-    "traffic": "500+",
-    "started": "Fri, 11 Dec 2026 07:40:00 -0800",
-    "summary": "相关新闻主要集中在：Why is Ticketmaster asking for a selfie and ID? How the Persona security check works。",
-    "explanation": "Google Trends 显示“ticket master”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Why is Ticketmaster asking for a selfie and ID? How the Persona security check works。这些报道来自 Nacionale 等媒体，因此带动了集中搜索。",
+    "title": "valencia - barcelona",
+    "titleZh": "valencia - barcelona",
+    "traffic": "5000+",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades。",
+    "explanation": "Google Trends 显示“valencia - barcelona”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades。这些报道来自 Valencia CF 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Why is Ticketmaster asking for a selfie and ID? How the Persona security check works",
-        "url": "https://www.nacionale.com/en/articles/why-is-ticketmaster-asking-for-selfie-id-persona-security-check-how-it-works",
-        "source": "Nacionale"
+        "title": "PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades",
+        "url": "https://www.valenciacf.com/previa-el-valencia-cf-femenino-recibe-al-fc-barcelona-en-el-puchades",
+        "source": "Valencia CF"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "winter storm forecast",
-    "titleZh": "winter storm forecast",
-    "traffic": "1000+",
-    "started": "Fri, 11 Dec 2026 07:30:00 -0800",
-    "summary": "相关新闻主要集中在：Snow soon? El Niño history offers optimism for snow lovers。",
-    "explanation": "Google Trends 显示“winter storm forecast”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Snow soon? El Niño history offers optimism for snow lovers。这些报道来自 WKBN.com 等媒体，因此带动了集中搜索。",
+    "title": "matias fernandez-pardo",
+    "titleZh": "matias fernandez-pardo",
+    "traffic": "500+",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：Spurs reject is worth more than Williams-Barnett & Lankshear after leaving。",
+    "explanation": "Google Trends 显示“matias fernandez-pardo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Spurs reject is worth more than Williams-Barnett & Lankshear after leaving。这些报道来自 Yardbarker 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Snow soon? El Niño history offers optimism for snow lovers",
-        "url": "https://www.wkbn.com/weather/snow-soon-el-nino-history-offers-optimism-for-snow-lovers/",
-        "source": "WKBN.com"
+        "title": "Spurs reject is worth more than Williams-Barnett & Lankshear after leaving",
+        "url": "https://www.yardbarker.com/soccer/articles/spurs_reject_is_worth_more_than_williams_barnett_lankshear_after_leaving/s1_17897_44694712",
+        "source": "Yardbarker"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "kyiv",
-    "titleZh": "kyiv",
+    "title": "cbs legal thriller schedule change",
+    "titleZh": "cbs legal thriller schedule change",
     "traffic": "200+",
-    "started": "Fri, 11 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：Senior Ukrainian general among four killed in Kyiv car bombing。",
-    "explanation": "Google Trends 显示“kyiv”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Senior Ukrainian general among four killed in Kyiv car bombing。这些报道来自 The Guardian 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal。",
+    "explanation": "Google Trends 显示“cbs legal thriller schedule change”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal。这些报道来自 Variety 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Senior Ukrainian general among four killed in Kyiv car bombing",
-        "url": "https://www.theguardian.com/world/2026/dec/11/suspected-car-bomb-kyiv-russia-airstrikes-ukraine",
-        "source": "The Guardian"
+        "title": "CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal",
+        "url": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
+        "source": "Variety"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "teri hatcher",
-    "titleZh": "teri hatcher",
-    "traffic": "500+",
-    "started": "Fri, 11 Dec 2026 07:10:00 -0800",
-    "summary": "相关新闻主要集中在：Teri Hatcher weighs in on Dean Cain's controversial politics。",
-    "explanation": "Google Trends 显示“teri hatcher”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Teri Hatcher weighs in on Dean Cain's controversial politics。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
+    "title": "jordan",
+    "titleZh": "jordan",
+    "traffic": "200+",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：Damn, That’s Crazy。",
+    "explanation": "Google Trends 显示“jordan”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Damn, That’s Crazy。这些报道来自 Defector 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Teri Hatcher weighs in on Dean Cain's controversial politics",
-        "url": "https://www.usatoday.com/story/entertainment/tv-streaming/2026/12/10/teri-hatcher-dean-cain-superman-political-beliefs-the-sunday-times/93175026007/",
-        "source": "USA Today"
+        "title": "Damn, That’s Crazy",
+        "url": "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj",
+        "source": "Defector"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "passport leak",
-    "titleZh": "passport leak",
-    "traffic": "1000+",
-    "started": "Fri, 11 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds。",
-    "explanation": "Google Trends 显示“passport leak”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds。这些报道来自 CNBC 等媒体，因此带动了集中搜索。",
+    "title": "fugitive",
+    "titleZh": "fugitive",
+    "traffic": "200+",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：California attempted murder fugitive arrested during Forest Hill traffic stop。",
+    "explanation": "Google Trends 显示“fugitive”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：California attempted murder fugitive arrested during Forest Hill traffic stop。这些报道来自 Fort Worth Star-Telegram 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Border cybersecurity flaws exposed passport data of Sam Altman, Bill Gates and British royals, U.S. researcher finds",
-        "url": "https://www.cnbc.com/2026/12/11/passport-data-cyber-hack-altman-gates-royals.html",
-        "source": "CNBC"
+        "title": "California attempted murder fugitive arrested during Forest Hill traffic stop",
+        "url": "https://www.star-telegram.com/news/local/article318517645.html",
+        "source": "Fort Worth Star-Telegram"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "matt patricia",
-    "titleZh": "matt patricia",
-    "traffic": "5000+",
-    "started": "Fri, 11 Dec 2026 06:50:00 -0800",
-    "summary": "相关新闻主要集中在：Ohio State Football Staff Update。",
-    "explanation": "Google Trends 显示“matt patricia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Ohio State Football Staff Update。这些报道来自 Ohio State | Official Athletics Website 等媒体，因此带动了集中搜索。",
+    "title": "vfb stuttgart vs union berlin",
+    "titleZh": "vfb stuttgart vs union berlin",
+    "traffic": "200+",
+    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin。",
+    "explanation": "Google Trends 显示“vfb stuttgart vs union berlin”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin。这些报道来自 Reuters Connect 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Ohio State Football Staff Update",
-        "url": "https://ohiostatebuckeyes.com/news/2026/12/11/ohio-state-football-staff-update",
-        "source": "Ohio State | Official Athletics Website"
+        "title": "Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin",
+        "url": "https://www.reutersconnect.com/item/fuball-bundesliga-vfb-stuttgart-1-fc-union-berlin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNThESUI",
+        "source": "Reuters Connect"
       }
     ]
   }
