@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "al-nassr vs al-shabab",
-    "titleZh": "al-nassr vs al-shabab",
-    "traffic": "2000+",
-    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr。",
-    "explanation": "Google Trends 显示“al-nassr vs al-shabab”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr。这些报道来自 OneFootball 等媒体，因此带动了集中搜索。",
+    "title": "putin goals for nato",
+    "titleZh": "putin goals for nato",
+    "traffic": "200+",
+    "started": "Sun, 13 Dec 2026 06:10:00 -0800",
+    "summary": "相关新闻主要集中在：Russia’s Coming War on Europe。",
+    "explanation": "Google Trends 显示“putin goals for nato”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Russia’s Coming War on Europe。这些报道来自 The Atlantic 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "With Carrasco and Co firing, Al Shabab pose entirely different threat for champs Al Nassr",
-        "url": "https://onefootball.com/en/news/with-carrasco-and-co-firing-al-shabab-pose-entirely-different-threat-for-champs-al-nassr-43946259",
-        "source": "OneFootball"
+        "title": "Russia’s Coming War on Europe",
+        "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/",
+        "source": "The Atlantic"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "psg vs paris fc",
-    "titleZh": "psg vs paris fc",
+    "title": "saddam hussein",
+    "titleZh": "saddam hussein",
     "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)。",
-    "explanation": "Google Trends 显示“psg vs paris fc”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)。这些报道来自 Les Titis du PSG 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 13 Dec 2026 06:10:00 -0800",
+    "summary": "相关新闻主要集中在：Today in History: December 13, 2026。",
+    "explanation": "Google Trends 显示“saddam hussein”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Today in History: December 13, 2026。这些报道来自 Baltimore Sun 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "🎙️[14J-L1] PFC : le PSG, Trapp d’accord avec Kebbal (Ligue 1+)",
-        "url": "https://www.lestitisdupsg.fr/a-la-une/%F0%9F%8E%99%EF%B8%8F14j-l1-pfc-le-psg-trapp-daccord-avec-kebbal-ligue-1/",
-        "source": "Les Titis du PSG"
+        "title": "Today in History: December 13, 2026",
+        "url": "https://www.baltimoresun.com/2026/12/13/today-in-history-december-13-2026/",
+        "source": "Baltimore Sun"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "eyüpspor vs galatasaray",
-    "titleZh": "eyüpspor vs galatasaray",
-    "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates。",
-    "explanation": "Google Trends 显示“eyüpspor vs galatasaray”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates。这些报道来自 VAVEL.com 等媒体，因此带动了集中搜索。",
+    "title": "jessica lange",
+    "titleZh": "jessica lange",
+    "traffic": "1000+",
+    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
+    "summary": "相关新闻主要集中在：\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail。",
+    "explanation": "Google Trends 显示“jessica lange”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail。这些报道来自 Yahoo Lifestyle Canada 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Eyupspor vs Galatasaray LIVE, Latest Score, Goals and Turkish Süper Lig Updates",
-        "url": "https://www.vavel.com/en/football/2026/12/12/1283397-eyupspor-vs-galatasaray-live-latest-score-goals-and-turkish-super-lig-updates.html",
-        "source": "VAVEL.com"
+        "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
+        "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html",
+        "source": "Yahoo Lifestyle Canada"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "ucf basketball",
-    "titleZh": "ucf basketball",
+    "title": "groningen vs feyenoord",
+    "titleZh": "groningen vs feyenoord",
     "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know。",
-    "explanation": "Google Trends 显示“ucf basketball”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know。这些报道来自 Yahoo Sports 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
+    "summary": "相关新闻主要集中在：Van Bronckhorst verklaart afwezigheid Reiss Nelson。",
+    "explanation": "Google Trends 显示“groningen vs feyenoord”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Van Bronckhorst verklaart afwezigheid Reiss Nelson。这些报道来自 FR-Fans.nl 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "How to Watch UCF Men's Hoops vs. Indiana: TV Channel Info, Tipoff Time, and Everything You Need To Know",
-        "url": "https://sports.yahoo.com/mens-college-basketball/articles/watch-ucf-mens-hoops-vs-110003732.html",
-        "source": "Yahoo Sports"
+        "title": "Van Bronckhorst verklaart afwezigheid Reiss Nelson",
+        "url": "https://www.fr-fans.nl/nieuws/80366/van-bronckhorst-verklaart-afwezigheid-reiss-nelson",
+        "source": "FR-Fans.nl"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "valencia - barcelona",
-    "titleZh": "valencia - barcelona",
-    "traffic": "5000+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades。",
-    "explanation": "Google Trends 显示“valencia - barcelona”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades。这些报道来自 Valencia CF 等媒体，因此带动了集中搜索。",
+    "title": "people magazine",
+    "titleZh": "people magazine",
+    "traffic": "200+",
+    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
+    "summary": "相关新闻主要集中在：Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism。",
+    "explanation": "Google Trends 显示“people magazine”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism。这些报道来自 CNN 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "PREVIA | El Valencia CF Femenino recibe al FC Barcelona en el Puchades",
-        "url": "https://www.valenciacf.com/previa-el-valencia-cf-femenino-recibe-al-fc-barcelona-en-el-puchades",
-        "source": "Valencia CF"
+        "title": "Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
+        "url": "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk",
+        "source": "CNN"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "matias fernandez-pardo",
-    "titleZh": "matias fernandez-pardo",
-    "traffic": "500+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Spurs reject is worth more than Williams-Barnett & Lankshear after leaving。",
-    "explanation": "Google Trends 显示“matias fernandez-pardo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Spurs reject is worth more than Williams-Barnett & Lankshear after leaving。这些报道来自 Yardbarker 等媒体，因此带动了集中搜索。",
+    "title": "giants vs seahawks",
+    "titleZh": "giants vs seahawks",
+    "traffic": "100+",
+    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
+    "summary": "相关新闻主要集中在：Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl。",
+    "explanation": "Google Trends 显示“giants vs seahawks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl。这些报道来自 The Seattle Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Spurs reject is worth more than Williams-Barnett & Lankshear after leaving",
-        "url": "https://www.yardbarker.com/soccer/articles/spurs_reject_is_worth_more_than_williams_barnett_lankshear_after_leaving/s1_17897_44694712",
-        "source": "Yardbarker"
+        "title": "Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl",
+        "url": "https://www.seattletimes.com/sports/seahawks/j-j-mccarthy-learned-first-big-lesson-from-sam-darnold-with-vikings-report-says/",
+        "source": "The Seattle Times"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "cbs legal thriller schedule change",
-    "titleZh": "cbs legal thriller schedule change",
+    "title": "farrah fawcett",
+    "titleZh": "farrah fawcett",
     "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal。",
-    "explanation": "Google Trends 显示“cbs legal thriller schedule change”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal。这些报道来自 Variety 等媒体，因此带动了集中搜索。",
+    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
+    "summary": "相关新闻主要集中在：Farrah Fawcett's own artwork heads to Rockport for rare exhibit。",
+    "explanation": "Google Trends 显示“farrah fawcett”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Farrah Fawcett's own artwork heads to Rockport for rare exhibit。这些报道来自 CultureMap San Antonio 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "CBS' Amy Reisenbach on Sheriff Country, Skydance, Amazing Race Renewal",
-        "url": "https://variety.com/2026/tv/news/cbs-amy-reisenbach-sheriff-country-skydance-amazing-race-1236969668/",
-        "source": "Variety"
+        "title": "Farrah Fawcett's own artwork heads to Rockport for rare exhibit",
+        "url": "https://sanantonio.culturemap.com/news/travel/farrah-fawcett-art-exhibit-rockport/",
+        "source": "CultureMap San Antonio"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "jordan",
-    "titleZh": "jordan",
-    "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Damn, That’s Crazy。",
-    "explanation": "Google Trends 显示“jordan”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Damn, That’s Crazy。这些报道来自 Defector 等媒体，因此带动了集中搜索。",
+    "title": "nfl week 14",
+    "titleZh": "nfl week 14",
+    "traffic": "500+",
+    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
+    "summary": "相关新闻主要集中在：NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?。",
+    "explanation": "Google Trends 显示“nfl week 14”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?。这些报道来自 CBS Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Damn, That’s Crazy",
-        "url": "https://defector.com/brooklyn-nets-new-orleans-pelicans-trade-mpj",
-        "source": "Defector"
+        "title": "NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
+        "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/",
+        "source": "CBS Sports"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "fugitive",
-    "titleZh": "fugitive",
-    "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：California attempted murder fugitive arrested during Forest Hill traffic stop。",
-    "explanation": "Google Trends 显示“fugitive”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：California attempted murder fugitive arrested during Forest Hill traffic stop。这些报道来自 Fort Worth Star-Telegram 等媒体，因此带动了集中搜索。",
+    "title": "kimbal musk",
+    "titleZh": "kimbal musk",
+    "traffic": "100+",
+    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
+    "summary": "相关新闻主要集中在：Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta。",
+    "explanation": "Google Trends 显示“kimbal musk”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta。这些报道来自 Benzinga 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "California attempted murder fugitive arrested during Forest Hill traffic stop",
-        "url": "https://www.star-telegram.com/news/local/article318517645.html",
-        "source": "Fort Worth Star-Telegram"
+        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta",
+        "url": "https://www.benzinga.com/news/26/12/63939632/elon-musks-brother-cashed-out-his-last-375000-in-apple-stock-for-tesla-while-the-bank-threatened-to-take-both-houses",
+        "source": "Benzinga"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "vfb stuttgart vs union berlin",
-    "titleZh": "vfb stuttgart vs union berlin",
-    "traffic": "200+",
-    "started": "Sat, 12 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin。",
-    "explanation": "Google Trends 显示“vfb stuttgart vs union berlin”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin。这些报道来自 Reuters Connect 等媒体，因此带动了集中搜索。",
+    "title": "browns depth chart",
+    "titleZh": "browns depth chart",
+    "traffic": "100+",
+    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
+    "summary": "相关新闻主要集中在：Hassan Haskins Called up by Cleveland。",
+    "explanation": "Google Trends 显示“browns depth chart”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hassan Haskins Called up by Cleveland。这些报道来自 Fantasy Footballers Podcast 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Licensable picture: Fußball Bundesliga: VfB Stuttgart – 1. FC Union Berlin",
-        "url": "https://www.reutersconnect.com/item/fuball-bundesliga-vfb-stuttgart-1-fc-union-berlin/dGFnOnJldXRlcnMuY29tLDIwMjY6bmV3c21sX01UMVNJUEEwMDAxNThESUI",
-        "source": "Reuters Connect"
+        "title": "Hassan Haskins Called up by Cleveland",
+        "url": "https://www.thefantasyfootballers.com/news/652806/hassan-haskins-called-up-by-cleveland/",
+        "source": "Fantasy Footballers Podcast"
       }
     ]
   }
