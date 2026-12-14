@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "putin goals for nato",
-    "titleZh": "putin goals for nato",
+    "title": "medicaid work requirements",
+    "titleZh": "medicaid work requirements",
     "traffic": "200+",
-    "started": "Sun, 13 Dec 2026 06:10:00 -0800",
-    "summary": "相关新闻主要集中在：Russia’s Coming War on Europe。",
-    "explanation": "Google Trends 显示“putin goals for nato”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Russia’s Coming War on Europe。这些报道来自 The Atlantic 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 07:20:00 -0800",
+    "summary": "相关新闻主要集中在：Florida vs. NY: Medicaid coverage in an era of work requirements | Column。",
+    "explanation": "Google Trends 显示“medicaid work requirements”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Florida vs. NY: Medicaid coverage in an era of work requirements | Column。这些报道来自 Tampa Bay Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Russia’s Coming War on Europe",
-        "url": "https://www.theatlantic.com/international/2026/12/putin-russia-nato-us/689734/",
-        "source": "The Atlantic"
+        "title": "Florida vs. NY: Medicaid coverage in an era of work requirements | Column",
+        "url": "https://www.tampabay.com/viewpoints/2026/12/14/florida-medicaid-expansion-work-requirements-new-york/",
+        "source": "Tampa Bay Times"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "saddam hussein",
-    "titleZh": "saddam hussein",
+    "title": "butch jones",
+    "titleZh": "butch jones",
     "traffic": "200+",
-    "started": "Sun, 13 Dec 2026 06:10:00 -0800",
-    "summary": "相关新闻主要集中在：Today in History: December 13, 2026。",
-    "explanation": "Google Trends 显示“saddam hussein”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Today in History: December 13, 2026。这些报道来自 Baltimore Sun 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 07:10:00 -0800",
+    "summary": "相关新闻主要集中在：Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season。",
+    "explanation": "Google Trends 显示“butch jones”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season。这些报道来自 A to Z Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Today in History: December 13, 2026",
-        "url": "https://www.baltimoresun.com/2026/12/13/today-in-history-december-13-2026/",
-        "source": "Baltimore Sun"
+        "title": "Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season",
+        "url": "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/",
+        "source": "A to Z Sports"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "jessica lange",
-    "titleZh": "jessica lange",
-    "traffic": "1000+",
-    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
-    "summary": "相关新闻主要集中在：\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail。",
-    "explanation": "Google Trends 显示“jessica lange”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail。这些报道来自 Yahoo Lifestyle Canada 等媒体，因此带动了集中搜索。",
+    "title": "orcl",
+    "titleZh": "orcl",
+    "traffic": "200+",
+    "started": "Mon, 14 Dec 2026 07:10:00 -0800",
+    "summary": "相关新闻主要集中在：Oracle Growth Unlikely to Save Stock From Worst Year Since 2001。",
+    "explanation": "Google Trends 显示“orcl”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Oracle Growth Unlikely to Save Stock From Worst Year Since 2001。这些报道来自 Bloomberg 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "\"She Was So Over Her\": Hollywood Veteran's Interaction With Rising Star Ignites Chaos As Viewers Spot Body Language Detail",
-        "url": "https://ca.style.yahoo.com/she-over-her-hollywood-veterans-231912487.html",
-        "source": "Yahoo Lifestyle Canada"
+        "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
+        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
+        "source": "Bloomberg"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "groningen vs feyenoord",
-    "titleZh": "groningen vs feyenoord",
+    "title": "ps5 pro",
+    "titleZh": "ps5 pro",
     "traffic": "200+",
-    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
-    "summary": "相关新闻主要集中在：Van Bronckhorst verklaart afwezigheid Reiss Nelson。",
-    "explanation": "Google Trends 显示“groningen vs feyenoord”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Van Bronckhorst verklaart afwezigheid Reiss Nelson。这些报道来自 FR-Fans.nl 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)。",
+    "explanation": "Google Trends 显示“ps5 pro”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)。这些报道来自 The Verge 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Van Bronckhorst verklaart afwezigheid Reiss Nelson",
-        "url": "https://www.fr-fans.nl/nieuws/80366/van-bronckhorst-verklaart-afwezigheid-reiss-nelson",
-        "source": "FR-Fans.nl"
+        "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
+        "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
+        "source": "The Verge"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "people magazine",
-    "titleZh": "people magazine",
+    "title": "netflix stock",
+    "titleZh": "netflix stock",
     "traffic": "200+",
-    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
-    "summary": "相关新闻主要集中在：Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism。",
-    "explanation": "Google Trends 显示“people magazine”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism。这些报道来自 CNN 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal。",
+    "explanation": "Google Trends 显示“netflix stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal。这些报道来自 Al Jazeera 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Luigi Mangione: Prosecutors liken killing of UnitedHealthcare CEO Brian Thompson to an act of terrorism",
-        "url": "https://www.cnn.com/2026/12/12/us/mangione-federal-prosecutors-request-life-sentence-hnk",
-        "source": "CNN"
+        "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
+        "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal",
+        "source": "Al Jazeera"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "giants vs seahawks",
-    "titleZh": "giants vs seahawks",
-    "traffic": "100+",
-    "started": "Sun, 13 Dec 2026 06:00:00 -0800",
-    "summary": "相关新闻主要集中在：Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl。",
-    "explanation": "Google Trends 显示“giants vs seahawks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl。这些报道来自 The Seattle Times 等媒体，因此带动了集中搜索。",
+    "title": "boeing stock",
+    "titleZh": "boeing stock",
+    "traffic": "200+",
+    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
+    "summary": "相关新闻主要集中在：Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall。",
+    "explanation": "Google Trends 显示“boeing stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall。这些报道来自 Investor's Business Daily 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Why Sunday’s Seahawks-Giants game is being called the Karaoke Bowl",
-        "url": "https://www.seattletimes.com/sports/seahawks/j-j-mccarthy-learned-first-big-lesson-from-sam-darnold-with-vikings-report-says/",
-        "source": "The Seattle Times"
+        "title": "Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall",
+        "url": "https://www.investors.com/news/boeing-777x-engine-durability-issue-ge-aerospace-fix-delay-ba-ge-stock-dow-jones/",
+        "source": "Investor's Business Daily"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "farrah fawcett",
-    "titleZh": "farrah fawcett",
+    "title": "now stock",
+    "titleZh": "now stock",
     "traffic": "200+",
-    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
-    "summary": "相关新闻主要集中在：Farrah Fawcett's own artwork heads to Rockport for rare exhibit。",
-    "explanation": "Google Trends 显示“farrah fawcett”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Farrah Fawcett's own artwork heads to Rockport for rare exhibit。这些报道来自 CultureMap San Antonio 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 06:50:00 -0800",
+    "summary": "相关新闻主要集中在：ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)。",
+    "explanation": "Google Trends 显示“now stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)。这些报道来自 Seeking Alpha 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Farrah Fawcett's own artwork heads to Rockport for rare exhibit",
-        "url": "https://sanantonio.culturemap.com/news/travel/farrah-fawcett-art-exhibit-rockport/",
-        "source": "CultureMap San Antonio"
+        "title": "ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)",
+        "url": "https://seekingalpha.com/article/4976119-servicenow-the-saas-apocalypse-is-back-and-im-all-for-it-rating-upgrade",
+        "source": "Seeking Alpha"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "nfl week 14",
-    "titleZh": "nfl week 14",
+    "title": "monica crowley",
+    "titleZh": "monica crowley",
     "traffic": "500+",
-    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
-    "summary": "相关新闻主要集中在：NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?。",
-    "explanation": "Google Trends 显示“nfl week 14”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?。这些报道来自 CBS Sports 等媒体，因此带动了集中搜索。",
+    "started": "Mon, 14 Dec 2026 06:40:00 -0800",
+    "summary": "相关新闻主要集中在：🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim。",
+    "explanation": "Google Trends 显示“monica crowley”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim。这些报道来自 X 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "NFL Week 14 expert picks, best bets, odds: Who has edge in Chiefs-Bengals? Will the Seahawks rout the Giants?",
-        "url": "https://www.cbssports.com/nfl/news/nfl-week-14-expert-picks-odds-best-bets-teasers-survivor-picks/",
-        "source": "CBS Sports"
+        "title": "🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim",
+        "url": "https://x.com/MarioNawfal/status/2132493313118810314/video/1",
+        "source": "X"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "kimbal musk",
-    "titleZh": "kimbal musk",
-    "traffic": "100+",
-    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
-    "summary": "相关新闻主要集中在：Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta。",
-    "explanation": "Google Trends 显示“kimbal musk”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta。这些报道来自 Benzinga 等媒体，因此带动了集中搜索。",
+    "title": "australia",
+    "titleZh": "australia",
+    "traffic": "200+",
+    "started": "Mon, 14 Dec 2026 06:40:00 -0800",
+    "summary": "相关新闻主要集中在：Cyberattacks Hit Australia Every Six Minutes, Authorities Say。",
+    "explanation": "Google Trends 显示“australia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cyberattacks Hit Australia Every Six Minutes, Authorities Say。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Elon Musk's Brother Cashed Out His Last $375,000 in Apple Stock for Tesla While the Bank Threatened to Ta",
-        "url": "https://www.benzinga.com/news/26/12/63939632/elon-musks-brother-cashed-out-his-last-375000-in-apple-stock-for-tesla-while-the-bank-threatened-to-take-both-houses",
-        "source": "Benzinga"
+        "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
+        "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+        "source": "The New York Times"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "browns depth chart",
-    "titleZh": "browns depth chart",
-    "traffic": "100+",
-    "started": "Sun, 13 Dec 2026 05:50:00 -0800",
-    "summary": "相关新闻主要集中在：Hassan Haskins Called up by Cleveland。",
-    "explanation": "Google Trends 显示“browns depth chart”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hassan Haskins Called up by Cleveland。这些报道来自 Fantasy Footballers Podcast 等媒体，因此带动了集中搜索。",
+    "title": "sophia bush",
+    "titleZh": "sophia bush",
+    "traffic": "500+",
+    "started": "Mon, 14 Dec 2026 06:30:00 -0800",
+    "summary": "相关新闻主要集中在：Sophia Bush shares photo in hospital with crutches and moon boot。",
+    "explanation": "Google Trends 显示“sophia bush”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sophia Bush shares photo in hospital with crutches and moon boot。这些报道来自 Rhyl Journal 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Hassan Haskins Called up by Cleveland",
-        "url": "https://www.thefantasyfootballers.com/news/652806/hassan-haskins-called-up-by-cleveland/",
-        "source": "Fantasy Footballers Podcast"
+        "title": "Sophia Bush shares photo in hospital with crutches and moon boot",
+        "url": "https://www.rhyljournal.co.uk/leisure/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
+        "source": "Rhyl Journal"
       }
     ]
   }
