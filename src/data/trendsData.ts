@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "medicaid work requirements",
-    "titleZh": "medicaid work requirements",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:20:00 -0800",
-    "summary": "相关新闻主要集中在：Florida vs. NY: Medicaid coverage in an era of work requirements | Column。",
-    "explanation": "Google Trends 显示“medicaid work requirements”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Florida vs. NY: Medicaid coverage in an era of work requirements | Column。这些报道来自 Tampa Bay Times 等媒体，因此带动了集中搜索。",
+    "title": "knicks hornets karl-anthony towns trade",
+    "titleZh": "knicks hornets karl-anthony towns trade",
+    "traffic": "500+",
+    "started": "Tue, 15 Dec 2026 12:00:00 -0800",
+    "summary": "相关新闻主要集中在：Knicks Land ‘Perfect Trade Partner’ for 24-Year-Old Star PG Ahead of Deadline。",
+    "explanation": "Google Trends 显示“knicks hornets karl-anthony towns trade”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Knicks Land ‘Perfect Trade Partner’ for 24-Year-Old Star PG Ahead of Deadline。这些报道来自 Yahoo Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Florida vs. NY: Medicaid coverage in an era of work requirements | Column",
-        "url": "https://www.tampabay.com/viewpoints/2026/12/14/florida-medicaid-expansion-work-requirements-new-york/",
-        "source": "Tampa Bay Times"
+        "title": "Knicks Land ‘Perfect Trade Partner’ for 24-Year-Old Star PG Ahead of Deadline",
+        "url": "https://sports.yahoo.com/nba/articles/knicks-land-perfect-trade-partner-185213918.html",
+        "source": "Yahoo Sports"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "butch jones",
-    "titleZh": "butch jones",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:10:00 -0800",
-    "summary": "相关新闻主要集中在：Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season。",
-    "explanation": "Google Trends 显示“butch jones”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season。这些报道来自 A to Z Sports 等媒体，因此带动了集中搜索。",
+    "title": "damian lillard",
+    "titleZh": "damian lillard",
+    "traffic": "500+",
+    "started": "Tue, 15 Dec 2026 12:00:00 -0800",
+    "summary": "相关新闻主要集中在：Damian Lillard Unlikely to Play Tuesday - NBA News | Fantasy Basketball。",
+    "explanation": "Google Trends 显示“damian lillard”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Damian Lillard Unlikely to Play Tuesday - NBA News | Fantasy Basketball。这些报道来自 RotoBaller 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Former Tennessee head coach Butch Jones has a new home in college football after getting fired by Arkansas State earlier this season",
-        "url": "https://atozsports.com/nashville/volunteers/tennessee-vols-coach-butch-jones-college-football-fired-arkansas-state/",
-        "source": "A to Z Sports"
+        "title": "Damian Lillard Unlikely to Play Tuesday - NBA News | Fantasy Basketball",
+        "url": "https://www.rotoballer.com/player-news/damian-lillard-unlikely-to-play-tuesday/2021843",
+        "source": "RotoBaller"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "orcl",
-    "titleZh": "orcl",
+    "title": "zamora cf vs real betis",
+    "titleZh": "zamora cf vs real betis",
     "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:10:00 -0800",
-    "summary": "相关新闻主要集中在：Oracle Growth Unlikely to Save Stock From Worst Year Since 2001。",
-    "explanation": "Google Trends 显示“orcl”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Oracle Growth Unlikely to Save Stock From Worst Year Since 2001。这些报道来自 Bloomberg 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 15 Dec 2026 12:00:00 -0800",
+    "summary": "相关新闻主要集中在：Preview: Zamora CF vs Real Betis - prediction, team news, lineups。",
+    "explanation": "Google Trends 显示“zamora cf vs real betis”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Preview: Zamora CF vs Real Betis - prediction, team news, lineups。这些报道来自 Sports Mole 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Oracle Growth Unlikely to Save Stock From Worst Year Since 2001",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-14/oracle-growth-unlikely-to-save-stock-from-worst-year-since-2001",
-        "source": "Bloomberg"
+        "title": "Preview: Zamora CF vs Real Betis - prediction, team news, lineups",
+        "url": "https://www.sportsmole.co.uk/football/zamora-cf-esp/copa-del-rey/preview/zamora-vs-betis-prediction-team-news-lineups_611137.html",
+        "source": "Sports Mole"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "ps5 pro",
-    "titleZh": "ps5 pro",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)。",
-    "explanation": "Google Trends 显示“ps5 pro”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)。这些报道来自 The Verge 等媒体，因此带动了集中搜索。",
+    "title": "antequera - villarreal",
+    "titleZh": "antequera - villarreal",
+    "traffic": "1000+",
+    "started": "Tue, 15 Dec 2026 11:50:00 -0800",
+    "summary": "相关新闻主要集中在：Abraham Paz: \"Día para disfrutarlo, pero sin olvidar que vamos a competir\"。",
+    "explanation": "Google Trends 显示“antequera - villarreal”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Abraham Paz: \"Día para disfrutarlo, pero sin olvidar que vamos a competir\"。这些报道来自 Cadena SER 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "The PlayStation 5 is back in stock, likely for a very limited time (update: sold out)",
-        "url": "https://www.theverge.com/gadgets/1053926/sony-playstation-5-digital-edition-pro-restock-holiday-2026",
-        "source": "The Verge"
+        "title": "Abraham Paz: \"Día para disfrutarlo, pero sin olvidar que vamos a competir\"",
+        "url": "https://cadenaser.com/andalucia/2026/12/14/abraham-paz-dia-para-disfrutarlo-pero-sin-olvidar-que-vamos-a-competir-ser-antequera/",
+        "source": "Cadena SER"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "netflix stock",
-    "titleZh": "netflix stock",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal。",
-    "explanation": "Google Trends 显示“netflix stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal。这些报道来自 Al Jazeera 等媒体，因此带动了集中搜索。",
+    "title": "paige shiver michigan",
+    "titleZh": "paige shiver michigan",
+    "traffic": "1000+",
+    "started": "Tue, 15 Dec 2026 11:50:00 -0800",
+    "summary": "相关新闻主要集中在：Sherrone Moore’s ex-assistant sues Michigan, alleges ‘hostile or abusive work environment’。",
+    "explanation": "Google Trends 显示“paige shiver michigan”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sherrone Moore’s ex-assistant sues Michigan, alleges ‘hostile or abusive work environment’。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Netflix wins US broadcasting rights for men’s World Cup as Fox loses deal",
-        "url": "https://www.aljazeera.com/sports/2026/12/11/netflix-wins-us-broadcasting-rights-for-world-cup-as-fox-loses-deal",
-        "source": "Al Jazeera"
-      }
-    ]
-  },
-  {
-    "rank": 6,
-    "title": "boeing stock",
-    "titleZh": "boeing stock",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 07:00:00 -0800",
-    "summary": "相关新闻主要集中在：Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall。",
-    "explanation": "Google Trends 显示“boeing stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall。这些报道来自 Investor's Business Daily 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Boeing 777X Program Faces New Delays From GE Aerospace, Shares Fall",
-        "url": "https://www.investors.com/news/boeing-777x-engine-durability-issue-ge-aerospace-fix-delay-ba-ge-stock-dow-jones/",
-        "source": "Investor's Business Daily"
-      }
-    ]
-  },
-  {
-    "rank": 7,
-    "title": "now stock",
-    "titleZh": "now stock",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 06:50:00 -0800",
-    "summary": "相关新闻主要集中在：ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)。",
-    "explanation": "Google Trends 显示“now stock”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)。这些报道来自 Seeking Alpha 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "ServiceNow: The SaaS Apocalypse Is Back And I'm All For It (Rating Upgrade) (NYSE:NOW)",
-        "url": "https://seekingalpha.com/article/4976119-servicenow-the-saas-apocalypse-is-back-and-im-all-for-it-rating-upgrade",
-        "source": "Seeking Alpha"
-      }
-    ]
-  },
-  {
-    "rank": 8,
-    "title": "monica crowley",
-    "titleZh": "monica crowley",
-    "traffic": "500+",
-    "started": "Mon, 14 Dec 2026 06:40:00 -0800",
-    "summary": "相关新闻主要集中在：🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim。",
-    "explanation": "Google Trends 显示“monica crowley”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim。这些报道来自 X 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "🇿🇦 Imagine having no sidewalks in your neighborhood because you’re afraid that a demon will come and bang your wife. 👹 Welcome to South Africa. Where Tokoloshe don’t mess around, and they don’t mess around with Tokoloshe! Not my wife… not this tim",
-        "url": "https://x.com/MarioNawfal/status/2132493313118810314/video/1",
-        "source": "X"
-      }
-    ]
-  },
-  {
-    "rank": 9,
-    "title": "australia",
-    "titleZh": "australia",
-    "traffic": "200+",
-    "started": "Mon, 14 Dec 2026 06:40:00 -0800",
-    "summary": "相关新闻主要集中在：Cyberattacks Hit Australia Every Six Minutes, Authorities Say。",
-    "explanation": "Google Trends 显示“australia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cyberattacks Hit Australia Every Six Minutes, Authorities Say。这些报道来自 The New York Times 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Cyberattacks Hit Australia Every Six Minutes, Authorities Say",
-        "url": "https://www.nytimes.com/2026/12/11/world/asia/australia-ai-cyberattacks.html",
+        "title": "Sherrone Moore’s ex-assistant sues Michigan, alleges ‘hostile or abusive work environment’",
+        "url": "https://www.nytimes.com/athletic/7865423/2026/12/15/michigan-lawsuit-paige-shiver-sherrone-moore/",
         "source": "The New York Times"
       }
     ]
   },
   {
-    "rank": 10,
-    "title": "sophia bush",
-    "titleZh": "sophia bush",
+    "rank": 6,
+    "title": "cartagena - sevilla",
+    "titleZh": "cartagena - sevilla",
     "traffic": "500+",
-    "started": "Mon, 14 Dec 2026 06:30:00 -0800",
-    "summary": "相关新闻主要集中在：Sophia Bush shares photo in hospital with crutches and moon boot。",
-    "explanation": "Google Trends 显示“sophia bush”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sophia Bush shares photo in hospital with crutches and moon boot。这些报道来自 Rhyl Journal 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 15 Dec 2026 11:50:00 -0800",
+    "summary": "相关新闻主要集中在：Sueños de Copa en el Cartagonova。",
+    "explanation": "Google Trends 显示“cartagena - sevilla”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sueños de Copa en el Cartagonova。这些报道来自 FC Cartagena 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Sophia Bush shares photo in hospital with crutches and moon boot",
-        "url": "https://www.rhyljournal.co.uk/leisure/national/26813545.sophia-bush-shares-photo-hospital-crutches-moon-boot/",
-        "source": "Rhyl Journal"
+        "title": "Sueños de Copa en el Cartagonova",
+        "url": "https://www.fccartagena.es/noticias/suenos-de-copa-en-el-cartagonova",
+        "source": "FC Cartagena"
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "title": "ultra",
+    "titleZh": "ultra",
+    "traffic": "200+",
+    "started": "Tue, 15 Dec 2026 11:50:00 -0800",
+    "summary": "相关新闻主要集中在：MOZA PlayStation Direct Drive Lineup Is Now Available From €499。",
+    "explanation": "Google Trends 显示“ultra”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：MOZA PlayStation Direct Drive Lineup Is Now Available From €499。这些报道来自 BoxThisLap 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "MOZA PlayStation Direct Drive Lineup Is Now Available From €499",
+        "url": "https://boxthislap.org/moza-playstation-direct-drive-r5s-pro-r16s-ultra/",
+        "source": "BoxThisLap"
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "title": "alex pretti",
+    "titleZh": "alex pretti",
+    "traffic": "20000+",
+    "started": "Tue, 15 Dec 2026 11:40:00 -0800",
+    "summary": "相关新闻主要集中在：Border Patrol agent charged with murder in killing of Alex Pretti。",
+    "explanation": "Google Trends 显示“alex pretti”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Border Patrol agent charged with murder in killing of Alex Pretti。这些报道来自 5 EYEWITNESS NEWS 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Border Patrol agent charged with murder in killing of Alex Pretti",
+        "url": "https://kstp.com/kstp-news/top-news/border-patrol-agent-charged-with-murder-in-killing-of-alex-pretti/",
+        "source": "5 EYEWITNESS NEWS"
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "title": "christopher laneve",
+    "titleZh": "christopher laneve",
+    "traffic": "500+",
+    "started": "Tue, 15 Dec 2026 11:40:00 -0800",
+    "summary": "相关新闻主要集中在：Pete Hegseth’s Pentagon Mess Hits New Low as Republicans Revolt Over Nomination of Christopher LaNeve。",
+    "explanation": "Google Trends 显示“christopher laneve”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Pete Hegseth’s Pentagon Mess Hits New Low as Republicans Revolt Over Nomination of Christopher LaNeve。这些报道来自 The Daily Beast 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Pete Hegseth’s Pentagon Mess Hits New Low as Republicans Revolt Over Nomination of Christopher LaNeve",
+        "url": "https://www.thedailybeast.com/pete-hegseths-pentagon-mess-hits-new-low-as-republicans-revolt-over-nomination-of-christopher-laneve",
+        "source": "The Daily Beast"
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "title": "skyy clark",
+    "titleZh": "skyy clark",
+    "traffic": "500+",
+    "started": "Tue, 15 Dec 2026 11:40:00 -0800",
+    "summary": "相关新闻主要集中在：Murray's AP Top 25: A new No. 1 after LSU's massive win against Houston; USC into top 10。",
+    "explanation": "Google Trends 显示“skyy clark”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Murray's AP Top 25: A new No. 1 after LSU's massive win against Houston; USC into top 10。这些报道来自 Nevada Sports Net 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Murray's AP Top 25: A new No. 1 after LSU's massive win against Houston; USC into top 10",
+        "url": "https://nevadasportsnet.com/news/reporters/murrays-ap-top-25-a-new-no-1-after-lsus-massive-win-against-houston-usc-into-top-10",
+        "source": "Nevada Sports Net"
       }
     ]
   }
