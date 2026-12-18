@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "simu liu",
-    "titleZh": "simu liu",
+    "title": "james marsden",
+    "titleZh": "james marsden",
     "traffic": "200+",
-    "started": "Wed, 16 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：Deadline Hollywood. Trapt · Headstrong. Falcon and Captain America team up! Danny Ramirez and Anthony Mackie having some fun on the #AvengersDoomsday LA premiere carpet。",
-    "explanation": "Google Trends 显示“simu liu”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Deadline Hollywood. Trapt · Headstrong. Falcon and Captain America team up! Danny Ramirez and Anthony Mackie having some fun on the #AvengersDoomsday LA premiere carpet。这些报道来自 Facebook 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：X-Men Reboot Gains Stars as Actors Discuss Their Roles。",
+    "explanation": "Google Trends 显示“james marsden”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：X-Men Reboot Gains Stars as Actors Discuss Their Roles。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Deadline Hollywood. Trapt · Headstrong. Falcon and Captain America team up! Danny Ramirez and Anthony Mackie having some fun on the #AvengersDoomsday LA premiere carpet",
-        "url": "https://www.facebook.com/deadline/videos/falcon-and-captain-america-team-up-danny-ramirez-and-anthony-mackie-having-some/1735058008346964/",
-        "source": "Facebook"
+        "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
+        "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
+        "source": "cwibc.co.id"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "gifts for dad",
-    "titleZh": "gifts for dad",
+    "title": "lluvia",
+    "titleZh": "lluvia",
     "traffic": "100+",
-    "started": "Wed, 16 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：Still shopping for day? Here are some gift ideas.。",
-    "explanation": "Google Trends 显示“gifts for dad”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Still shopping for day? Here are some gift ideas.。这些报道来自 The Atlanta Journal-Constitution 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 22:10:00 -0800",
+    "summary": "相关新闻主要集中在：Un accidente de madrugada corta un carril de la A-92 en Alcalá。",
+    "explanation": "Google Trends 显示“lluvia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Un accidente de madrugada corta un carril de la A-92 en Alcalá。这些报道来自 La Voz de Alcalá 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Still shopping for day? Here are some gift ideas.",
-        "url": "https://www.ajc.com/accessatl/2026/12/christmas-shopping-holidays/",
-        "source": "The Atlanta Journal-Constitution"
+        "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
+        "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
+        "source": "La Voz de Alcalá"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "ms marvel",
-    "titleZh": "ms marvel",
+    "title": "anthropic ceo frontier ai risks",
+    "titleZh": "anthropic ceo frontier ai risks",
     "traffic": "100+",
-    "started": "Wed, 16 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Why。",
-    "explanation": "Google Trends 显示“ms marvel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Why。这些报道来自 The Direct 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 22:10:00 -0800",
+    "summary": "相关新闻主要集中在：Opinion | Anthropic’s End of the Beginning。",
+    "explanation": "Google Trends 显示“anthropic ceo frontier ai risks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Opinion | Anthropic’s End of the Beginning。这些报道来自 WSJ 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Despite 3 Young Avengers Superheroes Now Confirmed For Doomsday, Marvel Studios Has Largely Ignored Hailee Steinfeld & Iman Vellani in the Movie’s Marketing - And I Think I Know Why",
-        "url": "https://thedirect.com/article/young-avengers-superheroes-doomsday-marvel-studios-hailee-steinfeld-iman-vellani-movie-marketing",
-        "source": "The Direct"
+        "title": "Opinion | Anthropic’s End of the Beginning",
+        "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
+        "source": "WSJ"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "abc7",
-    "titleZh": "abc7",
+    "title": "end game",
+    "titleZh": "end game",
     "traffic": "100+",
-    "started": "Wed, 16 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：ABC7 Chicago director Lee Levin retiring after 34 years。",
-    "explanation": "Google Trends 显示“abc7”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：ABC7 Chicago director Lee Levin retiring after 34 years。这些报道来自 ABC7 Chicago 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain。",
+    "explanation": "Google Trends 显示“end game”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain。这些报道来自 The Direct 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "ABC7 Chicago director Lee Levin retiring after 34 years",
-        "url": "https://abc7chicago.com/post/abc7-chicago-director-lee-levin-retiring-34-years/20170627/",
-        "source": "ABC7 Chicago"
+        "title": "Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain",
+        "url": "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday",
+        "source": "The Direct"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "spacex",
-    "titleZh": "spacex",
+    "title": "seth meyers",
+    "titleZh": "seth meyers",
     "traffic": "200+",
-    "started": "Wed, 16 Dec 2026 22:40:00 -0800",
-    "summary": "相关新闻主要集中在：Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child。",
-    "explanation": "Google Trends 显示“spacex”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child。这些报道来自 Bloomberg 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：From Trump’s logos to US$4,000 dress, things you may have missed from G20。",
+    "explanation": "Google Trends 显示“seth meyers”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From Trump’s logos to US$4,000 dress, things you may have missed from G20。这些报道来自 South China Morning Post 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Musk Gets SpaceX Lock-Up Waiver to Give Stock to Every US Child",
-        "url": "https://www.bloomberg.com/news/articles/2026-12-17/elon-musk-spacex-lock-up-waiver-stock-every-us-child",
-        "source": "Bloomberg"
+        "title": "From Trump’s logos to US$4,000 dress, things you may have missed from G20",
+        "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
+        "source": "South China Morning Post"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "uhaul",
-    "titleZh": "uhaul",
-    "traffic": "500+",
-    "started": "Wed, 16 Dec 2026 22:30:00 -0800",
-    "summary": "相关新闻主要集中在：28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate。",
-    "explanation": "Google Trends 显示“uhaul”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate。这些报道来自 Los Angeles Times 等媒体，因此带动了集中搜索。",
+    "title": "gukesh",
+    "titleZh": "gukesh",
+    "traffic": "200+",
+    "started": "Thu, 17 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet。",
+    "explanation": "Google Trends 显示“gukesh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet。这些报道来自 NDTV Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "28 sets of human remains found inside U-Haul in Torrance, almost double initial estimate",
-        "url": "https://www.latimes.com/california/story/2026-12-15/28-sets-of-human-remains-found-inside-u-haul-in-torrance",
-        "source": "Los Angeles Times"
+        "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
+        "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
+        "source": "NDTV Sports"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "spacex launch",
-    "titleZh": "spacex launch",
-    "traffic": "500+",
-    "started": "Wed, 16 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：SpaceX launch today could light up California's dark sky。",
-    "explanation": "Google Trends 显示“spacex launch”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：SpaceX launch today could light up California's dark sky。这些报道来自 Ventura County Star 等媒体，因此带动了集中搜索。",
+    "title": "dexter resurrection season 2 episode 8",
+    "titleZh": "dexter resurrection season 2 episode 8",
+    "traffic": "200+",
+    "started": "Thu, 17 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?。",
+    "explanation": "Google Trends 显示“dexter resurrection season 2 episode 8”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?。这些报道来自 www.mcgoo.com.au 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "SpaceX launch today could light up California's dark sky",
-        "url": "https://www.vcstar.com/story/news/local/california/2026/12/16/spacex-falcon-9-rocket-launch-today-vandenberg/93227379007/",
-        "source": "Ventura County Star"
+        "title": "Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?",
+        "url": "https://www.mcgoo.com.au/dexter-resurrection-theory-shock-quinn-is-not-hunting-dexter-he-is-testing-his-loyalty-so-what-closure-is-he-really-after/",
+        "source": "www.mcgoo.com.au"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "covid test",
-    "titleZh": "covid test",
-    "traffic": "100+",
-    "started": "Wed, 16 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：Your COVID or Flu Test Came Back Negative. Here’s Why You May Need Another Test。",
-    "explanation": "Google Trends 显示“covid test”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Your COVID or Flu Test Came Back Negative. Here’s Why You May Need Another Test。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "tom hiddleston",
+    "titleZh": "tom hiddleston",
+    "traffic": "200+",
+    "started": "Thu, 17 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：Hiddleston and Ashton Maintain Engagement While Raising Two Children。",
+    "explanation": "Google Trends 显示“tom hiddleston”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hiddleston and Ashton Maintain Engagement While Raising Two Children。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Your COVID or Flu Test Came Back Negative. Here’s Why You May Need Another Test",
-        "url": "https://www.yahoo.com/news/videos/covid-flu-test-came-back-193948294.html",
-        "source": "Yahoo"
+        "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
+        "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
+        "source": "Demokratis.co.id"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "xqc",
-    "titleZh": "xqc",
-    "traffic": "100+",
-    "started": "Wed, 16 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead。",
-    "explanation": "Google Trends 显示“xqc”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead。这些报道来自 Decrypt 等媒体，因此带动了集中搜索。",
+    "title": "kendall jenner",
+    "titleZh": "kendall jenner",
+    "traffic": "200+",
+    "started": "Thu, 17 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：Jacob Elordi goes the extra mile for Kendall Jenner in Aspen。",
+    "explanation": "Google Trends 显示“kendall jenner”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Jacob Elordi goes the extra mile for Kendall Jenner in Aspen。这些报道来自 The News International 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "xQc’s Rage Coding Session Shows Why AI Prompt Engineering Is Officially Dead",
-        "url": "https://decrypt.co/385215/xqc-rage-coding-ai-prompt-engineering-officially-dead",
-        "source": "Decrypt"
+        "title": "Jacob Elordi goes the extra mile for Kendall Jenner in Aspen",
+        "url": "https://www.thenews.com.pk/latest/1428090-jacob-elordi-goes-the-extra-mile-for-kendall-jenner-in-aspen",
+        "source": "The News International"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "sara duterte impeachment update",
-    "titleZh": "sara duterte impeachment update",
+    "title": "next marvel movie after doomsday",
+    "titleZh": "next marvel movie after doomsday",
     "traffic": "500+",
-    "started": "Wed, 16 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial。",
-    "explanation": "Google Trends 显示“sara duterte impeachment update”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial。这些报道来自 Al Jazeera 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 17 Dec 2026 21:10:00 -0800",
+    "summary": "相关新闻主要集中在：Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond。",
+    "explanation": "Google Trends 显示“next marvel movie after doomsday”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond。这些报道来自 IMDb 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Philippine Senate set to issue verdict in Sara Duterte’s impeachment trial",
-        "url": "https://www.aljazeera.com/news/2026/12/16/philippine-senate-set-to-vote-on-impeaching-vice-president-sara-duterte",
-        "source": "Al Jazeera"
+        "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
+        "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
+        "source": "IMDb"
       }
     ]
   }
