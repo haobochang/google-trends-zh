@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "james marsden",
-    "titleZh": "james marsden",
+    "title": "tom hiddleston",
+    "titleZh": "tom hiddleston",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：X-Men Reboot Gains Stars as Actors Discuss Their Roles。",
-    "explanation": "Google Trends 显示“james marsden”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：X-Men Reboot Gains Stars as Actors Discuss Their Roles。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story。",
+    "explanation": "Google Trends 显示“tom hiddleston”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story。这些报道来自 The Root 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "X-Men Reboot Gains Stars as Actors Discuss Their Roles",
-        "url": "https://cwibc.co.id/en/x-men-reboot-cast-actors",
-        "source": "cwibc.co.id"
+        "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
+        "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
+        "source": "The Root"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "lluvia",
-    "titleZh": "lluvia",
+    "title": "trevor bauer",
+    "titleZh": "trevor bauer",
     "traffic": "100+",
-    "started": "Thu, 17 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Un accidente de madrugada corta un carril de la A-92 en Alcalá。",
-    "explanation": "Google Trends 显示“lluvia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Un accidente de madrugada corta un carril de la A-92 en Alcalá。这些报道来自 La Voz de Alcalá 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：Trevor Bauer Ejected Over Foreign Substance in Dominican League。",
+    "explanation": "Google Trends 显示“trevor bauer”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Trevor Bauer Ejected Over Foreign Substance in Dominican League。这些报道来自 스타뉴스 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Un accidente de madrugada corta un carril de la A-92 en Alcalá",
-        "url": "https://www.lavozdealcala.com/noticias/147195-un-accidente-de-madrugada-corta-un-carril-de-la-a-92-en-alcala/",
-        "source": "La Voz de Alcalá"
+        "title": "Trevor Bauer Ejected Over Foreign Substance in Dominican League",
+        "url": "https://www.starnewskorea.com/en/sports/2026/12/19/2026121912100572845",
+        "source": "스타뉴스"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "anthropic ceo frontier ai risks",
-    "titleZh": "anthropic ceo frontier ai risks",
-    "traffic": "100+",
-    "started": "Thu, 17 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Opinion | Anthropic’s End of the Beginning。",
-    "explanation": "Google Trends 显示“anthropic ceo frontier ai risks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Opinion | Anthropic’s End of the Beginning。这些报道来自 WSJ 等媒体，因此带动了集中搜索。",
+    "title": "owen wilson",
+    "titleZh": "owen wilson",
+    "traffic": "500+",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Owen Wilson will putt again as Stick gets a season 3。",
+    "explanation": "Google Trends 显示“owen wilson”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Owen Wilson will putt again as Stick gets a season 3。这些报道来自 A.V. Club 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Opinion | Anthropic’s End of the Beginning",
-        "url": "https://www.wsj.com/opinion/anthropics-end-of-the-beginning-c1ef67dc",
-        "source": "WSJ"
+        "title": "Owen Wilson will putt again as Stick gets a season 3",
+        "url": "https://www.avclub.com/stick-season-3-renewal",
+        "source": "A.V. Club"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "end game",
-    "titleZh": "end game",
-    "traffic": "100+",
-    "started": "Thu, 17 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain。",
-    "explanation": "Google Trends 显示“end game”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain。这些报道来自 The Direct 等媒体，因此带动了集中搜索。",
+    "title": "hayley atwell",
+    "titleZh": "hayley atwell",
+    "traffic": "200+",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date。",
+    "explanation": "Google Trends 显示“hayley atwell”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date。这些报道来自 Comic Book Resources 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Steve Rogers Didn’t Cause The Multiverse To Collapse In Doomsday, Let Me Explain",
-        "url": "https://thedirect.com/article/steve-rogers-multiverse-collapse-doomsday",
-        "source": "The Direct"
+        "title": "Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date",
+        "url": "https://www.cbr.com/rogue-trooper-movie-trailer-2/",
+        "source": "Comic Book Resources"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "seth meyers",
-    "titleZh": "seth meyers",
+    "title": "smiths",
+    "titleZh": "smiths",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：From Trump’s logos to US$4,000 dress, things you may have missed from G20。",
-    "explanation": "Google Trends 显示“seth meyers”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From Trump’s logos to US$4,000 dress, things you may have missed from G20。这些报道来自 South China Morning Post 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：DOJ demands to review Jack Smith's upcoming memoir before publication。",
+    "explanation": "Google Trends 显示“smiths”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：DOJ demands to review Jack Smith's upcoming memoir before publication。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "From Trump’s logos to US$4,000 dress, things you may have missed from G20",
-        "url": "https://www.scmp.com/news/china/diplomacy/article/3378290/trumps-logos-us4000-dress-things-you-may-have-missed-g20-miami",
-        "source": "South China Morning Post"
+        "title": "DOJ demands to review Jack Smith's upcoming memoir before publication",
+        "url": "https://www.yahoo.com/news/videos/doj-demands-review-jack-smiths-004217573.html",
+        "source": "Yahoo"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "gukesh",
-    "titleZh": "gukesh",
+    "title": "snoqualmie pass weather",
+    "titleZh": "snoqualmie pass weather",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet。",
-    "explanation": "Google Trends 显示“gukesh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet。这些报道来自 NDTV Sports 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas。",
+    "explanation": "Google Trends 显示“snoqualmie pass weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas。这些报道来自 Living Snoqualmie 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "No Stalemate In Love: D Gukesh's Pictures With Hungarian Chess Star Kata Karacsonyi Stump Internet",
-        "url": "https://sports.ndtv.com/chess/d-gukesh-shares-picture-with-hungarian-chess-prodigy-kata-karacsonyi-fans-are-curious-12480771",
-        "source": "NDTV Sports"
+        "title": "The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas",
+        "url": "https://livingsnoqualmie.com/the-snoqualmie-valley-prepares-for-possible-snow-ahead-of-christmas/",
+        "source": "Living Snoqualmie"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "dexter resurrection season 2 episode 8",
-    "titleZh": "dexter resurrection season 2 episode 8",
+    "title": "ms marvel",
+    "titleZh": "ms marvel",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?。",
-    "explanation": "Google Trends 显示“dexter resurrection season 2 episode 8”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?。这些报道来自 www.mcgoo.com.au 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup。",
+    "explanation": "Google Trends 显示“ms marvel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup。这些报道来自 Inverse 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Dexter Resurrection Theory Shock: Quinn Is Not Hunting Dexter, He Is Testing His Loyalty — So What Closure Is He Really After?",
-        "url": "https://www.mcgoo.com.au/dexter-resurrection-theory-shock-quinn-is-not-hunting-dexter-he-is-testing-his-loyalty-so-what-closure-is-he-really-after/",
-        "source": "www.mcgoo.com.au"
+        "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
+        "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
+        "source": "Inverse"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "tom hiddleston",
-    "titleZh": "tom hiddleston",
+    "title": "doomsday budget",
+    "titleZh": "doomsday budget",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 21:30:00 -0800",
-    "summary": "相关新闻主要集中在：Hiddleston and Ashton Maintain Engagement While Raising Two Children。",
-    "explanation": "Google Trends 显示“tom hiddleston”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hiddleston and Ashton Maintain Engagement While Raising Two Children。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day。",
+    "explanation": "Google Trends 显示“doomsday budget”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day。这些报道来自 Variety 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Hiddleston and Ashton Maintain Engagement While Raising Two Children",
-        "url": "https://demokratis.co.id/en/hiddleston-ashton-engagement-two-children",
-        "source": "Demokratis.co.id"
+        "title": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
+        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
+        "source": "Variety"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "kendall jenner",
-    "titleZh": "kendall jenner",
+    "title": "the marvels",
+    "titleZh": "the marvels",
     "traffic": "200+",
-    "started": "Thu, 17 Dec 2026 21:30:00 -0800",
-    "summary": "相关新闻主要集中在：Jacob Elordi goes the extra mile for Kendall Jenner in Aspen。",
-    "explanation": "Google Trends 显示“kendall jenner”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Jacob Elordi goes the extra mile for Kendall Jenner in Aspen。这些报道来自 The News International 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 18 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing。",
+    "explanation": "Google Trends 显示“the marvels”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing。这些报道来自 The Direct 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Jacob Elordi goes the extra mile for Kendall Jenner in Aspen",
-        "url": "https://www.thenews.com.pk/latest/1428090-jacob-elordi-goes-the-extra-mile-for-kendall-jenner-in-aspen",
-        "source": "The News International"
+        "title": "I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing",
+        "url": "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing",
+        "source": "The Direct"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "next marvel movie after doomsday",
-    "titleZh": "next marvel movie after doomsday",
-    "traffic": "500+",
-    "started": "Thu, 17 Dec 2026 21:10:00 -0800",
-    "summary": "相关新闻主要集中在：Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond。",
-    "explanation": "Google Trends 显示“next marvel movie after doomsday”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond。这些报道来自 IMDb 等媒体，因此带动了集中搜索。",
+    "title": "ezra frech",
+    "titleZh": "ezra frech",
+    "traffic": "200+",
+    "started": "Fri, 18 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：Dance had a moment in 2026 — and we were watching。",
+    "explanation": "Google Trends 显示“ezra frech”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dance had a moment in 2026 — and we were watching。这些报道来自 The Boston Globe 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Every Upcoming Marvel Movie After ‘Avengers: Doomsday’: Full Release Schedule for 2027 & Beyond",
-        "url": "https://www.imdb.com/news/ni66158906/?ref_=nwc_art_perm",
-        "source": "IMDb"
+        "title": "Dance had a moment in 2026 — and we were watching",
+        "url": "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
+        "source": "The Boston Globe"
       }
     ]
   }
