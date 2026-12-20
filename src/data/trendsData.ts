@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "tom hiddleston",
-    "titleZh": "tom hiddleston",
-    "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story。",
-    "explanation": "Google Trends 显示“tom hiddleston”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story。这些报道来自 The Root 等媒体，因此带动了集中搜索。",
+    "title": "danny ramirez",
+    "titleZh": "danny ramirez",
+    "traffic": "10000+",
+    "started": "Sat, 19 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：Is ‘Doomsday’ so bad that it will hurt Disney’s stock?。",
+    "explanation": "Google Trends 显示“danny ramirez”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Is ‘Doomsday’ so bad that it will hurt Disney’s stock?。这些报道来自 Morning Brew 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "All About Tom Hiddleston’s Black Fiance Zawe Ashton’s Love Story",
-        "url": "https://www.theroot.com/all-about-tom-hiddlestons-black-fiance-zawe-ashtons-lov-2000140407",
-        "source": "The Root"
+        "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
+        "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
+        "source": "Morning Brew"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "trevor bauer",
-    "titleZh": "trevor bauer",
-    "traffic": "100+",
-    "started": "Fri, 18 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：Trevor Bauer Ejected Over Foreign Substance in Dominican League。",
-    "explanation": "Google Trends 显示“trevor bauer”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Trevor Bauer Ejected Over Foreign Substance in Dominican League。这些报道来自 스타뉴스 等媒体，因此带动了集中搜索。",
+    "title": "anya taylor joy",
+    "titleZh": "anya taylor joy",
+    "traffic": "200+",
+    "started": "Sat, 19 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks。",
+    "explanation": "Google Trends 显示“anya taylor joy”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Trevor Bauer Ejected Over Foreign Substance in Dominican League",
-        "url": "https://www.starnewskorea.com/en/sports/2026/12/19/2026121912100572845",
-        "source": "스타뉴스"
+        "title": "Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks",
+        "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/15/zendaya-and-anya-taylor-joy-talk-dune-part-three-red-carpet-fashionzendaya-and-anya-taylor-joy-love/93241286007/",
+        "source": "USA Today"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "owen wilson",
-    "titleZh": "owen wilson",
-    "traffic": "500+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Owen Wilson will putt again as Stick gets a season 3。",
-    "explanation": "Google Trends 显示“owen wilson”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Owen Wilson will putt again as Stick gets a season 3。这些报道来自 A.V. Club 等媒体，因此带动了集中搜索。",
+    "title": "snow storm weather forecast",
+    "titleZh": "snow storm weather forecast",
+    "traffic": "20000+",
+    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：'Pack your patience,' DOT says, as storms threaten holiday travel。",
+    "explanation": "Google Trends 显示“snow storm weather forecast”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Pack your patience,' DOT says, as storms threaten holiday travel。这些报道来自 NPR 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Owen Wilson will putt again as Stick gets a season 3",
-        "url": "https://www.avclub.com/stick-season-3-renewal",
-        "source": "A.V. Club"
+        "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
+        "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
+        "source": "NPR"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "hayley atwell",
-    "titleZh": "hayley atwell",
-    "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date。",
-    "explanation": "Google Trends 显示“hayley atwell”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date。这些报道来自 Comic Book Resources 等媒体，因此带动了集中搜索。",
+    "title": "smiths",
+    "titleZh": "smiths",
+    "traffic": "2000+",
+    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Fox producer isn’t discouraging Tom Brady from making noises。",
+    "explanation": "Google Trends 显示“smiths”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Fox producer isn’t discouraging Tom Brady from making noises。这些报道来自 Awful Announcing 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Hayley Atwell's Sci-Fi War Movie From Warcraft Director Unveils New Trailer & Release Date",
-        "url": "https://www.cbr.com/rogue-trooper-movie-trailer-2/",
-        "source": "Comic Book Resources"
+        "title": "Fox producer isn’t discouraging Tom Brady from making noises",
+        "url": "https://awfulannouncing.com/fox/richie-zyontz-tom-brady-noises.html",
+        "source": "Awful Announcing"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "smiths",
-    "titleZh": "smiths",
-    "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：DOJ demands to review Jack Smith's upcoming memoir before publication。",
-    "explanation": "Google Trends 显示“smiths”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：DOJ demands to review Jack Smith's upcoming memoir before publication。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
+    "title": "new zealand vs australia",
+    "titleZh": "new zealand vs australia",
+    "traffic": "2000+",
+    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Conway builds New Zealand's lead as Australia suffer injury concerns。",
+    "explanation": "Google Trends 显示“new zealand vs australia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Conway builds New Zealand's lead as Australia suffer injury concerns。这些报道来自 Cricinfo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "DOJ demands to review Jack Smith's upcoming memoir before publication",
-        "url": "https://www.yahoo.com/news/videos/doj-demands-review-jack-smiths-004217573.html",
-        "source": "Yahoo"
+        "title": "Conway builds New Zealand's lead as Australia suffer injury concerns",
+        "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
+        "source": "Cricinfo"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "snoqualmie pass weather",
-    "titleZh": "snoqualmie pass weather",
+    "title": "ted",
+    "titleZh": "ted",
     "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas。",
-    "explanation": "Google Trends 显示“snoqualmie pass weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas。这些报道来自 Living Snoqualmie 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’。",
+    "explanation": "Google Trends 显示“ted”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’。这些报道来自 NBC News 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "The Snoqualmie Valley Prepares for Possible Snow Ahead of Christmas",
-        "url": "https://livingsnoqualmie.com/the-snoqualmie-valley-prepares-for-possible-snow-ahead-of-christmas/",
-        "source": "Living Snoqualmie"
+        "title": "Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’",
+        "url": "https://www.nbcnews.com/sports/wnba/ted-cruz-blocks-wnba-championship-resolution-advancing-dei-rcna615323",
+        "source": "NBC News"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "ms marvel",
-    "titleZh": "ms marvel",
+    "title": "sharks game",
+    "titleZh": "sharks game",
     "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup。",
-    "explanation": "Google Trends 显示“ms marvel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup。这些报道来自 Inverse 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：Saturday’s Picks: Goncalves for Shots, Celebrini for Goals。",
+    "explanation": "Google Trends 显示“sharks game”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Saturday’s Picks: Goncalves for Shots, Celebrini for Goals。这些报道来自 DobberHockey 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "'Avengers: Doomsday' Just Added Another Young Avenger To Its Lineup",
-        "url": "https://www.inverse.com/entertainment/avengers-doomsday-ms-marvel-iman-vellani",
-        "source": "Inverse"
+        "title": "Saturday’s Picks: Goncalves for Shots, Celebrini for Goals",
+        "url": "https://dobberhockey.com/2026/12/19/saturdays-picks-goncalves-for-shots-celebrini-for-goals/",
+        "source": "DobberHockey"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "doomsday budget",
-    "titleZh": "doomsday budget",
+    "title": "logan cooley",
+    "titleZh": "logan cooley",
     "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day。",
-    "explanation": "Google Trends 显示“doomsday budget”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day。这些报道来自 Variety 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions。",
+    "explanation": "Google Trends 显示“logan cooley”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions。这些报道来自 KSL Sports 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Box Office: ‘Avengers: Doomsday’ Crosses $100 Million Internationally on Opening Day",
-        "url": "https://variety.com/2026/film/box-office/avengers-doomsday-box-office-100-million-internationally-opening-day-1236978251/",
-        "source": "Variety"
+        "title": "Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions",
+        "url": "https://sports.ksl.com/nhl/utah-mammoth/utah-mammoth-take-down-carolina-hurricanes/579623",
+        "source": "KSL Sports"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "the marvels",
-    "titleZh": "the marvels",
+    "title": "joseph quinn",
+    "titleZh": "joseph quinn",
     "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing。",
-    "explanation": "Google Trends 显示“the marvels”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing。这些报道来自 The Direct 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set。",
+    "explanation": "Google Trends 显示“joseph quinn”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "I Know The Dark Reason Why Beast Has Been Buried In The Avengers: Doomsday Marketing",
-        "url": "https://thedirect.com/article/dark-reason-beast-hiding-avengers-doomsday-marketing",
-        "source": "The Direct"
+        "title": "Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/lewis-pullman-recalls-joseph-quinn-225625750.html",
+        "source": "Yahoo"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "ezra frech",
-    "titleZh": "ezra frech",
+    "title": "miami running backs",
+    "titleZh": "miami running backs",
     "traffic": "200+",
-    "started": "Fri, 18 Dec 2026 21:30:00 -0800",
-    "summary": "相关新闻主要集中在：Dance had a moment in 2026 — and we were watching。",
-    "explanation": "Google Trends 显示“ezra frech”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dance had a moment in 2026 — and we were watching。这些报道来自 The Boston Globe 等媒体，因此带动了集中搜索。",
+    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：Dolphins elevate 2 practice squad players for Week 14 vs. Bears。",
+    "explanation": "Google Trends 显示“miami running backs”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dolphins elevate 2 practice squad players for Week 14 vs. Bears。这些报道来自 Dolphins Wire 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Dance had a moment in 2026 — and we were watching",
-        "url": "https://www.bostonglobe.com/2026/12/17/arts/dance-2026-dancing-with-the-stars/",
-        "source": "The Boston Globe"
+        "title": "Dolphins elevate 2 practice squad players for Week 14 vs. Bears",
+        "url": "https://dolphinswire.usatoday.com/story/sports/nfl/dolphins/2026/12/12/dolphins-elevate-matthew-butler-carlos-washington-jr-for-week-14/93207977007/",
+        "source": "Dolphins Wire"
       }
     ]
   }
