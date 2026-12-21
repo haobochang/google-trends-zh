@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "danny ramirez",
-    "titleZh": "danny ramirez",
-    "traffic": "10000+",
-    "started": "Sat, 19 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：Is ‘Doomsday’ so bad that it will hurt Disney’s stock?。",
-    "explanation": "Google Trends 显示“danny ramirez”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Is ‘Doomsday’ so bad that it will hurt Disney’s stock?。这些报道来自 Morning Brew 等媒体，因此带动了集中搜索。",
+    "title": "remodeling",
+    "titleZh": "remodeling",
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 23:00:00 -0800",
+    "summary": "相关新闻主要集中在：Lynnwood hygiene center struggles to find temporary space during remodel。",
+    "explanation": "Google Trends 显示“remodeling”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Lynnwood hygiene center struggles to find temporary space during remodel。这些报道来自 HeraldNet.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Is ‘Doomsday’ so bad that it will hurt Disney’s stock?",
-        "url": "https://www.morningbrew.com/stories/is-doomsday-so-bad-that-it-will-hurt-disneys-stock",
-        "source": "Morning Brew"
+        "title": "Lynnwood hygiene center struggles to find temporary space during remodel",
+        "url": "https://www.heraldnet.com/2026/12/18/lynnwood-hygiene-center-struggles-to-find-temporary-space-during-remodel/",
+        "source": "HeraldNet.com"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "anya taylor joy",
-    "titleZh": "anya taylor joy",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks。",
-    "explanation": "Google Trends 显示“anya taylor joy”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
+    "title": "mcu movies in order",
+    "titleZh": "mcu movies in order",
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 22:50:00 -0800",
+    "summary": "相关新闻主要集中在：All the Marvel Cinematic Universe movies, ranked worst to best。",
+    "explanation": "Google Trends 显示“mcu movies in order”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：All the Marvel Cinematic Universe movies, ranked worst to best。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Why Zendaya and Anya Taylor-Joy don't coordinate their premiere looks",
-        "url": "https://www.usatoday.com/videos/entertainment/movies/2026/12/15/zendaya-and-anya-taylor-joy-talk-dune-part-three-red-carpet-fashionzendaya-and-anya-taylor-joy-love/93241286007/",
-        "source": "USA Today"
-      }
-    ]
-  },
-  {
-    "rank": 3,
-    "title": "snow storm weather forecast",
-    "titleZh": "snow storm weather forecast",
-    "traffic": "20000+",
-    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：'Pack your patience,' DOT says, as storms threaten holiday travel。",
-    "explanation": "Google Trends 显示“snow storm weather forecast”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：'Pack your patience,' DOT says, as storms threaten holiday travel。这些报道来自 NPR 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "'Pack your patience,' DOT says, as storms threaten holiday travel",
-        "url": "https://www.npr.org/2026/12/19/nx-s1-6086304/storms-holiday-travel-forecast",
-        "source": "NPR"
-      }
-    ]
-  },
-  {
-    "rank": 4,
-    "title": "smiths",
-    "titleZh": "smiths",
-    "traffic": "2000+",
-    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Fox producer isn’t discouraging Tom Brady from making noises。",
-    "explanation": "Google Trends 显示“smiths”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Fox producer isn’t discouraging Tom Brady from making noises。这些报道来自 Awful Announcing 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Fox producer isn’t discouraging Tom Brady from making noises",
-        "url": "https://awfulannouncing.com/fox/richie-zyontz-tom-brady-noises.html",
-        "source": "Awful Announcing"
-      }
-    ]
-  },
-  {
-    "rank": 5,
-    "title": "new zealand vs australia",
-    "titleZh": "new zealand vs australia",
-    "traffic": "2000+",
-    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Conway builds New Zealand's lead as Australia suffer injury concerns。",
-    "explanation": "Google Trends 显示“new zealand vs australia”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Conway builds New Zealand's lead as Australia suffer injury concerns。这些报道来自 Cricinfo 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Conway builds New Zealand's lead as Australia suffer injury concerns",
-        "url": "https://www.cricinfo.com/series/new-zealand-in-australia-2026-27-1528680/australia-vs-new-zealand-2nd-test-1528712/match-report",
-        "source": "Cricinfo"
-      }
-    ]
-  },
-  {
-    "rank": 6,
-    "title": "ted",
-    "titleZh": "ted",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 21:50:00 -0800",
-    "summary": "相关新闻主要集中在：Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’。",
-    "explanation": "Google Trends 显示“ted”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’。这些报道来自 NBC News 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Sen. Ted Cruz blocks WNBA championship resolution for ‘advancing DEI’",
-        "url": "https://www.nbcnews.com/sports/wnba/ted-cruz-blocks-wnba-championship-resolution-advancing-dei-rcna615323",
-        "source": "NBC News"
-      }
-    ]
-  },
-  {
-    "rank": 7,
-    "title": "sharks game",
-    "titleZh": "sharks game",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：Saturday’s Picks: Goncalves for Shots, Celebrini for Goals。",
-    "explanation": "Google Trends 显示“sharks game”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Saturday’s Picks: Goncalves for Shots, Celebrini for Goals。这些报道来自 DobberHockey 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Saturday’s Picks: Goncalves for Shots, Celebrini for Goals",
-        "url": "https://dobberhockey.com/2026/12/19/saturdays-picks-goncalves-for-shots-celebrini-for-goals/",
-        "source": "DobberHockey"
-      }
-    ]
-  },
-  {
-    "rank": 8,
-    "title": "logan cooley",
-    "titleZh": "logan cooley",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions。",
-    "explanation": "Google Trends 显示“logan cooley”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions。这些报道来自 KSL Sports 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Karel Vejmelka’s brilliance powers Utah Mammoth past reigning Stanley Cup Champions",
-        "url": "https://sports.ksl.com/nhl/utah-mammoth/utah-mammoth-take-down-carolina-hurricanes/579623",
-        "source": "KSL Sports"
-      }
-    ]
-  },
-  {
-    "rank": 9,
-    "title": "joseph quinn",
-    "titleZh": "joseph quinn",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set。",
-    "explanation": "Google Trends 显示“joseph quinn”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set。这些报道来自 Yahoo 等媒体，因此带动了集中搜索。",
-    "relatedQueries": [],
-    "sourceLinks": [
-      {
-        "title": "Lewis Pullman Recalls Joseph Quinn’s ‘Meta’ Wellness Check on Avengers: Doomsday Set",
-        "url": "https://www.yahoo.com/entertainment/movies/articles/lewis-pullman-recalls-joseph-quinn-225625750.html",
+        "title": "All the Marvel Cinematic Universe movies, ranked worst to best",
+        "url": "https://www.yahoo.com/entertainment/movies/articles/marvel-cinematic-universe-movies-ranked-100000691.html",
         "source": "Yahoo"
       }
     ]
   },
   {
-    "rank": 10,
-    "title": "miami running backs",
-    "titleZh": "miami running backs",
-    "traffic": "200+",
-    "started": "Sat, 19 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：Dolphins elevate 2 practice squad players for Week 14 vs. Bears。",
-    "explanation": "Google Trends 显示“miami running backs”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dolphins elevate 2 practice squad players for Week 14 vs. Bears。这些报道来自 Dolphins Wire 等媒体，因此带动了集中搜索。",
+    "rank": 3,
+    "title": "fresno weather",
+    "titleZh": "fresno weather",
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Dense fog advisory active for Northern California until Sunday morning。",
+    "explanation": "Google Trends 显示“fresno weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Dense fog advisory active for Northern California until Sunday morning。这些报道来自 Merced Sun-Star 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Dolphins elevate 2 practice squad players for Week 14 vs. Bears",
-        "url": "https://dolphinswire.usatoday.com/story/sports/nfl/dolphins/2026/12/12/dolphins-elevate-matthew-butler-carlos-washington-jr-for-week-14/93207977007/",
-        "source": "Dolphins Wire"
+        "title": "Dense fog advisory active for Northern California until Sunday morning",
+        "url": "https://www.mercedsunstar.com/news/weather-news/article318649357.html",
+        "source": "Merced Sun-Star"
+      }
+    ]
+  },
+  {
+    "rank": 4,
+    "title": "daredevil",
+    "titleZh": "daredevil",
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Marvel Preview: Daredevil #10。",
+    "explanation": "Google Trends 显示“daredevil”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Marvel Preview: Daredevil #10。这些报道来自 AIPT 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Marvel Preview: Daredevil #10",
+        "url": "https://aiptcomics.com/2026/12/18/marvel-preview-daredevil-10-5/",
+        "source": "AIPT"
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "prisoners",
+    "titleZh": "prisoners",
+    "traffic": "200+",
+    "started": "Sun, 20 Dec 2026 22:30:00 -0800",
+    "summary": "相关新闻主要集中在：Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address。",
+    "explanation": "Google Trends 显示“prisoners”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address。这些报道来自 Fox News 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Pope welcomes Christmas ceasefire in Ukraine, Cuba prisoner release in pre-holiday address",
+        "url": "https://www.foxnews.com/world/pope-welcomes-christmas-ceasefire-ukraine-cuba-prisoner-release-pre-holiday-address",
+        "source": "Fox News"
+      }
+    ]
+  },
+  {
+    "rank": 6,
+    "title": "openai agents",
+    "titleZh": "openai agents",
+    "traffic": "2000+",
+    "started": "Sun, 20 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding。",
+    "explanation": "Google Trends 显示“openai agents”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding。这些报道来自 CNBC 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "OpenAI shuts down experimental model after agents create an AI 'daughter,' organize a wedding",
+        "url": "https://www.cnbc.com/2026/12/21/openai-shuts-agents-daughter-wedding.html",
+        "source": "CNBC"
+      }
+    ]
+  },
+  {
+    "rank": 7,
+    "title": "sf weather",
+    "titleZh": "sf weather",
+    "traffic": "100+",
+    "started": "Sun, 20 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area。",
+    "explanation": "Google Trends 显示“sf weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area。这些报道来自 Demokratis.co.id 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "San Francisco Zoo Cancels ZooLights as Storm Hits Bay Area",
+        "url": "https://demokratis.co.id/en/san-francisco-zoo-cancels-zoolights",
+        "source": "Demokratis.co.id"
+      }
+    ]
+  },
+  {
+    "rank": 8,
+    "title": "marvel",
+    "titleZh": "marvel",
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids。",
+    "explanation": "Google Trends 显示“marvel”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids。这些报道来自 The Guardian 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Avengers: Doomsday review – collapse of the multiverse as Marvel hits the skids",
+        "url": "https://www.theguardian.com/film/2026/dec/15/avengers-doomsday-review-marvel-movie-x-men-fantastic-four-doctor-doom",
+        "source": "The Guardian"
+      }
+    ]
+  },
+  {
+    "rank": 9,
+    "title": "doomsday explained",
+    "titleZh": "doomsday explained",
+    "traffic": "1000+",
+    "started": "Sun, 20 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：The ‘Avengers: Doomsday’ Ending Is So Nonsensical It May Qualify As Emotional Abuse。",
+    "explanation": "Google Trends 显示“doomsday explained”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The ‘Avengers: Doomsday’ Ending Is So Nonsensical It May Qualify As Emotional Abuse。这些报道来自 Esquire 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "The ‘Avengers: Doomsday’ Ending Is So Nonsensical It May Qualify As Emotional Abuse",
+        "url": "https://www.esquire.com/entertainment/movies/a74743414/avengers-doomsday-ending-explained/",
+        "source": "Esquire"
+      }
+    ]
+  },
+  {
+    "rank": 10,
+    "title": "paul atreides",
+    "titleZh": "paul atreides",
+    "traffic": "500+",
+    "started": "Sun, 20 Dec 2026 22:10:00 -0800",
+    "summary": "相关新闻主要集中在：Chani wouldn't do this。",
+    "explanation": "Google Trends 显示“paul atreides”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Chani wouldn't do this。这些报道来自 Mashable 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Chani wouldn't do this",
+        "url": "https://mashable.com/entertainment/dune-part-three-chani",
+        "source": "Mashable"
       }
     ]
   }
