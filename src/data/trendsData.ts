@@ -3,165 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "stan lee",
-    "titleZh": "stan lee",
-    "traffic": "200+",
-    "started": "Mon, 21 Dec 2026 23:20:00 -0800",
-    "summary": "相关新闻主要集中在：‘Avengers: Doomsday’ Hides Touching Tribute to Late Stan Lee in Mysterious 12:28 Code。",
-    "explanation": "Google Trends 显示“stan lee”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：‘Avengers: Doomsday’ Hides Touching Tribute to Late Stan Lee in Mysterious 12:28 Code。这些报道来自 JubileeCast 等媒体，因此带动了集中搜索。",
+    "title": "paul atreides",
+    "titleZh": "paul atreides",
+    "traffic": "500+",
+    "started": "Tue, 22 Dec 2026 23:00:00 -0800",
+    "summary": "相关新闻主要集中在：Movie Review - Dune: Part Three。",
+    "explanation": "Google Trends 显示“paul atreides”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Movie Review - Dune: Part Three。这些报道来自 WBOC TV 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "‘Avengers: Doomsday’ Hides Touching Tribute to Late Stan Lee in Mysterious 12:28 Code",
-        "url": "https://www.jubileecast.com/articles/42044/20261219/avengers-doomsday-hides-touching-tribute-to-late-stan-lee-in-mysterious-12-28-code.htm",
-        "source": "JubileeCast"
+        "title": "Movie Review - Dune: Part Three",
+        "url": "https://www.wboc.com/features/the_m_report/movie-review---dune-part-three/article_c9f51157-2d6c-47c8-b8e1-3a594845595b.html",
+        "source": "WBOC TV"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "hayley atwell",
-    "titleZh": "hayley atwell",
-    "traffic": "200+",
-    "started": "Mon, 21 Dec 2026 23:00:00 -0800",
-    "summary": "相关新闻主要集中在：Hayley Atwell on Confetti, Loki Fans and Making Hiddleston Laugh。",
-    "explanation": "Google Trends 显示“hayley atwell”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hayley Atwell on Confetti, Loki Fans and Making Hiddleston Laugh。这些报道来自 BroadwayWorld 等媒体，因此带动了集中搜索。",
+    "title": "pregnancy",
+    "titleZh": "pregnancy",
+    "traffic": "1000+",
+    "started": "Tue, 22 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Taylor Swift's Choreographer Breaks Silence on Pregnancy Rumors。",
+    "explanation": "Google Trends 显示“pregnancy”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Taylor Swift's Choreographer Breaks Silence on Pregnancy Rumors。这些报道来自 TMZ 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Hayley Atwell on Confetti, Loki Fans and Making Hiddleston Laugh",
-        "url": "https://www.broadwayworld.com/bwwtv/article/Hayley-Atwell-on-Confetti-Loki-Fans-and-Making-Hiddleston-Laugh-20261218",
-        "source": "BroadwayWorld"
+        "title": "Taylor Swift's Choreographer Breaks Silence on Pregnancy Rumors",
+        "url": "https://www.tmz.com/2026/12/22/taylor-swift-choreographer-addresses-pregnancy-rumors/",
+        "source": "TMZ"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "judge orders detainee freed seattle",
-    "titleZh": "judge orders detainee freed seattle",
+    "title": "natal",
+    "titleZh": "natal",
     "traffic": "100+",
-    "started": "Mon, 21 Dec 2026 23:00:00 -0800",
-    "summary": "相关新闻主要集中在：Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas。",
-    "explanation": "Google Trends 显示“judge orders detainee freed seattle”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas。这些报道来自 ABC News - Breaking News, Latest News and Videos 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 22 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Varejistas correm para tirar brinquedos com IA sexualizada do mercado antes do Natal。",
+    "explanation": "Google Trends 显示“natal”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Varejistas correm para tirar brinquedos com IA sexualizada do mercado antes do Natal。这些报道来自 DW.com 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Father, daughter arrested by ICE at Seattle airport will reunite in time for Christmas",
-        "url": "https://abcnews.com/US/father-daughter-arrested-ice-seattle-airport-reunite-time/story?id=139110258",
-        "source": "ABC News - Breaking News, Latest News and Videos"
+        "title": "Varejistas correm para tirar brinquedos com IA sexualizada do mercado antes do Natal",
+        "url": "https://www.dw.com/pt-br/varejistas-correm-para-tirar-brinquedos-com-ia-sexualizada-do-mercado/a-80268533",
+        "source": "DW.com"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "salma hayek",
-    "titleZh": "salma hayek",
+    "title": "namor",
+    "titleZh": "namor",
     "traffic": "100+",
-    "started": "Mon, 21 Dec 2026 23:00:00 -0800",
-    "summary": "salma hayek 在 Google Trends 上出现明显搜索热度上升。",
-    "explanation": "salma hayek 当天在 Google 搜索中迅速升温，但当前可用新闻线索有限，建议结合后续报道继续观察。",
-    "relatedQueries": [],
-    "sourceLinks": []
-  },
-  {
-    "rank": 5,
-    "title": "sasha obama",
-    "titleZh": "sasha obama",
-    "traffic": "200+",
-    "started": "Mon, 21 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：Sasha Obama Just Wore the Devoré Trend Every Fashion Insider Will Want to Own in 2027。",
-    "explanation": "Google Trends 显示“sasha obama”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Sasha Obama Just Wore the Devoré Trend Every Fashion Insider Will Want to Own in 2027。这些报道来自 Who What Wear 等媒体，因此带动了集中搜索。",
+    "started": "Tue, 22 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars。",
+    "explanation": "Google Trends 显示“namor”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars。这些报道来自 SlashFilm 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Sasha Obama Just Wore the Devoré Trend Every Fashion Insider Will Want to Own in 2027",
-        "url": "https://www.whowhatwear.com/fashion/celebrity-style/sasha-obama-holiday-party-black-dress",
-        "source": "Who What Wear"
+        "title": "One Avengers: Doomsday Actor May Have Already Spoiled Their Return In Secret Wars",
+        "url": "https://www.slashfilm.com/2354864/avengers-doomsday-actor-tenoch-huerta-secret-wars-return-namor/",
+        "source": "SlashFilm"
+      }
+    ]
+  },
+  {
+    "rank": 5,
+    "title": "weather springfield mo",
+    "titleZh": "weather springfield mo",
+    "traffic": "500+",
+    "started": "Tue, 22 Dec 2026 22:30:00 -0800",
+    "summary": "相关新闻主要集中在：Temperatures plummet tonight as storms give way to snow and blowing snow by morning。",
+    "explanation": "Google Trends 显示“weather springfield mo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Temperatures plummet tonight as storms give way to snow and blowing snow by morning。这些报道来自 KSNT 27 News 等媒体，因此带动了集中搜索。",
+    "relatedQueries": [],
+    "sourceLinks": [
+      {
+        "title": "Temperatures plummet tonight as storms give way to snow and blowing snow by morning",
+        "url": "https://www.ksnt.com/weather/temperatures-plummet-tonight-as-storms-give-way-to-snow-and-blowing-snow-by-morning/",
+        "source": "KSNT 27 News"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "emmy rossum",
-    "titleZh": "emmy rossum",
-    "traffic": "1000+",
-    "started": "Mon, 21 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：TIMES Interview/ I want female characters to be as dark and twisted as male characters: Emmy Rossum。",
-    "explanation": "Google Trends 显示“emmy rossum”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：TIMES Interview/ I want female characters to be as dark and twisted as male characters: Emmy Rossum。这些报道来自 Daily Times Of Bangladesh 等媒体，因此带动了集中搜索。",
+    "title": "apple security flaw",
+    "titleZh": "apple security flaw",
+    "traffic": "2000+",
+    "started": "Tue, 22 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Apple issues security update to stop \"extremely sophistacted attack\": update now!。",
+    "explanation": "Google Trends 显示“apple security flaw”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Apple issues security update to stop \"extremely sophistacted attack\": update now!。这些报道来自 Tom's Guide 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "TIMES Interview/ I want female characters to be as dark and twisted as male characters: Emmy Rossum",
-        "url": "https://tob.news/i-want-female-characters-to-be-as-dark-and-twisted-as-male-characters-emmy-rossum/",
-        "source": "Daily Times Of Bangladesh"
+        "title": "Apple issues security update to stop \"extremely sophistacted attack\": update now!",
+        "url": "https://www.tomsguide.com/computing/online-security/apple-issues-security-update-to-stop-extremely-sophistacted-attack-update-now",
+        "source": "Tom's Guide"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "masayoshi yokoyama",
-    "titleZh": "masayoshi yokoyama",
-    "traffic": "200+",
-    "started": "Mon, 21 Dec 2026 22:40:00 -0800",
-    "summary": "相关新闻主要集中在：Yakuza series producer says they don’t pander to female fans。",
-    "explanation": "Google Trends 显示“masayoshi yokoyama”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Yakuza series producer says they don’t pander to female fans。这些报道来自 Niche Gamer 等媒体，因此带动了集中搜索。",
+    "title": "jack",
+    "titleZh": "jack",
+    "traffic": "500+",
+    "started": "Tue, 22 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Democrats call Pete Hegseth to testify before Congress over handling of Iran war。",
+    "explanation": "Google Trends 显示“jack”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Democrats call Pete Hegseth to testify before Congress over handling of Iran war。这些报道来自 The Guardian 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Yakuza series producer says they don’t pander to female fans",
-        "url": "https://nichegamer.com/yakuza-series-producer-says-they-dont-pander-to-female-fans/",
-        "source": "Niche Gamer"
+        "title": "Democrats call Pete Hegseth to testify before Congress over handling of Iran war",
+        "url": "https://www.theguardian.com/us-news/2026/dec/22/pete-hegseth-testify-iran-senate",
+        "source": "The Guardian"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "elijah wood",
-    "titleZh": "elijah wood",
-    "traffic": "1000+",
-    "started": "Mon, 21 Dec 2026 22:30:00 -0800",
-    "summary": "相关新闻主要集中在：How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)。",
-    "explanation": "Google Trends 显示“elijah wood”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)。这些报道来自 House of Heat° 等媒体，因此带动了集中搜索。",
+    "title": "silksong steelslayer",
+    "titleZh": "silksong steelslayer",
+    "traffic": "200+",
+    "started": "Tue, 22 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC。",
+    "explanation": "Google Trends 显示“silksong steelslayer”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC。这些报道来自 KeenGamer 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "How to Buy: Kith’s The Lord of the Rings 25th Anniversary Collection (Dec. 21)",
-        "url": "https://houseofheat.co/kith/kith-lord-of-the-rings-25th-anniversary-collection",
-        "source": "House of Heat°"
+        "title": "How to Unlock the Seaswimmer in Silksong: Sea of Sorrow DLC",
+        "url": "https://www.keengamer.com/articles/guides/how-to-unlock-the-seaswimmer-in-silksong-sea-of-sorrow-dlc/",
+        "source": "KeenGamer"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "cedric doumbe",
-    "titleZh": "cedric doumbe",
-    "traffic": "100+",
-    "started": "Mon, 21 Dec 2026 22:30:00 -0800",
-    "summary": "相关新闻主要集中在：Jake Paul heading toward return fight with healed jaw, brash bravado。",
-    "explanation": "Google Trends 显示“cedric doumbe”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Jake Paul heading toward return fight with healed jaw, brash bravado。这些报道来自 USA Today 等媒体，因此带动了集中搜索。",
+    "title": "morez johnson jr.",
+    "titleZh": "morez johnson jr.",
+    "traffic": "500+",
+    "started": "Tue, 22 Dec 2026 22:00:00 -0800",
+    "summary": "相关新闻主要集中在：Morez Johnson Jr. gets up for alley-oop vs. Chicago Bulls。",
+    "explanation": "Google Trends 显示“morez johnson jr.”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Morez Johnson Jr. gets up for alley-oop vs. Chicago Bulls。这些报道来自 ESPN 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Jake Paul heading toward return fight with healed jaw, brash bravado",
-        "url": "https://www.usatoday.com/story/sports/boxing/2026/12/21/jake-paul-cedric-doumbe-fight-workout-comments-christmas-eve/93335021007/",
-        "source": "USA Today"
+        "title": "Morez Johnson Jr. gets up for alley-oop vs. Chicago Bulls",
+        "url": "https://www.espn.com/video/clip/_/id/50834042/morez-johnson-jr-gets-alley-oop-vs-chicago-bulls",
+        "source": "ESPN"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "brisbane bullets",
-    "titleZh": "brisbane bullets",
-    "traffic": "500+",
-    "started": "Mon, 21 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：Breakers vs Bullets Prediction & Tips: NBL27 Round 13。",
-    "explanation": "Google Trends 显示“brisbane bullets”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Breakers vs Bullets Prediction & Tips: NBL27 Round 13。这些报道来自 Before You Bet 等媒体，因此带动了集中搜索。",
+    "title": "ralph fiennes",
+    "titleZh": "ralph fiennes",
+    "traffic": "200+",
+    "started": "Tue, 22 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Ralph Fiennes turns 64: 25 images of the award-winning actor。",
+    "explanation": "Google Trends 显示“ralph fiennes”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Ralph Fiennes turns 64: 25 images of the award-winning actor。这些报道来自 NewsBreak: Local News & Alerts 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Breakers vs Bullets Prediction & Tips: NBL27 Round 13",
-        "url": "https://www.beforeyoubet.com.au/breakers-vs-bullets-prediction-tips-nbl27-round-13",
-        "source": "Before You Bet"
+        "title": "Ralph Fiennes turns 64: 25 images of the award-winning actor",
+        "url": "https://www.newsbreak.com/upi-news-510013/5085058803206-ralph-fiennes-turns-64-25-images-of-the-award-winning-actor",
+        "source": "NewsBreak: Local News & Alerts"
       }
     ]
   }
