@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "remodeling",
-    "titleZh": "remodeling",
-    "traffic": "200+",
-    "started": "Wed, 23 Dec 2026 23:10:00 -0800",
-    "summary": "相关新闻主要集中在：Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline。",
-    "explanation": "Google Trends 显示“remodeling”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline。这些报道来自 Yahoo Finance 等媒体，因此带动了集中搜索。",
+    "title": "san francisco weather",
+    "titleZh": "san francisco weather",
+    "traffic": "500+",
+    "started": "Thu, 24 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas。",
+    "explanation": "Google Trends 显示“san francisco weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas。这些报道来自 VVNG 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Remodeling Expert Ben Murphy Outlines How Design & Construction Shape the Remodeling Timeline",
-        "url": "https://finance.yahoo.com/real-estate/articles/remodeling-expert-ben-murphy-outlines-220400191.html",
-        "source": "Yahoo Finance"
+        "title": "Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas",
+        "url": "https://www.vvng.com/cold-weather-advisory-issued-for-high-desert-as-freezing-temperatures-expected-through-christmas/",
+        "source": "VVNG"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "isabel may",
-    "titleZh": "isabel may",
+    "title": "emma watson",
+    "titleZh": "emma watson",
     "traffic": "200+",
-    "started": "Wed, 23 Dec 2026 23:10:00 -0800",
-    "summary": "相关新闻主要集中在：Isabel May, the actress who narrated Yellowstone and now inherits Scream。",
-    "explanation": "Google Trends 显示“isabel may”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Isabel May, the actress who narrated Yellowstone and now inherits Scream。这些报道来自 Martin Cid Magazine 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 24 Dec 2026 22:40:00 -0800",
+    "summary": "相关新闻主要集中在：Harry Potter Stars Build Careers Beyond the Film Franchise。",
+    "explanation": "Google Trends 显示“emma watson”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Harry Potter Stars Build Careers Beyond the Film Franchise。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Isabel May, the actress who narrated Yellowstone and now inherits Scream",
-        "url": "https://www.martincid.com/people/isabel-may/",
-        "source": "Martin Cid Magazine"
+        "title": "Harry Potter Stars Build Careers Beyond the Film Franchise",
+        "url": "https://cwibc.co.id/en/harry-potter-stars-career-updates",
+        "source": "cwibc.co.id"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "nicki minaj",
-    "titleZh": "nicki minaj",
-    "traffic": "100+",
-    "started": "Wed, 23 Dec 2026 23:10:00 -0800",
-    "summary": "相关新闻主要集中在：The latest addition to the White House team helped spearhead the Springfield, Ohio, smear。",
-    "explanation": "Google Trends 显示“nicki minaj”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The latest addition to the White House team helped spearhead the Springfield, Ohio, smear。这些报道来自 MS NOW 等媒体，因此带动了集中搜索。",
+    "title": "nintendo",
+    "titleZh": "nintendo",
+    "traffic": "1000+",
+    "started": "Thu, 24 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Nintendo to take majority of PUX with ¥210mn purchase from Morpho。",
+    "explanation": "Google Trends 显示“nintendo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Nintendo to take majority of PUX with ¥210mn purchase from Morpho。这些报道来自 Tokyo Brief 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "The latest addition to the White House team helped spearhead the Springfield, Ohio, smear",
-        "url": "https://www.ms.now/rachel-maddow-show/maddowblog/bruesewitz-white-house-communications-trump-vance-springfield",
-        "source": "MS NOW"
+        "title": "Nintendo to take majority of PUX with ¥210mn purchase from Morpho",
+        "url": "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn",
+        "source": "Tokyo Brief"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "white",
-    "titleZh": "white",
-    "traffic": "500+",
-    "started": "Wed, 23 Dec 2026 22:50:00 -0800",
-    "summary": "相关新闻主要集中在：Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal。",
-    "explanation": "Google Trends 显示“white”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal。这些报道来自 ABC News - Breaking News, Latest News and Videos 等媒体，因此带动了集中搜索。",
+    "title": "celine dion",
+    "titleZh": "celine dion",
+    "traffic": "200+",
+    "started": "Thu, 24 Dec 2026 22:20:00 -0800",
+    "summary": "相关新闻主要集中在：Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place。",
+    "explanation": "Google Trends 显示“celine dion”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place。这些报道来自 EntertainmentNow 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Incoming Democratic committee chairs call for investigation into Trump's Red Cross building deal",
-        "url": "https://abcnews.com/Politics/incoming-democratic-committee-chairs-call-investigation-trumps-red/story?id=139153602",
-        "source": "ABC News - Breaking News, Latest News and Videos"
+        "title": "Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place",
+        "url": "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/",
+        "source": "EntertainmentNow"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "elsa pataky",
-    "titleZh": "elsa pataky",
-    "traffic": "100+",
-    "started": "Wed, 23 Dec 2026 22:40:00 -0800",
-    "summary": "相关新闻主要集中在：Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents。",
-    "explanation": "Google Trends 显示“elsa pataky”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents。这些报道来自 People.com 等媒体，因此带动了集中搜索。",
+    "title": "jorge ortiz de pinedo",
+    "titleZh": "jorge ortiz de pinedo",
+    "traffic": "200+",
+    "started": "Thu, 24 Dec 2026 22:10:00 -0800",
+    "summary": "相关新闻主要集中在：Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez。",
+    "explanation": "Google Trends 显示“jorge ortiz de pinedo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez。这些报道来自 López-Dóriga Digital 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Chris Hemsworth’s Son Tristan, 12, Dresses Up for Family Avengers Outing with His Dad and Grandparents",
-        "url": "https://people.com/chris-hemsworth-son-tristan-12-dresses-up-for-avengers-family-outing-with-dad-and-grandparents-12385094",
-        "source": "People.com"
+        "title": "Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez",
+        "url": "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/",
+        "source": "López-Dóriga Digital"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "costco price reductions tariff refunds",
-    "titleZh": "costco price reductions tariff refunds",
+    "title": "power outage nyc",
+    "titleZh": "power outage nyc",
     "traffic": "200+",
-    "started": "Wed, 23 Dec 2026 22:30:00 -0800",
-    "summary": "相关新闻主要集中在：Costco’s $489 million tariff refund could make your next shopping trip cheaper。",
-    "explanation": "Google Trends 显示“costco price reductions tariff refunds”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Costco’s $489 million tariff refund could make your next shopping trip cheaper。这些报道来自 Fast Company 等媒体，因此带动了集中搜索。",
+    "started": "Thu, 24 Dec 2026 21:40:00 -0800",
+    "summary": "相关新闻主要集中在：A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY。",
+    "explanation": "Google Trends 显示“power outage nyc”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY。这些报道来自 WSTM 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Costco’s $489 million tariff refund could make your next shopping trip cheaper",
-        "url": "https://www.fastcompany.com/91662452/costcos-489-million-tariff-refund-could-make-your-next-shopping-trip-cheaper",
-        "source": "Fast Company"
+        "title": "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY",
+        "url": "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny",
+        "source": "WSTM"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "texans vs eagles",
-    "titleZh": "texans vs eagles",
-    "traffic": "100+",
-    "started": "Wed, 23 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles。",
-    "explanation": "Google Trends 显示“texans vs eagles”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles。这些报道来自 Inquirer.com 等媒体，因此带动了集中搜索。",
+    "title": "fireworks",
+    "titleZh": "fireworks",
+    "traffic": "200+",
+    "started": "Thu, 24 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026。",
+    "explanation": "Google Trends 显示“fireworks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026。这些报道来自 95.7 BEN FM 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Tanner McKee’s ‘sneaky speed,’ and a Texan gets a holiday homecoming in Week 16 vs. the Eagles",
-        "url": "https://www.inquirer.com/eagles/eagles-texans-christmas-eve-game-nfl-week-16-tanner-mckee-20261223.html",
-        "source": "Inquirer.com"
+        "title": "From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026",
+        "url": "https://957benfm.com/2026/12/21/from-fireworks-and-rooftop-parties-to-concerts-and-hotel-getaways-where-to-celebrate-new-years-eve-2026/",
+        "source": "95.7 BEN FM"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "tulane football",
-    "titleZh": "tulane football",
-    "traffic": "500+",
-    "started": "Wed, 23 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Tyler Hughes returns as Wyoming faces Tulane in New Mexico Bowl。",
-    "explanation": "Google Trends 显示“tulane football”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Tyler Hughes returns as Wyoming faces Tulane in New Mexico Bowl。这些报道来自 CBS Sports 等媒体，因此带动了集中搜索。",
+    "title": "miami heat dancer collapse",
+    "titleZh": "miami heat dancer collapse",
+    "traffic": "1000+",
+    "started": "Thu, 24 Dec 2026 21:20:00 -0800",
+    "summary": "相关新闻主要集中在：Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show。",
+    "explanation": "Google Trends 显示“miami heat dancer collapse”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show。这些报道来自 HuffPost 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Tyler Hughes returns as Wyoming faces Tulane in New Mexico Bowl",
-        "url": "https://www.cbssports.com/college-football/news/tyler-hughes-returns-as-wyoming-faces-tulane-in-new-mexico-bowl/",
-        "source": "CBS Sports"
+        "title": "Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show",
+        "url": "https://www.huffpost.com/entry/miami-heat-dancer-collapse_n_6b2d3b5de4b0a3316b860bba",
+        "source": "HuffPost"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "kiyan anthony",
-    "titleZh": "kiyan anthony",
-    "traffic": "100+",
-    "started": "Wed, 23 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night。",
-    "explanation": "Google Trends 显示“kiyan anthony”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night。这些报道来自 Heavy.com 等媒体，因此带动了集中搜索。",
+    "title": "gabriel iglesias",
+    "titleZh": "gabriel iglesias",
+    "traffic": "1000+",
+    "started": "Thu, 24 Dec 2026 21:10:00 -0800",
+    "summary": "相关新闻主要集中在：From getting kicked off TV to selling out stadiums: Five lessons from Fluffy。",
+    "explanation": "Google Trends 显示“gabriel iglesias”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From getting kicked off TV to selling out stadiums: Five lessons from Fluffy。这些报道来自 Los Angeles Times 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Syracuse Coach Makes Telling Kiyan Anthony Admission After Career Night",
-        "url": "https://heavy.com/sports/mens-college-basketball/syracuse-kiyan-anthony-gerry-mcnamara-career-high/",
-        "source": "Heavy.com"
+        "title": "From getting kicked off TV to selling out stadiums: Five lessons from Fluffy",
+        "url": "https://www.latimes.com/entertainment-arts/story/2026-12-23/gabriel-iglesias-lone-star-fluffy-five-life-lessons-netflix",
+        "source": "Los Angeles Times"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "toyotarou",
-    "titleZh": "toyotarou",
-    "traffic": "500+",
-    "started": "Wed, 23 Dec 2026 22:00:00 -0800",
-    "summary": "相关新闻主要集中在：Toyotarou Revives King Gurumes for Dragon Ball's 40th Anniversary。",
-    "explanation": "Google Trends 显示“toyotarou”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Toyotarou Revives King Gurumes for Dragon Ball's 40th Anniversary。这些报道来自 Peradaban.id 等媒体，因此带动了集中搜索。",
+    "title": "florence pugh",
+    "titleZh": "florence pugh",
+    "traffic": "2000+",
+    "started": "Thu, 24 Dec 2026 21:10:00 -0800",
+    "summary": "相关新闻主要集中在：Florence Pugh Keeps Finn Cole Relationship Private in 2026。",
+    "explanation": "Google Trends 显示“florence pugh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Florence Pugh Keeps Finn Cole Relationship Private in 2026。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Toyotarou Revives King Gurumes for Dragon Ball's 40th Anniversary",
-        "url": "https://peradaban.id/en/toyotarou-king-gurumes-dragon-ball",
-        "source": "Peradaban.id"
+        "title": "Florence Pugh Keeps Finn Cole Relationship Private in 2026",
+        "url": "https://cwibc.co.id/en/florence-pugh-finn-cole-relationship",
+        "source": "cwibc.co.id"
       }
     ]
   }
