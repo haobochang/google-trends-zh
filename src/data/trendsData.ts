@@ -3,171 +3,171 @@ import type { TrendItem } from '../types'
 export const trendsData: TrendItem[] = [
   {
     "rank": 1,
-    "title": "san francisco weather",
-    "titleZh": "san francisco weather",
-    "traffic": "500+",
-    "started": "Thu, 24 Dec 2026 22:40:00 -0800",
-    "summary": "相关新闻主要集中在：Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas。",
-    "explanation": "Google Trends 显示“san francisco weather”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas。这些报道来自 VVNG 等媒体，因此带动了集中搜索。",
+    "title": "seth meyers",
+    "titleZh": "seth meyers",
+    "traffic": "200+",
+    "started": "Fri, 25 Dec 2026 21:50:00 -0800",
+    "summary": "相关新闻主要集中在：Democrats ask GAO to probe whether Trump can use TikTok money for construction。",
+    "explanation": "Google Trends 显示“seth meyers”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Democrats ask GAO to probe whether Trump can use TikTok money for construction。这些报道来自 The Washington Post 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Cold Weather Advisory Issued For High Desert As Freezing Temperatures Expected Through Christmas",
-        "url": "https://www.vvng.com/cold-weather-advisory-issued-for-high-desert-as-freezing-temperatures-expected-through-christmas/",
-        "source": "VVNG"
+        "title": "Democrats ask GAO to probe whether Trump can use TikTok money for construction",
+        "url": "https://www.washingtonpost.com/politics/2026/12/22/democrats-seek-ruling-trump-use-tiktok-money-construction/",
+        "source": "The Washington Post"
       }
     ]
   },
   {
     "rank": 2,
-    "title": "emma watson",
-    "titleZh": "emma watson",
-    "traffic": "200+",
-    "started": "Thu, 24 Dec 2026 22:40:00 -0800",
-    "summary": "相关新闻主要集中在：Harry Potter Stars Build Careers Beyond the Film Franchise。",
-    "explanation": "Google Trends 显示“emma watson”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Harry Potter Stars Build Careers Beyond the Film Franchise。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
+    "title": "julian strawther",
+    "titleZh": "julian strawther",
+    "traffic": "500+",
+    "started": "Fri, 25 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：Karlo Matkovic (Achilles) out again Sunday。",
+    "explanation": "Google Trends 显示“julian strawther”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Karlo Matkovic (Achilles) out again Sunday。这些报道来自 FantasyPros 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Harry Potter Stars Build Careers Beyond the Film Franchise",
-        "url": "https://cwibc.co.id/en/harry-potter-stars-career-updates",
-        "source": "cwibc.co.id"
+        "title": "Karlo Matkovic (Achilles) out again Sunday",
+        "url": "https://www.fantasypros.com/nba/news/627902/karlo-matkovic-achilles-out-again-sunday.php",
+        "source": "FantasyPros"
       }
     ]
   },
   {
     "rank": 3,
-    "title": "nintendo",
-    "titleZh": "nintendo",
-    "traffic": "1000+",
-    "started": "Thu, 24 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：Nintendo to take majority of PUX with ¥210mn purchase from Morpho。",
-    "explanation": "Google Trends 显示“nintendo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Nintendo to take majority of PUX with ¥210mn purchase from Morpho。这些报道来自 Tokyo Brief 等媒体，因此带动了集中搜索。",
+    "title": "martin short",
+    "titleZh": "martin short",
+    "traffic": "200+",
+    "started": "Fri, 25 Dec 2026 21:30:00 -0800",
+    "summary": "相关新闻主要集中在：The 1 Food Martin Short Refuses to Eat—Even for $10,000。",
+    "explanation": "Google Trends 显示“martin short”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The 1 Food Martin Short Refuses to Eat—Even for $10,000。这些报道来自 Allrecipes 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Nintendo to take majority of PUX with ¥210mn purchase from Morpho",
-        "url": "https://tokyobrief.com/articles/nintendo-pux-majority-morpho-stake-210mn",
-        "source": "Tokyo Brief"
+        "title": "The 1 Food Martin Short Refuses to Eat—Even for $10,000",
+        "url": "https://www.allrecipes.com/martin-short-raw-tomatoes-12393119",
+        "source": "Allrecipes"
       }
     ]
   },
   {
     "rank": 4,
-    "title": "celine dion",
-    "titleZh": "celine dion",
-    "traffic": "200+",
-    "started": "Thu, 24 Dec 2026 22:20:00 -0800",
-    "summary": "相关新闻主要集中在：Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place。",
-    "explanation": "Google Trends 显示“celine dion”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place。这些报道来自 EntertainmentNow 等媒体，因此带动了集中搜索。",
+    "title": "anya taylor-joy",
+    "titleZh": "anya taylor-joy",
+    "traffic": "2000+",
+    "started": "Fri, 25 Dec 2026 21:00:00 -0800",
+    "summary": "相关新闻主要集中在：Anya Taylor-Joy Leads The Miniaturist Period Drama。",
+    "explanation": "Google Trends 显示“anya taylor-joy”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Anya Taylor-Joy Leads The Miniaturist Period Drama。这些报道来自 Peradaban.id 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Jack Black Recalls Lovely Meeting With Celine Dion in the Most Unexpected Place",
-        "url": "https://entertainmentnow.com/music/jack-black-celine-dion-meeting-metallica-concert/",
-        "source": "EntertainmentNow"
+        "title": "Anya Taylor-Joy Leads The Miniaturist Period Drama",
+        "url": "https://peradaban.id/en/anya-taylor-joy-miniaturist-period-drama",
+        "source": "Peradaban.id"
       }
     ]
   },
   {
     "rank": 5,
-    "title": "jorge ortiz de pinedo",
-    "titleZh": "jorge ortiz de pinedo",
-    "traffic": "200+",
-    "started": "Thu, 24 Dec 2026 22:10:00 -0800",
-    "summary": "相关新闻主要集中在：Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez。",
-    "explanation": "Google Trends 显示“jorge ortiz de pinedo”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez。这些报道来自 López-Dóriga Digital 等媒体，因此带动了集中搜索。",
+    "title": "warriors game today",
+    "titleZh": "warriors game today",
+    "traffic": "500+",
+    "started": "Fri, 25 Dec 2026 20:50:00 -0800",
+    "summary": "相关新闻主要集中在：Western Notes: Curry, Warriors, Flagg, Durant。",
+    "explanation": "Google Trends 显示“warriors game today”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Western Notes: Curry, Warriors, Flagg, Durant。这些报道来自 Hoops Rumors 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Hospitalizan a Jorge Ortiz de Pinedo y a su esposa Gabriela Sánchez",
-        "url": "https://lopezdoriga.com/entretenimiento/hospitalizan-a-jorge-ortiz-de-pinedo-y-a-su-esposa-gabriela-sanchez/",
-        "source": "López-Dóriga Digital"
+        "title": "Western Notes: Curry, Warriors, Flagg, Durant",
+        "url": "https://www.hoopsrumors.com/2026/12/western-notes-curry-warriors-flagg-durant.html",
+        "source": "Hoops Rumors"
       }
     ]
   },
   {
     "rank": 6,
-    "title": "power outage nyc",
-    "titleZh": "power outage nyc",
+    "title": "anderson cooper",
+    "titleZh": "anderson cooper",
     "traffic": "200+",
-    "started": "Thu, 24 Dec 2026 21:40:00 -0800",
-    "summary": "相关新闻主要集中在：A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY。",
-    "explanation": "Google Trends 显示“power outage nyc”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY。这些报道来自 WSTM 等媒体，因此带动了集中搜索。",
+    "started": "Fri, 25 Dec 2026 20:50:00 -0800",
+    "summary": "相关新闻主要集中在：Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics。",
+    "explanation": "Google Trends 显示“anderson cooper”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics。这些报道来自 Cinemablend 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "A Windy Night and Thursday, Then a Green Christmas Morning for Most of CNY",
-        "url": "https://cnycentral.com/news/local/a-windy-night-and-thursday-then-a-green-christmas-morning-for-most-of-cny",
-        "source": "WSTM"
+        "title": "Pack Your Lunch, Because Anderson Cooper & Andy Cohen Are Total Snacks In 10th New Year's Anni Pics",
+        "url": "https://www.cinemablend.com/television/anderson-cooper-andy-cohen-total-snacks-10th-new-years-live-anniversary-pics",
+        "source": "Cinemablend"
       }
     ]
   },
   {
     "rank": 7,
-    "title": "fireworks",
-    "titleZh": "fireworks",
-    "traffic": "200+",
-    "started": "Thu, 24 Dec 2026 21:30:00 -0800",
-    "summary": "相关新闻主要集中在：From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026。",
-    "explanation": "Google Trends 显示“fireworks”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026。这些报道来自 95.7 BEN FM 等媒体，因此带动了集中搜索。",
+    "title": "paddy pimblett",
+    "titleZh": "paddy pimblett",
+    "traffic": "500+",
+    "started": "Fri, 25 Dec 2026 20:40:00 -0800",
+    "summary": "相关新闻主要集中在：Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement。",
+    "explanation": "Google Trends 显示“paddy pimblett”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement。这些报道来自 Bloody Elbow 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "From Fireworks and Rooftop Parties to Concerts and Hotel Getaways: Where to Celebrate New Year's Eve 2026",
-        "url": "https://957benfm.com/2026/12/21/from-fireworks-and-rooftop-parties-to-concerts-and-hotel-getaways-where-to-celebrate-new-years-eve-2026/",
-        "source": "95.7 BEN FM"
+        "title": "Joe Rogan calls for Paddy Pimblett to fight for UFC title next as he suggests Justin Gaethje retirement",
+        "url": "https://bloodyelbow.com/2026/12/24/joe-rogan-calls-for-paddy-pimblett-to-fight-for-ufc-title-next-as-he-suggests-justin-gaethje-retirement/",
+        "source": "Bloody Elbow"
       }
     ]
   },
   {
     "rank": 8,
-    "title": "miami heat dancer collapse",
-    "titleZh": "miami heat dancer collapse",
-    "traffic": "1000+",
-    "started": "Thu, 24 Dec 2026 21:20:00 -0800",
-    "summary": "相关新闻主要集中在：Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show。",
-    "explanation": "Google Trends 显示“miami heat dancer collapse”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show。这些报道来自 HuffPost 等媒体，因此带动了集中搜索。",
+    "title": "stephen amell",
+    "titleZh": "stephen amell",
+    "traffic": "500+",
+    "started": "Fri, 25 Dec 2026 20:40:00 -0800",
+    "summary": "相关新闻主要集中在：Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’。",
+    "explanation": "Google Trends 显示“stephen amell”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’。这些报道来自 Entertainment Weekly 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Miami Heat Gives Update After Dancer Collapses On Camera During Holiday Halftime Show",
-        "url": "https://www.huffpost.com/entry/miami-heat-dancer-collapse_n_6b2d3b5de4b0a3316b860bba",
-        "source": "HuffPost"
+        "title": "Brooks Nader teases rivalry between her character and Stephen Amell’s on Baywatch : ‘Praying on his downfall’",
+        "url": "https://ew.com/baywatch-brooks-nader-teases-rivalry-with-stephen-amell-character-12391436",
+        "source": "Entertainment Weekly"
       }
     ]
   },
   {
     "rank": 9,
-    "title": "gabriel iglesias",
-    "titleZh": "gabriel iglesias",
-    "traffic": "1000+",
-    "started": "Thu, 24 Dec 2026 21:10:00 -0800",
-    "summary": "相关新闻主要集中在：From getting kicked off TV to selling out stadiums: Five lessons from Fluffy。",
-    "explanation": "Google Trends 显示“gabriel iglesias”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：From getting kicked off TV to selling out stadiums: Five lessons from Fluffy。这些报道来自 Los Angeles Times 等媒体，因此带动了集中搜索。",
+    "title": "iren",
+    "titleZh": "iren",
+    "traffic": "200+",
+    "started": "Fri, 25 Dec 2026 20:40:00 -0800",
+    "summary": "相关新闻主要集中在：The Hours Sell. The Buildings Bill.。",
+    "explanation": "Google Trends 显示“iren”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：The Hours Sell. The Buildings Bill.。这些报道来自 Quantisnow 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "From getting kicked off TV to selling out stadiums: Five lessons from Fluffy",
-        "url": "https://www.latimes.com/entertainment-arts/story/2026-12-23/gabriel-iglesias-lone-star-fluffy-five-life-lessons-netflix",
-        "source": "Los Angeles Times"
+        "title": "The Hours Sell. The Buildings Bill.",
+        "url": "https://www.quantisnow.com/desk/ryan-holt/ryan-the-hours-sell-the-buildings-bill-2026-12-23",
+        "source": "Quantisnow"
       }
     ]
   },
   {
     "rank": 10,
-    "title": "florence pugh",
-    "titleZh": "florence pugh",
-    "traffic": "2000+",
-    "started": "Thu, 24 Dec 2026 21:10:00 -0800",
-    "summary": "相关新闻主要集中在：Florence Pugh Keeps Finn Cole Relationship Private in 2026。",
-    "explanation": "Google Trends 显示“florence pugh”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：Florence Pugh Keeps Finn Cole Relationship Private in 2026。这些报道来自 cwibc.co.id 等媒体，因此带动了集中搜索。",
+    "title": "masked singer",
+    "titleZh": "masked singer",
+    "traffic": "1000+",
+    "started": "Fri, 25 Dec 2026 20:30:00 -0800",
+    "summary": "相关新闻主要集中在：ITV The Masked Singer star's real identity 'unveiled' after major clue。",
+    "explanation": "Google Trends 显示“masked singer”在当天搜索量快速上升。从相关新闻看，讨论主要围绕：ITV The Masked Singer star's real identity 'unveiled' after major clue。这些报道来自 The Mirror 等媒体，因此带动了集中搜索。",
     "relatedQueries": [],
     "sourceLinks": [
       {
-        "title": "Florence Pugh Keeps Finn Cole Relationship Private in 2026",
-        "url": "https://cwibc.co.id/en/florence-pugh-finn-cole-relationship",
-        "source": "cwibc.co.id"
+        "title": "ITV The Masked Singer star's real identity 'unveiled' after major clue",
+        "url": "https://www.mirror.co.uk/tv/tv-news/itv-masked-singer-stars-real-38000231",
+        "source": "The Mirror"
       }
     ]
   }
